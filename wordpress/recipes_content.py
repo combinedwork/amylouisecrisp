@@ -102,7 +102,7 @@ Be patient when they come out of the oven: Leaving them on the baking tray for a
 # ---------------------------------------------------------------------------------------------
 dict(
  slug='creamy-lemon-salmon-risotto', title='Creamy Lemon & Salmon Risotto', collections=['quick', 'dinners'], is_new=True,
- image='', image_pos='50% 50%',
+ image='img/amy-salmon-risotto.jpg', image_pos='45% 40%',
  summary='Beautifully creamy risotto with flaky Cajun-seasoned salmon, fresh lemon, mascarpone and plenty of Parmesan. On the table in 23 minutes!',
  intro=[
   'This is one of those dinners that feels a little bit fancy but is actually SO easy to make! Beautifully creamy risotto with flaky Cajun-seasoned salmon, fresh lemon, mascarpone and plenty of Parmesan.',

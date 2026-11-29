@@ -234,8 +234,8 @@ window.ALC_DATA = {
         "dinners"
       ],
       "isNew": true,
-      "image": "",
-      "imagePos": "50% 50%",
+      "image": "img/amy-salmon-risotto.jpg",
+      "imagePos": "45% 40%",
       "summary": "Beautifully creamy risotto with flaky Cajun-seasoned salmon, fresh lemon, mascarpone and plenty of Parmesan. On the table in 23 minutes!",
       "intro": [
         "This is one of those dinners that feels a little bit fancy but is actually SO easy to make! Beautifully creamy risotto with flaky Cajun-seasoned salmon, fresh lemon, mascarpone and plenty of Parmesan.",

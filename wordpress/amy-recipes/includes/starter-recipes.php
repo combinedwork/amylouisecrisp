@@ -152,7 +152,7 @@ Be patient when they come out of the oven: Leaving them on the baking tray for a
 			'title' => 'Creamy Lemon & Salmon Risotto',
 			'collections' => array( '30-minute-meals', 'easy-family-dinners' ),
 			'tags' => array( 'Ready in 30 minutes', 'Gluten-free adaptable', 'Budget-friendly', 'Freezer-friendly' ),
-			'image' => '',
+			'image' => 'amy-salmon-risotto.jpg',
 			'image_alt' => 'Creamy Lemon & Salmon Risotto',
 			'meta' => array(
 				'alc_summary' => 'Beautifully creamy risotto with flaky Cajun-seasoned salmon, fresh lemon, mascarpone and plenty of Parmesan. On the table in 23 minutes!',
