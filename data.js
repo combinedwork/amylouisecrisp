@@ -427,8 +427,8 @@ window.ALC_DATA = {
         "dinners"
       ],
       "isNew": true,
-      "image": "",
-      "imagePos": "50% 50%",
+      "image": "img/amy-chilli.jpg",
+      "imagePos": "50% 45%",
       "summary": "Tender beef mince, peppers and kidney beans in a rich, gently spiced tomato sauce, all cooked in the slow cooker. A freezer-bag favourite!",
       "intro": [
         "A delicious, comforting family favourite that’s packed with flavour and couldn’t be easier to prepare! Tender beef mince, peppers and kidney beans in a rich, gently spiced tomato sauce, all cooked in the slow cooker.",

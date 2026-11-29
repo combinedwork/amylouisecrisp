@@ -185,7 +185,7 @@ Loosen it before serving: Add an extra splash of hot water or stock if your riso
 # ---------------------------------------------------------------------------------------------
 dict(
  slug='slow-cooker-chilli-con-carne', title='Slow Cooker Chilli Con Carne', collections=['slow', 'dinners'], is_new=True,
- image='', image_pos='50% 50%',
+ image='img/amy-chilli.jpg', image_pos='50% 45%',
  summary='Tender beef mince, peppers and kidney beans in a rich, gently spiced tomato sauce, all cooked in the slow cooker. A freezer-bag favourite!',
  intro=[
   'A delicious, comforting family favourite that’s packed with flavour and couldn’t be easier to prepare! Tender beef mince, peppers and kidney beans in a rich, gently spiced tomato sauce, all cooked in the slow cooker.',

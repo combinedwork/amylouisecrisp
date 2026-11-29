@@ -269,7 +269,7 @@ Loosen it before serving: Add an extra splash of hot water or stock if your riso
 			'title' => 'Slow Cooker Chilli Con Carne',
 			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
 			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Budget-friendly', 'Batch cooking', 'Dairy-free adaptable', 'Gluten-free adaptable' ),
-			'image' => '',
+			'image' => 'amy-chilli.jpg',
 			'image_alt' => 'Slow Cooker Chilli Con Carne',
 			'meta' => array(
 				'alc_summary' => 'Tender beef mince, peppers and kidney beans in a rich, gently spiced tomato sauce, all cooked in the slow cooker. A freezer-bag favourite!',
