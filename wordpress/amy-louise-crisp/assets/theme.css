@@ -70,3 +70,13 @@ nav#nav .current-menu-item>a,nav#nav .current_page_item>a{border-color:var(--pin
 .entry-content .wp-block-table thead{border:0}
 .entry-content .wp-block-table th{background:var(--oat);font-family:var(--caps);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
 .entry-content h3{margin-top:28px}
+
+/* About page (round 2): lead paragraph, Work with me card */
+.entry-content .lead{font-size:20px;color:var(--ink)}
+.entry-content .work-card{display:block;margin:56px 0;scroll-margin-top:90px}
+.entry-content .work-card>*{max-width:640px}
+.entry-content .work-card h2{color:#fff;margin-top:8px}
+.entry-content .work-card a:not(.wp-block-button__link){color:#fff;text-decoration:underline;text-underline-offset:3px;word-break:break-word}
+.entry-content .work-card .wp-block-button__link{background:var(--pink);color:var(--ink)}
+.entry-content .work-card .eyebrow{color:#fff}
+.entry-content .story-cols .wp-block-image img{border-radius:14px}

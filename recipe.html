@@ -41,7 +41,49 @@
     <div class="wrap crumbs" id="crumbs"><a href="index.html">Home</a> / <a href="recipes.html">Recipes</a></div>
   </div>
 
+  <section class="rec-head" id="recHead"></section>
+
   <section class="featured recipe-page" id="recipe"></section>
+
+  <section class="rec-notes">
+    <div class="wrap rec-notes-inner">
+      <div class="glance reveal" id="glance"></div>
+      <div class="recipe-article" id="article"></div>
+
+      <div class="tag-me reveal">
+        <div>
+          <span class="eyebrow">Made this recipe?</span>
+          <h2>I’d love to see it!</h2>
+          <p>Tag me <b>@amylouisecrisp.x</b> on Instagram and TikTok so I can see what you’ve been cooking.</p>
+        </div>
+        <div class="socials">
+          <a href="https://www.instagram.com/amylouisecrisp.x/" aria-label="Instagram" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.tiktok.com/@amylouisecrisp.x" aria-label="TikTok" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.4 2.2 1.8 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.2v6.6a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.3a2.4 2.4 0 1 0 1.5 2.2V3z"/></svg></a>
+          <a href="https://www.facebook.com/profile.php?id=61556348852629" aria-label="Facebook" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v7h4v-7h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
+          <a href="https://www.youtube.com/channel/UCjtX0o8ZOkc6L4hd2mzneVA" aria-label="YouTube" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
+          <a href="https://amzn.to/49fvUS9" aria-label="My Amazon Storefront" target="_blank" rel="noopener sponsored"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M9 13.5c1.8 1.4 4.2 1.4 6 0"/></svg></a>
+        </div>
+      </div>
+
+      <div class="news news--inline reveal" id="recipe-newsletter">
+        <div>
+          <span class="eyebrow">Never miss a recipe</span>
+          <h2>Get my monthly recipe round‑up</h2>
+          <p>New recipes, family favourites and lunchbox ideas, straight to your inbox once a month.</p>
+        </div>
+        <div class="news-slot">
+          <form class="news-form" data-source="Recipe page" novalidate>
+            <label class="sr-only" for="recEmail">Email address</label>
+            <input type="email" id="recEmail" name="email" placeholder="Your email address" autocomplete="email" required>
+            <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="btn" type="submit">Sign me up</button>
+            <div class="err" role="alert"></div>
+          </form>
+          <small>One email a month. Unsubscribe anytime. <a href="privacy.html">Privacy policy</a></small>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <div class="wrap"><div class="ad-slot" data-ad="Recipe page – after the recipe"></div></div>
 
@@ -52,32 +94,30 @@
     </div>
   </section>
 
-  <div class="wrap"><div class="ad-slot" data-ad="Every page – above the newsletter sign-up"></div></div>
+  <div class="wrap"><div class="ad-slot" data-ad="Every page – above the footer"></div></div>
 
-  <!-- NEWSLETTER -->
-  <section id="newsletter">
-    <div class="wrap">
-      <div class="news reveal">
-        <div>
-          <span class="eyebrow">The monthly round‑up</span>
-          <h2>New recipes, straight to your inbox</h2>
-          <p>Once a month I’ll send you a little round‑up of new recipes, family favourites and anything else I think you’ll enjoy. No spam, just good food.</p>
-        </div>
-        <div id="newsWrap">
-          <form id="newsForm" novalidate>
-            <input type="email" id="email" placeholder="Your email address" aria-label="Email address" autocomplete="email">
-            <button class="btn" type="submit">Sign me up</button>
-            <div class="err" id="err" role="alert"></div>
-          </form>
-          <small>One email a month. Unsubscribe anytime.</small>
-        </div>
-      </div>
-    </div>
-  </section>
 </main>
+
+<div class="tagline-band" role="presentation"><p>Family recipes you’ll actually make</p></div>
 
 <footer>
   <div class="wrap">
+    <div class="foot-news" id="newsletter">
+      <div>
+        <h2 class="foot-h">Get my monthly recipe round‑up</h2>
+        <p>New recipes and family favourites, straight to your inbox once a month.</p>
+      </div>
+      <div class="news-slot">
+          <form class="news-form" data-source="Footer" novalidate>
+            <label class="sr-only" for="footEmail">Email address</label>
+            <input type="email" id="footEmail" name="email" placeholder="Your email address" autocomplete="email" required>
+            <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="btn" type="submit">Sign up</button>
+            <div class="err" role="alert"></div>
+          </form>
+        <small>Unsubscribe anytime. <a href="privacy.html">Privacy policy</a></small>
+      </div>
+    </div>
     <div class="foot">
       <div>
         <a href="index.html" class="brand brand-logo brand-logo--full"><img src="img/logo/logo-full.png" alt="Amy Louise Crisp – Family recipes you’ll actually make" width="900" height="464" loading="lazy"></a>
@@ -86,12 +126,16 @@
           <a href="https://www.tiktok.com/@amylouisecrisp.x" aria-label="TikTok" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.4 2.2 1.8 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.2v6.6a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.3a2.4 2.4 0 1 0 1.5 2.2V3z"/></svg></a>
           <a href="https://www.facebook.com/profile.php?id=61556348852629" aria-label="Facebook" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v7h4v-7h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
           <a href="https://www.youtube.com/channel/UCjtX0o8ZOkc6L4hd2mzneVA" aria-label="YouTube" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
+          <a href="https://amzn.to/49fvUS9" aria-label="My Amazon Storefront" target="_blank" rel="noopener sponsored"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M9 13.5c1.8 1.4 4.2 1.4 6 0"/></svg></a>
         </div>
+        <a class="shop-link" href="https://amzn.to/49fvUS9" target="_blank" rel="noopener sponsored"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M9 13.5c1.8 1.4 4.2 1.4 6 0"/></svg><span>Shop my kitchen favourites<small>My Amazon Storefront ↗</small></span></a>
       </div>
       <div><h2 class="foot-h">Recipes</h2><ul data-cat-links></ul></div>
-      <div><h2 class="foot-h">More</h2><ul><li><a href="about.html">About Me</a></li><li><a href="about.html#contact">Contact</a></li><li><a href="#newsletter">Newsletter</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+      <div><h2 class="foot-h">More</h2><ul><li><a href="about.html">About Me</a></li><li><a href="about.html#work">Work with me</a></li><li><a href="about.html#contact">Contact</a></li><li><a href="#newsletter">Newsletter</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul>
+        <p class="foot-biz"><b>Brand partnerships &amp; business enquiries</b>Please contact my manager, Ellie: <a href="mailto:ellie@ballmgmt.co.uk">ellie@ballmgmt.co.uk</a></p>
+      </div>
     </div>
-    <div class="legal">© 2026 Amy Louise Crisp · <a href="privacy.html">Privacy &amp; cookies</a> · <a href="#cookie-settings" data-cookie-settings>Cookie settings</a></div>
+    <div class="legal">© 2026 Amy Louise Crisp · <a href="privacy.html">Privacy &amp; cookies</a> · <a href="#cookie-settings" data-cookie-settings>Cookie settings</a><span class="disclosure">As an Amazon Associate I earn from qualifying purchases.</span></div>
   </div>
 </footer>
 

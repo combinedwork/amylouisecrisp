@@ -21,7 +21,10 @@ function alc_links() {
 		'slides'   => array( '🖼️ Homepage slideshow', $customize( 'alc_home_slides' ) ),
 		'video'    => array( '▶️ Watch & Cook Along video', $customize( 'alc_home_video' ) ),
 		'about'    => array( '👋 Edit my About page', $about ? get_edit_post_link( $about->ID, 'raw' ) : admin_url( 'edit.php?post_type=page' ) ),
-		'news'     => array( '💌 Newsletter sign-up', $customize( 'alc_newsletter' ) ),
+		'mailer'   => array( '💌 Connect MailerLite', admin_url( 'options-general.php?page=alc-newsletter' ) ),
+		'news'     => array( '✏️ Newsletter box wording', $customize( 'alc_newsletter' ) ),
+		'extras'   => array( '🍪 Tagline, Amazon & work with me', $customize( 'alc_extras' ) ),
+		'tags'     => array( '🏷️ Recipe tags', admin_url( 'edit-tags.php?taxonomy=recipe_tag&post_type=recipe' ) ),
 		'social'   => array( '📱 Social media links', $customize( 'alc_social' ) ),
 		'logo'     => array( '✨ Logo, fonts & site name', $customize( 'title_tagline' ) ),
 		'menu'     => array( '🧭 Menus', admin_url( 'nav-menus.php' ) ),
@@ -73,20 +76,37 @@ function alc_guide_page() {
 			<ol>
 				<li>Go to <?php echo $a( 'add' ); // phpcs:ignore ?>.</li>
 				<li>Type the <strong>recipe name</strong> at the top.</li>
-				<li>Fill in <strong>Recipe details</strong>: description, times, servings, ingredients (one per line), method (one step per line), tips and an optional YouTube link.</li>
-				<li>Tick the <strong>Collections</strong> it belongs to (on the right). It can be in more than one.</li>
-				<li>Click <strong>Choose recipe photo</strong> (on the right) and upload or pick a photo.</li>
+				<li>Write <strong>your notes</strong> in the big editor (substitutions, serving suggestions, freezing, FAQs…). The headings are there to get you started. For FAQs use the <em>Details</em> block: question on top, answer underneath.</li>
+				<li>Fill in <strong>Recipe details</strong> below it: introduction, description, times, servings (or what it makes, e.g. <code>10</code> <code>cookies</code>), ingredients (one per line), method (one step per line), tips and an optional YouTube link. The optional <em>Recipe at a glance</em> boxes add a summary box under the recipe.</li>
+				<li>In the sidebar, tick the <strong>Collections</strong> it belongs to and add <strong>Tags</strong> such as <em>Freezer-friendly</em> or <em>Vegetarian</em> (they become handy filters on the Recipes page).</li>
+				<li>Set the <strong>Recipe photo</strong> (sidebar). No photo yet? A “Photo coming soon” tile shows until you add one.</li>
 				<li>Click <strong>Publish</strong>.</li>
 			</ol>
 			<p>That’s it. The recipe gets its own page, appears on the Recipes page, in search and the mood picker, and the newest recipe shows on the homepage. Cook Mode, the servings changer and the ingredient checklist are all created for you.</p>
 			<h3>Handy tips for the recipe boxes</h3>
 			<ul>
-				<li><strong>Ingredients:</strong> start each line with the amount, e.g. <code>300g pasta</code>, <code>2 tbsp olive oil</code>, <code>½ jar pesto</code>. Lines without an amount (like “salt and pepper”) are fine too.</li>
+				<li><strong>Ingredients:</strong> start each line with the amount, e.g. <code>300g pasta</code>, <code>2 tbsp olive oil</code>, <code>½ jar pesto</code>, <code>600–800g stewing beef</code> or <code>Approx. 1 litre water</code>. Lines without an amount (like “salt and pepper”) are fine too.</li>
 				<li><strong>Groups:</strong> a line ending with a colon starts a new group, e.g. <code>For the sauce:</code></li>
-				<li><strong>Timers:</strong> add <code>[10 min]</code> at the end of a method step and Cook Mode will have a 10-minute timer ready on that step.</li>
+				<li><strong>Timers:</strong> add <code>[10 min]</code> (or <code>[6 hr]</code>) at the end of a method step and Cook Mode will have that timer ready on that step.</li>
 				<li><strong>Check it:</strong> after saving, the box <em>“How your recipe will look in Cook Mode”</em> shows exactly how it was read.</li>
 				<li><strong>Drafts:</strong> click <em>Save Draft</em> to finish later. Use <em>Preview</em> to see it before publishing.</li>
 			</ul>
+		</div>
+
+		<div class="alc-card">
+			<h2>💌 Newsletter (MailerLite)</h2>
+			<p>Sign-up boxes on the homepage, under every recipe and in the footer add people straight to your MailerLite list.</p>
+			<ol>
+				<li>In MailerLite: <strong>Integrations → API → Generate new token</strong>, and copy it.</li>
+				<li>Here: <?php echo $a( 'mailer' ); // phpcs:ignore ?>, paste the token, <em>Save</em>, then choose the group for new subscribers.</li>
+				<li>Recommended: turn on <strong>double opt-in</strong> in MailerLite (Account settings → Subscribe settings).</li>
+			</ol>
+			<p>Change the wording of the boxes in <?php echo $a( 'news' ); // phpcs:ignore ?>.</p>
+		</div>
+
+		<div class="alc-card">
+			<h2>🍪 Tagline, Amazon Storefront &amp; brand enquiries</h2>
+			<p><?php echo $a( 'extras' ); // phpcs:ignore ?>: the <em>Family recipes you’ll actually make</em> band above the footer, the “Made this recipe?” box under recipes, Ellie’s email for business enquiries, and the Amazon button and disclosure. The Storefront address is with your <?php echo $a( 'social' ); // phpcs:ignore ?>.</p>
 		</div>
 
 		<div class="alc-card">

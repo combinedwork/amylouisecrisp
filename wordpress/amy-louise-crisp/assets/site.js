@@ -15,17 +15,20 @@
   const recipeUrl = r => r.url || L.recipe + encodeURIComponent(r.slug);
   const catUrl = slug => L.recipes + '#' + slug;
   // words a recipe can be found by: title, collections, keywords and ingredient names
-  const kw = r => [r.title, r.keywords || '', r.categories.map(x => (cat(x)||{}).name || '').join(' '), (r.ingredients || []).flatMap(g => g.items.map(i => i[2])).join(' ')].join(' ').toLowerCase();
+  const kw = r => [r.title, r.keywords || '', (r.tags || []).join(' '), r.categories.map(x => (cat(x)||{}).name || '').join(' '), (r.ingredients || []).flatMap(g => g.items.map(i => i[2])).join(' ')].join(' ').toLowerCase();
   const inCat = slug => D.recipes.filter(r => r.categories.includes(slug));
   const time = m => m>=60 ? (m%60 ? `${Math.floor(m/60)} hr ${m%60} mins` : `${m/60} hr${m>=120?'s':''}`) : `${m} mins`;
+  // "Serves 4", "Serves 4–6", "Makes 10 cookies"
+  const yieldText = r => r.servesUnit ? `Makes ${r.servesLabel || r.serves} ${r.servesUnit}` : `Serves ${r.servesLabel || r.serves}`;
+  const noPhoto = '<span class="no-photo"><small>Photo coming soon</small></span>';
   const heartSvg = '<svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
   const catThumb = c => c.image ? `<img src="${esc(c.image)}" alt="" style="object-position:${c.pos||'50% 50%'}">` : c.seasonal ? `<span class="festive-art" aria-hidden="true">${D.season.emoji||'✨'}</span>` : `<span class="festive-art plain" aria-hidden="true">${esc(c.name.charAt(0))}</span>`;
   const cardHTML = (r, extra='') => {
     const c = cat(r.categories[0]) || { name: 'Recipe' };
     return `<div class="card ${extra}" data-id="${r.slug}" data-cats="${r.categories.join(' ')}">
       <button class="heart" aria-label="Save ${esc(r.title)}">${heartSvg}</button>
-      <a href="${esc(recipeUrl(r))}"><div class="ph">${r.image ? `<img src="${esc(r.image)}" alt="${esc(r.title)}" style="object-position:${r.imagePos||'50% 50%'}" loading="lazy">` : `<span class="festive-art plain" aria-hidden="true">${esc(r.title.charAt(0))}</span>`}${r.isNew?'<span class="badge">New</span>':''}</div>
-      <span class="label">${esc(c.name)}</span><h3>${esc(r.title)}</h3><span class="meta">${time(r.prep+r.cook)} · Serves ${r.serves}</span>
+      <a href="${esc(recipeUrl(r))}"><div class="ph">${r.image ? `<img src="${esc(r.image)}" alt="${esc(r.title)}" style="object-position:${r.imagePos||'50% 50%'}" loading="lazy">` : noPhoto}${r.isNew?'<span class="badge">New</span>':''}</div>
+      <span class="label">${esc(c.name)}</span><h3>${esc(r.title)}</h3><span class="meta">${time(r.prep+r.cook)} · ${esc(yieldText(r))}</span>
       <span class="desc">${esc(r.summary)}</span></a></div>`;
   };
   const soonCard = (c, extra='') => `<div class="card soon-card ${extra}" data-id="soon-${c.slug}" data-cats="${c.slug}">
@@ -160,7 +163,7 @@
     $('#hint').style.display = q ? 'none' : '';
     hits = q ? INDEX.filter(r => (r.t+' '+r.k).toLowerCase().includes(q)) : [];
     sel=0;
-    $('#results').innerHTML = q ? (hits.length ? hits.map((r,i)=>`<a class="result${i===0?' sel':''}" href="${r.href}" data-i="${i}"><div class="th"><img src="${r.img}" alt=""></div><div><b>${hl(r.t,q)}</b><span class="meta">${r.s}</span></div></a>`).join('')
+    $('#results').innerHTML = q ? (hits.length ? hits.map((r,i)=>`<a class="result${i===0?' sel':''}" href="${r.href}" data-i="${i}"><div class="th">${r.img ? `<img src="${esc(r.img)}" alt="">` : '<span class="no-photo" aria-hidden="true"></span>'}</div><div><b>${hl(r.t,q)}</b><span class="meta">${r.s}</span></div></a>`).join('')
       : `<div class="hint">No recipes for “${esc(q)}” yet. Amy’s adding new ones all the time!</div>`) : '';
   };
   const openSearch = () => { $('#searchOv').classList.add('open'); document.body.classList.add('lock'); $('#q').value=''; doSearch(); setTimeout(()=>$('#q').focus(),50); };
@@ -179,19 +182,44 @@
     if(e.key==='/' && !document.body.classList.contains('lock') && !document.body.classList.contains('drawer-open') && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){ e.preventDefault(); openSearch(); }
   });
 
-  /* newsletter */
-  const nf = $('#newsForm');
-  if (nf) {
-    nf.onsubmit = e => {
-      e.preventDefault(); const em=$('#email'), v=em.value.trim();
-      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){ em.classList.add('bad'); $('#err').textContent='Please enter a valid email address.'; em.focus(); return; }
-      em.classList.remove('bad');
-      $('#newsWrap').innerHTML = '<p class="serif" style="font-size:28px;margin:0">Thank you! 💕</p><p style="margin-top:6px">You’re on the list. Look out for my next monthly email.</p>';
-    };
-    $('#email').oninput = () => { $('#email').classList.remove('bad'); $('#err').textContent=''; };
-  }
+  /* newsletter: every sign-up form on the page (homepage, footer, recipe pages).
+     In WordPress, D.newsletter.endpoint sends the email to MailerLite; the mock-up just says thank you. */
+  const NL = D.newsletter || {};
+  const thanks = (form, msg) => {
+    const box = form.closest('.news-slot') || form;
+    box.innerHTML = `<div class="news-thanks" role="status" tabindex="-1"><p class="serif">Thank you! 💕</p><p>${esc(msg || 'You’re on the list. Look out for my next monthly email.')}</p></div>`;
+    box.firstElementChild.focus({ preventScroll: true });
+  };
+  document.addEventListener('submit', async e => {
+    const form = e.target.closest('form.news-form'); if (!form) return;
+    e.preventDefault();
+    const em = form.querySelector('input[type=email]'), err = form.querySelector('.err'), btn = form.querySelector('button[type=submit]');
+    const v = em.value.trim(); const say = t => { if (err) err.textContent = t; };
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { em.classList.add('bad'); say('Please enter a valid email address.'); em.focus(); return; }
+    em.classList.remove('bad'); say('');
+    if (!NL.endpoint) { thanks(form); return; }  // mock-up: nothing is sent anywhere
+    btn.disabled = true; const label = btn.textContent; btn.textContent = 'Signing you up…';
+    try {
+      const hp = form.querySelector('[name=website]');
+      const res = await fetch(NL.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: v, website: hp ? hp.value : '', source: form.dataset.source || '', t: Date.now() - (+form.dataset.t || 0) }) });
+      const out = await res.json().catch(() => ({}));
+      if (res.ok && out.ok) { thanks(form, out.message); return; }
+      say(out.message || 'Sorry, that didn’t work. Please try again in a moment.');
+    } catch (x) { say('Sorry, that didn’t work. Please check your connection and try again.'); }
+    btn.disabled = false; btn.textContent = label;
+  });
+  document.addEventListener('input', e => {
+    const f = e.target.form; if (!f || !f.classList.contains('news-form') || e.target.type !== 'email') return;
+    e.target.classList.remove('bad'); const er = f.querySelector('.err'); if (er) er.textContent = '';
+  });
+  // when each form appeared: a "person" who signs up within a second is almost always a bot
+  $$('form.news-form').forEach(f => { f.dataset.t = Date.now(); });
+
+  // wide tables scroll sideways on phones: let keyboard users scroll them too
+  $$('.wp-block-table,.table-wrap').forEach(el => { if (!el.hasAttribute('tabindex')) { el.tabIndex = 0; el.setAttribute('role', 'region'); el.setAttribute('aria-label', 'Table'); } });
 
   syncFavs();
   window.ALC = { $, $$, store, toast, favs, toggleFav, onFavs: f => listeners.push(f), reveal, esc, swipe,
-    data: D, links: L, kw, cat, recipeUrl, catUrl, inCat, time, cardHTML, soonCard, catThumb, syncFavs };
+    data: D, links: L, kw, cat, recipeUrl, catUrl, inCat, time, cardHTML, soonCard, catThumb, syncFavs, yieldText };
 })();

@@ -32,3 +32,8 @@
 .alc-quick-grid a{background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:10px 12px;text-decoration:none;font-weight:600}
 .alc-quick-grid a:hover{border-color:#8baa9b;background:#eef4f0}
 @media (max-width:782px){.alc-row,.alc-row--2,.alc-preview{grid-template-columns:1fr}}
+
+.alc-more{border:1px solid #dcdcde;border-radius:6px;padding:10px 14px;margin:18px 0;background:#fbfbfb}
+.alc-more summary{cursor:pointer;font-weight:600;font-size:14px}
+.alc-more[open] summary{margin-bottom:6px}
+.alc-more input[type=text]{width:100%}

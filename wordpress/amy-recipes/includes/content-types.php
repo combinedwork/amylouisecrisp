@@ -35,8 +35,48 @@ function alc_register_content_types() {
 			'rewrite'       => array( 'slug' => 'recipe', 'with_front' => false ),
 			'menu_icon'     => 'dashicons-carrot',
 			'menu_position' => 4,
-			'supports'      => array( 'title', 'thumbnail', 'revisions' ),
+			'supports'      => array( 'title', 'editor', 'thumbnail', 'revisions' ),
 			'show_in_rest'  => true,
+			// Amy's notes below the recipe card: a starting layout for every new recipe
+			'template'      => array(
+				array( 'core/heading', array( 'content' => 'Ingredient substitutions &amp; variations' ) ),
+				array( 'core/list', array(), array( array( 'core/list-item', array( 'placeholder' => 'Ingredient: what you could use instead' ) ) ) ),
+				array( 'core/heading', array( 'content' => 'Serving suggestions' ) ),
+				array( 'core/paragraph', array( 'placeholder' => 'What do you serve it with?' ) ),
+				array( 'core/heading', array( 'content' => 'Make ahead' ) ),
+				array( 'core/paragraph', array( 'placeholder' => 'Can it be made ahead? How?' ) ),
+				array( 'core/heading', array( 'content' => 'Leftovers' ) ),
+				array( 'core/paragraph', array( 'placeholder' => 'How to store and reheat leftovers.' ) ),
+				array( 'core/heading', array( 'content' => 'Freezing' ) ),
+				array( 'core/paragraph', array( 'placeholder' => 'Can it be frozen? For how long? How to defrost?' ) ),
+				array( 'core/heading', array( 'content' => 'Frequently asked questions' ) ),
+				array( 'core/details', array( 'summary' => 'Type a question here' ), array( array( 'core/paragraph', array( 'placeholder' => 'And the answer here. Add more questions with the + button.' ) ) ) ),
+			),
+		)
+	);
+
+	register_taxonomy(
+		'recipe_tag',
+		'recipe',
+		array(
+			'labels'            => array(
+				'name'                       => 'Recipe Tags',
+				'singular_name'              => 'Recipe Tag',
+				'menu_name'                  => 'Tags',
+				'all_items'                  => 'All Tags',
+				'edit_item'                  => 'Edit Tag',
+				'add_new_item'               => 'Add New Tag',
+				'search_items'               => 'Search Tags',
+				'separate_items_with_commas' => 'e.g. Freezer-friendly, Vegetarian, Make-ahead',
+				'choose_from_most_used'      => 'Choose from the tags you use most',
+				'not_found'                  => 'No tags yet.',
+			),
+			'description'       => 'Handy filters on the Recipes page, e.g. Freezer-friendly or Vegetarian.',
+			'hierarchical'      => false,
+			'public'            => true,
+			'show_admin_column' => true,
+			'show_in_rest'      => true,
+			'rewrite'           => array( 'slug' => 'recipe-tag', 'with_front' => false ),
 		)
 	);
 
@@ -70,6 +110,11 @@ function alc_collection_redirect() {
 	if ( is_tax( 'recipe_collection' ) ) {
 		$term = get_queried_object();
 		wp_safe_redirect( get_post_type_archive_link( 'recipe' ) . '#' . $term->slug, 302 );
+		exit;
+	}
+	if ( is_tax( 'recipe_tag' ) ) {
+		$term = get_queried_object();
+		wp_safe_redirect( get_post_type_archive_link( 'recipe' ) . '#tag=' . sanitize_title( $term->name ), 302 );
 		exit;
 	}
 }

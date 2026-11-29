@@ -15,17 +15,19 @@ POLICY = [
     ('p', '<strong>Last updated:</strong> {DATE}'),
 
     ('h2', 'Who I am'),
-    ('p', 'This website is run by {SITE}. For anything to do with your personal information, email me at <a href="mailto:{EMAIL}">{EMAIL}</a>.'),
+    ('p', 'This website is run by {SITE}. For anything to do with your personal information, email me at <a href="mailto:{EMAIL}">{EMAIL}</a>. (For brand partnerships and business enquiries, please contact my manager, Ellie, at <a href="mailto:ellie@ballmgmt.co.uk">ellie@ballmgmt.co.uk</a>.)'),
 
     ('h2', 'What I collect and why'),
     ('h3', 'Newsletter'),
-    ('p', 'If you sign up, I collect your email address (and your name if you give it) so I can send my monthly email. My newsletter is sent using an email service provider, which stores your details on my behalf. I rely on your <strong>consent</strong>, and every email has an unsubscribe link. I keep your details until you unsubscribe.'),
+    ('p', 'If you sign up, I collect your email address so I can send my monthly email. My newsletter is sent using <strong>MailerLite</strong> (MailerLite Limited), which stores your details and the date you signed up on my behalf, and tells me in general terms whether emails are opened. I rely on your <strong>consent</strong>, and every email has an unsubscribe link. I keep your details until you unsubscribe. You can read <a href="https://www.mailerlite.com/legal/privacy-policy">MailerLite’s privacy policy</a>.'),
     ('h3', 'Emails and messages'),
     ('p', 'If you email me or use a contact form, I use what you send (usually your name, email address and message) to reply. I keep messages for as long as I need to deal with them, and then for a reasonable time in case you get back in touch. This is in my <strong>legitimate interest</strong> in replying to you.'),
     ('h3', 'Visitor statistics (only if you allow them)'),
     ('p', 'With your permission, I use analytics tools such as Google Analytics to see which recipes are popular and how people find the site. This collects information like the pages you visit, the type of device and browser you use, and your approximate location (town or region). It does not tell me who you are. I rely on your <strong>consent</strong>, which you can change at any time.'),
     ('h3', 'Advertising (only if you allow it)'),
     ('p', 'In the future I may show adverts to help keep my recipes free. If I do, and you allow advertising cookies, my advertising partner may use cookies and similar technologies to choose and measure adverts. I will name my advertising partner on this page when adverts start. I rely on your <strong>consent</strong>.'),
+    ('h3', 'Amazon links'),
+    ('p', 'Some links on this website, including my Amazon Storefront, are affiliate links. <strong>As an Amazon Associate I earn from qualifying purchases.</strong> This doesn’t cost you anything extra. If you click one of these links, you leave my website and Amazon may use cookies to record that you came from me, as described in Amazon’s privacy notice. I don’t receive any of your personal details from Amazon.'),
     ('h3', 'Recipe videos'),
     ('p', 'Recipe videos are hosted on YouTube. They use YouTube’s privacy-enhanced mode and only load when you press play and allow videos. YouTube may then set its own cookies, as described in Google’s privacy policy.'),
     ('h3', 'Saved recipes and settings'),
@@ -48,7 +50,7 @@ POLICY = [
     ('cookiebtn', 'Change my cookie settings'),
 
     ('h2', 'Who I share information with'),
-    ('p', 'I never sell your personal information. I only share it with trusted services that help me run the site, such as my website host, my newsletter provider, Google (for statistics and YouTube) and, if adverts are shown, my advertising partner. They may only use it to provide their service to me.'),
+    ('p', 'I never sell your personal information. I only share it with trusted services that help me run the site, such as my website host, MailerLite (my newsletter provider), Google (for statistics and YouTube) and, if adverts are shown, my advertising partner. They may only use it to provide their service to me.'),
     ('p', 'Some of these services are based outside the UK, for example in the USA. Where this happens, they use approved safeguards (such as the UK International Data Transfer Agreement or the UK–US data bridge) to protect your information.'),
 
     ('h2', 'Your rights'),
@@ -86,7 +88,7 @@ def to_html(items):
             out.append('<ul>' + ''.join(f'<li>{li}</li>' for li in val) + '</ul>')
         elif kind == 'table':
             head, *rows = val
-            out.append('<div class="table-wrap"><table><thead><tr>' + ''.join(f'<th>{h}</th>' for h in head) + '</tr></thead><tbody>'
+            out.append('<div class="table-wrap" tabindex="0" role="region" aria-label="Cookies used on this website"><table><thead><tr>' + ''.join(f'<th>{h}</th>' for h in head) + '</tr></thead><tbody>'
                        + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows) + '</tbody></table></div>')
         elif kind == 'cookiebtn':
             out.append(f'<p><a class="btn line cookie-btn" href="#cookie-settings" data-cookie-settings>{val}</a></p>')

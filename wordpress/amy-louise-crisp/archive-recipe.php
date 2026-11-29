@@ -27,6 +27,7 @@ get_header();
         </div>
       </div>
       <div class="filters" id="filters"></div>
+      <div class="tag-filters" id="tagFilters" role="group" aria-label="Handy filters" hidden></div>
       <div class="cat-intro" id="catIntro"><div class="th" id="ciTh"></div><div><h3 id="ciTitle"></h3><p id="ciText"></p></div></div>
       <h2 class="sr-only">Recipes</h2>
       <p class="result-count" id="count" aria-live="polite"></p>

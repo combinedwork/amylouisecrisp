@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ALC_THEME_VERSION', '1.0.0' );
+define( 'ALC_THEME_VERSION', '1.1.0' );
 
 require get_template_directory() . '/inc/customizer.php';
 require get_template_directory() . '/inc/setup.php';
@@ -39,6 +39,50 @@ function alc_mod( $key ) {
 /** "Family recipes you’ll *actually* make" → highlights the starred word. */
 function alc_highlight( $text ) {
 	return preg_replace( '/\*([^*]+)\*/', '<em>$1</em>', esc_html( $text ) );
+}
+
+/** Small icons for the social links. */
+function alc_icon( $name ) {
+	$i = array(
+		'instagram' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
+		'tiktok'    => '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 3c.4 2.2 1.8 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.2v6.6a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.3a2.4 2.4 0 1 0 1.5 2.2V3z"/></svg>',
+		'facebook'  => '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v7h4v-7h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg>',
+		'youtube'   => '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>',
+		'pinterest' => '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.5 2.1-.8 3.3-.2 1 .5 1.8 1.5 1.8 1.8 0 3.1-1.9 3.1-4.6 0-2.4-1.7-4.1-4.2-4.1-2.9 0-4.5 2.1-4.5 4.4 0 .9.3 1.8.8 2.3l.1.4-.3 1.1c0 .2-.2.3-.4.2-1.3-.6-2.1-2.5-2.1-4C5.6 8.2 8 5 12.6 5c3.7 0 6.5 2.6 6.5 6.2 0 3.7-2.3 6.6-5.5 6.6-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1 0 12 2z"/></svg>',
+		'amazon'    => '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M9 13.5c1.8 1.4 4.2 1.4 6 0"/></svg>',
+	);
+	return isset( $i[ $name ] ) ? $i[ $name ] : '';
+}
+
+/** Social icons (Customise → Social media links), used in the footer, menu, recipes and About page. */
+function alc_social_links() {
+	$links = array(
+		'alc_instagram' => array( 'Instagram', 'instagram' ),
+		'alc_tiktok'    => array( 'TikTok', 'tiktok' ),
+		'alc_facebook'  => array( 'Facebook', 'facebook' ),
+		'alc_youtube'   => array( 'YouTube', 'youtube' ),
+		'alc_pinterest' => array( 'Pinterest', 'pinterest' ),
+		'alc_amazon'    => array( 'My Amazon Storefront', 'amazon' ),
+	);
+	$out = '';
+	foreach ( $links as $key => $l ) {
+		$url = alc_mod( $key );
+		if ( $url ) {
+			$out .= sprintf( '<a href="%s" aria-label="%s" target="_blank" rel="noopener%s">%s</a>', esc_url( $url ), esc_attr( $l[0] ), 'amazon' === $l[1] ? ' sponsored' : '', alc_icon( $l[1] ) );
+		}
+	}
+	return $out;
+}
+
+/** Where to centre the theme's own photos when they're cropped (so Amy stays in the picture). */
+function alc_img_pos( $url ) {
+	$pos = array( 'amy-mug-smile' => '86% 40%', 'amy-pesto-pan' => '22% 45%', 'amy-kitchen-mug' => '52% 40%', 'amy-cookies' => '52% 40%', 'cheesy-forkful' => '58% 50%', 'pasta' => '35% 50%', 'hero' => '68% 50%' );
+	foreach ( $pos as $name => $p ) {
+		if ( false !== strpos( (string) $url, '/' . $name ) ) {
+			return $p;
+		}
+	}
+	return '50% 50%';
 }
 
 function alc_theme_img( $file ) {
@@ -142,7 +186,8 @@ function alc_menu_fallback() {
 function alc_footer_fallback() {
 	echo '<ul>';
 	printf( '<li><a href="%s">About Me</a></li>', esc_url( alc_about_url() ) );
-	printf( '<li><a href="%s">Newsletter</a></li>', esc_url( home_url( '/#newsletter' ) ) );
+	printf( '<li><a href="%s">Work with me</a></li>', esc_url( alc_about_url() . '#work' ) );
+	printf( '<li><a href="%s">Newsletter</a></li>', '#newsletter' );
 	echo '</ul>';
 }
 

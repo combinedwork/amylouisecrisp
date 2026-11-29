@@ -12,7 +12,7 @@ function alc_defaults() {
 		// Top of the homepage
 		'hero_eyebrow'    => 'Welcome to Amy Louise Crisp',
 		'hero_heading'    => 'Family recipes you’ll *actually* make',
-		'hero_text1'      => 'Hi, I’m Amy! A mum of two who loves sharing easy family dinners, delicious baking and lunchbox inspiration.',
+		'hero_text1'      => 'Hi, I’m Amy! A mum of two, wife and food content creator who loves sharing easy family dinners, delicious baking and lunchbox inspiration.',
 		'hero_text2'      => 'Cooking from scratch doesn’t need to be complicated, expensive or take hours in the kitchen. So grab a cuppa and find something delicious to make!',
 		'hero_btn1'       => 'Browse Recipes',
 		'hero_btn2'       => 'About Me',
@@ -23,10 +23,10 @@ function alc_defaults() {
 		'coll_heading'    => 'Something a little different',
 		'latest_eyebrow'  => 'Fresh from my kitchen',
 		'latest_heading'  => 'Latest Recipes',
-		'about_image'     => alc_theme_img( 'sq-21.jpg' ),
+		'about_image'     => alc_theme_img( 'amy-mug-smile.jpg' ),
 		'about_eyebrow'   => 'About Me',
 		'about_heading'   => 'Hi, I’m Amy!',
-		'about_text'      => "I’m a mum of two who loves sharing easy family dinners, delicious baking and lunchbox inspiration.\n\nI believe cooking from scratch doesn’t need to be complicated, expensive or take hours in the kitchen. Here you’ll find simple, family-friendly recipes you’ll actually want to make again and again!",
+		'about_text'      => "I’m a mum of two, wife and food content creator who loves sharing easy family dinners, delicious baking and lunchbox inspiration.\n\nMy aim is simple: to share family recipes you’ll actually make!",
 		'about_sign'      => 'Amy x',
 		'about_btn'       => 'Read my story',
 		// Slideshow
@@ -41,12 +41,12 @@ function alc_defaults() {
 		'slide2_sub'      => 'Your takeaway favourites, made at home',
 		'slide2_badge'    => '',
 		'slide2_link'     => '',
-		'slide3_image'    => alc_theme_img( 'sq-21.jpg' ),
-		'slide3_title'    => 'Baking',
-		'slide3_sub'      => 'Bakes and treats for the tin',
+		'slide3_image'    => alc_theme_img( 'amy-pesto-pan.jpg' ),
+		'slide3_title'    => 'Easy Family Dinners',
+		'slide3_sub'      => 'Weeknight wins the whole family will love',
 		'slide3_badge'    => '',
 		'slide3_link'     => '',
-		'slide4_image'    => alc_theme_img( 'hero.jpg' ),
+		'slide4_image'    => alc_theme_img( 'amy-kitchen-mug.jpg' ),
 		'slide4_title'    => 'Hi, I’m Amy!',
 		'slide4_sub'      => 'Meet the cook behind the recipes',
 		'slide4_badge'    => '',
@@ -67,12 +67,28 @@ function alc_defaults() {
 		'news_text'       => 'Once a month I’ll send you a little round-up of new recipes, family favourites and anything else I think you’ll enjoy. No spam, just good food.',
 		'news_small'      => 'One email a month. Unsubscribe anytime.',
 		'news_embed'      => '',
+		'news_foot_heading'   => 'Get my monthly recipe round-up',
+		'news_foot_text'      => 'New recipes and family favourites, straight to your inbox once a month.',
+		'news_recipe_eyebrow' => 'Never miss a recipe',
+		'news_recipe_heading' => 'Get my monthly recipe round-up',
+		'news_recipe_text'    => 'New recipes, family favourites and lunchbox ideas, straight to your inbox once a month.',
+		// Recipe pages
+		'tagme_eyebrow'   => 'Made this recipe?',
+		'tagme_heading'   => 'I’d love to see it!',
+		'tagme_text'      => 'Tag me @amylouisecrisp.x on Instagram and TikTok so I can see what you’ve been cooking.',
+		// Tagline, work with me, Amazon
+		'tagline_band'    => 'Family recipes you’ll actually make',
+		'biz_email'       => 'ellie@ballmgmt.co.uk',
+		'biz_text_short'  => 'Please contact my manager, Ellie:',
+		'amazon_label'    => 'Shop my kitchen favourites',
+		'amazon_disclosure' => 'As an Amazon Associate I earn from qualifying purchases.',
 		// Social
 		'alc_instagram'   => 'https://www.instagram.com/amylouisecrisp.x/',
 		'alc_facebook'    => 'https://www.facebook.com/profile.php?id=61556348852629',
 		'alc_pinterest'   => '',
 		'alc_tiktok'      => 'https://www.tiktok.com/@amylouisecrisp.x',
 		'alc_youtube'     => 'https://www.youtube.com/channel/UCjtX0o8ZOkc6L4hd2mzneVA',
+		'alc_amazon'      => 'https://amzn.to/49fvUS9',
 		'footer_logo'     => alc_theme_img( 'logo/logo-full.png' ),
 	);
 }
@@ -98,6 +114,7 @@ add_action( 'customize_register', function ( $wp ) {
 			'select'   => 'absint',
 			'embed'    => 'alc_sanitize_embed',
 			'upload'   => 'esc_url_raw',
+			'email'    => 'sanitize_email',
 		);
 		$wp->add_setting( $key, array( 'default' => $d[ $key ] ?? '', 'sanitize_callback' => $sanitize[ $type ], 'transport' => 'refresh' ) );
 		$args = array_merge( array( 'section' => $section, 'label' => $label, 'description' => $desc ), $extra );
@@ -106,7 +123,7 @@ add_action( 'customize_register', function ( $wp ) {
 		} elseif ( 'upload' === $type ) {
 			$wp->add_control( new WP_Customize_Upload_Control( $wp, $key, $args ) );
 		} else {
-			$args['type'] = 'embed' === $type ? 'textarea' : $type;
+			$args['type'] = 'embed' === $type ? 'textarea' : ( 'email' === $type ? 'email' : $type );
 			$wp->add_control( $key, $args );
 		}
 	};
@@ -162,12 +179,28 @@ add_action( 'customize_register', function ( $wp ) {
 	$add( 'alc_home_video', 'video_recipe', '“Get the Recipe” button goes to', 'select', '', array( 'choices' => $recipes ) );
 
 	// Newsletter
-	$wp->add_section( 'alc_newsletter', array( 'title' => '💌 Newsletter sign-up', 'priority' => 25, 'description' => 'Shown at the bottom of every page.' ) );
-	$add( 'alc_newsletter', 'news_eyebrow', 'Small heading' );
-	$add( 'alc_newsletter', 'news_heading', 'Heading' );
-	$add( 'alc_newsletter', 'news_text', 'Text', 'textarea' );
+	$wp->add_section( 'alc_newsletter', array( 'title' => '💌 Newsletter sign-up', 'priority' => 25, 'description' => 'Sign-up boxes appear on the homepage, under every recipe and in the footer. They add people to your MailerLite list once it’s connected in Settings → Newsletter (MailerLite).' ) );
+	$add( 'alc_newsletter', 'news_eyebrow', 'Homepage box: small heading' );
+	$add( 'alc_newsletter', 'news_heading', 'Homepage box: heading' );
+	$add( 'alc_newsletter', 'news_text', 'Homepage box: text', 'textarea' );
 	$add( 'alc_newsletter', 'news_small', 'Small print' );
-	$add( 'alc_newsletter', 'news_embed', 'Sign-up form code', 'embed', 'Paste the form code or shortcode from MailerLite, Kit or Mailchimp here. Until you do, a sample form is shown that doesn’t save emails.' );
+	$add( 'alc_newsletter', 'news_recipe_eyebrow', 'Recipe pages: small heading' );
+	$add( 'alc_newsletter', 'news_recipe_heading', 'Recipe pages: heading' );
+	$add( 'alc_newsletter', 'news_recipe_text', 'Recipe pages: text', 'textarea' );
+	$add( 'alc_newsletter', 'news_foot_heading', 'Footer: heading' );
+	$add( 'alc_newsletter', 'news_foot_text', 'Footer: text' );
+	$add( 'alc_newsletter', 'news_embed', 'Homepage box: MailerLite form code (optional)', 'embed', 'Not needed once MailerLite is connected. Only paste MailerLite’s own form code here if you’d rather use their form in the homepage box.' );
+
+	// Recipe pages, tagline and business enquiries
+	$wp->add_section( 'alc_extras', array( 'title' => '🍪 Tagline, recipes & work with me', 'priority' => 27 ) );
+	$add( 'alc_extras', 'tagline_band', 'Tagline band (above the footer)', 'text', 'Shown in capitals on every page. Leave blank to hide it.' );
+	$add( 'alc_extras', 'tagme_eyebrow', '“Made this?” box: small heading', 'text', 'Shown under every recipe with your social icons.' );
+	$add( 'alc_extras', 'tagme_heading', '“Made this?” box: heading' );
+	$add( 'alc_extras', 'tagme_text', '“Made this?” box: text', 'textarea' );
+	$add( 'alc_extras', 'biz_email', 'Business enquiries email', 'email', 'Shown in the footer for brand partnerships. Leave blank to hide it.' );
+	$add( 'alc_extras', 'biz_text_short', 'Business enquiries wording (before the email)' );
+	$add( 'alc_extras', 'amazon_label', 'Amazon button wording' );
+	$add( 'alc_extras', 'amazon_disclosure', 'Amazon disclosure (footer small print)', 'text', 'Amazon requires this sentence wherever your Storefront link appears.' );
 
 	// Social
 	$wp->add_section( 'alc_social', array( 'title' => '📱 Social media links', 'priority' => 26, 'description' => 'Paste the full web address of each profile. Leave blank to hide an icon.' ) );
@@ -176,6 +209,7 @@ add_action( 'customize_register', function ( $wp ) {
 	$add( 'alc_social', 'alc_pinterest', 'Pinterest', 'url' );
 	$add( 'alc_social', 'alc_tiktok', 'TikTok', 'url' );
 	$add( 'alc_social', 'alc_youtube', 'YouTube channel', 'url', 'Also used for the “Visit my YouTube channel” button.' );
+	$add( 'alc_social', 'alc_amazon', 'Amazon Storefront', 'url', 'Shown with the social icons and as a “Shop my kitchen favourites” button in the footer.' );
 
 	// Font (Site Identity)
 	$wp->add_setting( 'alc_font_file', array( 'default' => '', 'sanitize_callback' => 'esc_url_raw' ) );

@@ -18,12 +18,20 @@ $human  = $mins >= 60 ? floor( $mins / 60 ) . ' hr' . ( $mins % 60 ? ' ' . ( $mi
 $auto = array(
 	1 => array( 'title' => $latest ? get_the_title( $latest ) : 'Recipes', 'sub' => $latest ? 'New recipe · ready in ' . $human : 'Family recipes you’ll actually make', 'link' => $latest ? get_permalink( $latest ) : alc_recipes_url(), 'dot' => $mins ? ( $mins >= 100 ? round( $mins / 60 ) . 'h' : (string) $mins ) : '' ),
 	2 => array( 'link' => alc_recipes_url( 'fakeaways' ) ),
-	3 => array( 'link' => alc_recipes_url( 'baking' ) ),
+	3 => array( 'link' => alc_recipes_url( 'easy-family-dinners' ) ),
 	4 => array( 'link' => alc_about_url() ),
 );
 $slides = array();
 for ( $i = 1; $i <= 4; $i++ ) {
 	$img = alc_mod( "slide{$i}_image" );
+	// Slide 1 shows the newest recipe's photo, unless a different photo has been chosen
+	if ( 1 === $i && ! get_theme_mod( 'slide1_image' ) && ! alc_mod( 'slide1_title' ) ) {
+		if ( $latest && has_post_thumbnail( $latest ) ) {
+			$img = get_the_post_thumbnail_url( $latest, 'large' );
+		} else {
+			$auto[1] = array( 'title' => 'Recipes', 'sub' => 'Family recipes you’ll actually make', 'link' => alc_recipes_url(), 'dot' => '' );
+		}
+	}
 	if ( ! $img ) {
 		continue;
 	}
@@ -56,7 +64,7 @@ $vlink   = $vrecipe && get_post( $vrecipe ) ? get_permalink( $vrecipe ) : ( $lat
       <div class="hero-img reveal carousel" id="carousel" role="region" aria-roledescription="carousel" aria-label="Featured recipes" tabindex="0" data-seconds="<?php echo esc_attr( max( 2, (int) alc_mod( 'slides_seconds' ) ) ); ?>">
         <div class="frame">
           <?php foreach ( $slides as $i => $s ) : ?>
-            <div class="slide<?php echo 0 === $i ? ' on' : ''; ?>" aria-roledescription="slide" aria-label="<?php echo esc_attr( ( $i + 1 ) . ' of ' . $n ); ?>"<?php echo $i ? ' aria-hidden="true"' : ''; ?> data-title="<?php echo esc_attr( $s['title'] ); ?>" data-sub="<?php echo esc_attr( $s['sub'] ); ?>" data-href="<?php echo esc_url( $s['link'] ); ?>"<?php echo $s['dot'] ? ' data-dot="' . esc_attr( $s['dot'] ) . '"' : ''; ?>><img src="<?php echo esc_url( $s['img'] ); ?>" alt="<?php echo esc_attr( $s['title'] ); ?>"<?php echo $i ? ' loading="lazy"' : ''; ?>></div>
+            <div class="slide<?php echo 0 === $i ? ' on' : ''; ?>" aria-roledescription="slide" aria-label="<?php echo esc_attr( ( $i + 1 ) . ' of ' . $n ); ?>"<?php echo $i ? ' aria-hidden="true"' : ''; ?> data-title="<?php echo esc_attr( $s['title'] ); ?>" data-sub="<?php echo esc_attr( $s['sub'] ); ?>" data-href="<?php echo esc_url( $s['link'] ); ?>"<?php echo $s['dot'] ? ' data-dot="' . esc_attr( $s['dot'] ) . '"' : ''; ?>><img src="<?php echo esc_url( $s['img'] ); ?>" alt="<?php echo esc_attr( $s['title'] ); ?>" style="object-position:<?php echo esc_attr( alc_img_pos( $s['img'] ) ); ?>"<?php echo $i ? ' loading="lazy"' : ''; ?>></div>
           <?php endforeach; ?>
           <?php if ( $n > 1 ) : ?>
           <button class="car-btn prev" aria-label="Previous slide"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -134,9 +142,11 @@ $vlink   = $vrecipe && get_post( $vrecipe ) ? get_permalink( $vrecipe ) : ( $lat
 
   <div class="wrap"><?php alc_ad( 'home_2' ); ?></div>
 
+  <?php get_template_part( 'template-parts/newsletter', null, array( 'variant' => 'section' ) ); ?>
+
   <section class="about" id="about">
     <div class="wrap about-grid">
-      <div class="ph reveal"><img src="<?php echo esc_url( alc_mod( 'about_image' ) ); ?>" alt="<?php echo esc_attr( alc_mod( 'about_heading' ) ); ?>"></div>
+      <div class="ph reveal"><img src="<?php echo esc_url( alc_mod( 'about_image' ) ); ?>" alt="<?php echo esc_attr( alc_mod( 'about_heading' ) ); ?>" style="object-position:<?php echo esc_attr( alc_img_pos( alc_mod( 'about_image' ) ) ); ?>" loading="lazy"></div>
       <div class="reveal">
         <span class="eyebrow"><?php echo esc_html( alc_mod( 'about_eyebrow' ) ); ?></span>
         <h2><?php echo esc_html( alc_mod( 'about_heading' ) ); ?></h2>

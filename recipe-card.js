@@ -13,11 +13,13 @@
     if (f < .07) return String(w || ''); if (k) return (w || '') + m[k];
     if (Math.abs(f - 1/3) < .05) return (w || '') + '⅓'; if (Math.abs(f - 2/3) < .05) return (w || '') + '⅔';
     return n.toFixed(1); };
-  const amount = (q, u, s, base) => { if (q == null) return ''; const v = q * s / base;
-    if (u === 'g' || u === 'ml') return Math.max(5, Math.round(v / 5) * 5) + u + ' ';
-    // counted things (eggs, onions, sausages) round to whole numbers once there's at least one
-    if (!u && v >= 1) return Math.round(v) + ' ';
-    return fr(Math.max(.25, Math.round(v * 4) / 4)) + (u ? ' ' + u : '') + ' '; };
+  // g and ml round to the nearest 5; counted things (eggs, onions) to whole numbers; the rest to the nearest ¼
+  const num = (v, u) => u === 'g' || u === 'ml' ? String(Math.max(5, Math.round(v / 5) * 5))
+    : !u && v >= 1 ? String(Math.round(v)) : fr(Math.max(.25, Math.round(v * 4) / 4));
+  // q is a number, a range like [600, 800], or null (no amount); pre is a word like "Approx."
+  const amount = (q, u, s, base, pre) => { if (q == null) return ''; const k = s / base;
+    const n = Array.isArray(q) ? num(q[0] * k, u) + '–' + num(q[1] * k, u) : num(q * k, u);
+    return (pre ? pre + ' ' : '') + n + (u ? (u === 'g' || u === 'ml' ? '' : ' ') + u : '') + ' '; };
   const timerLabel = m => m >= 60 ? (m % 60 ? `${Math.floor(m / 60)} hr ${m % 60} min` : `${m / 60} hr`) : `${m} min`;
   const play = s => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>`;
 
@@ -26,7 +28,7 @@
   const openOnYouTube = id => { const a = document.createElement('a'); a.href = 'https://youtu.be/' + id; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove(); };
   const posterHTML = (v, img, pos, label, sub, size) => `
     <button class="video-poster" aria-label="Play video: ${esc(v.title)}">
-      <img src="${esc(img || '')}" alt="" style="object-position:${esc(pos || '50% 50%')}">
+      ${img ? `<img src="${esc(img)}" alt="" style="object-position:${esc(pos || '50% 50%')}">` : '<span class="no-photo" aria-hidden="true"></span>'}
       <span class="play">${play(size || 26)}</span>
       <span class="video-label"><b>${esc(label)}</b><small>${esc(framed ? 'Opens on YouTube ↗' : sub)}</small></span>
     </button>`;
@@ -96,19 +98,30 @@
   const stepTimer = i => ((R.timers || {})[i + 1] || 0) * 60;
   const allItems = () => R.ingredients.flatMap(g => g.items);
   // Cook Mode shows each ingredient on the step where it is first used, scaled to the chosen servings
-  const STOP = ['dried', 'white', 'green', 'plain', 'fresh', 'large', 'small', 'extra'];
+  const STOP = ['dried', 'white', 'green', 'plain', 'fresh', 'large', 'small', 'extra', 'baking', 'finely', 'chopped', 'diced', 'sliced', 'softened', 'melted', 'ground'];
   let firstUse = [];
+  // Which step first uses each ingredient: the first step naming all its key words ("baking powder", "beef stock"),
+  // else the first naming its main word ("sugar" for light brown sugar), else the first naming any of them.
+  const keyWords = n => n.toLowerCase().replace(/\([^)]*\)/g, ' ').split(',')[0].split(/\s+or\s+/)[0]
+    .split(/[^a-z]+/).filter(w => w.length > 2 && !STOP.includes(w)).map(w => w.replace(/(es|s)$/, ''));
   const mapIngredients = () => {
-    const seen = new Set();
-    firstUse = steps.map(s => { const t = s.toLowerCase();
-      return allItems().filter((it, idx) => { const [q, , n] = it; if (q == null || seen.has(idx)) return false;
-        const words = n.split(',')[0].toLowerCase().split(/\s+/).filter(w => w.length > 3 && !STOP.includes(w));
-        if (words.some(w => t.includes(w.replace(/s$/, '')))) { seen.add(idx); return true; } return false; }); });
+    const texts = steps.map(s => s.toLowerCase());
+    const has = (i, w) => texts[i].includes(w);
+    firstUse = steps.map(() => []);
+    allItems().forEach(it => { if (it[0] == null) return;
+      const words = keyWords(it[2]); if (!words.length) return;
+      const last = words[words.length - 1];
+      const find = test => texts.findIndex((t, i) => test(i));
+      let i = find(k => words.every(w => has(k, w)));
+      if (i < 0) i = find(k => has(k, last));
+      if (i < 0) i = find(k => words.some(w => has(k, w)));
+      if (i >= 0) firstUse[i].push(it);
+    });
   };
-  const ingsFor = i => (firstUse[i] || []).map(([q, u, n]) => `<span>${esc(amount(q, u, servesNow, R.serves))}${esc(n.split(',')[0])}</span>`).join('');
+  const ingsFor = i => (firstUse[i] || []).map(([q, u, n, pre]) => `<span>${esc(amount(q, u, servesNow, R.serves, pre))}${esc(n.split(',')[0])}</span>`).join('');
   const showStep = () => {
     $('#cookN').textContent = `Step ${cur + 1} of ${steps.length}`;
-    const p = $('#cookStep'); p.textContent = steps[cur]; p.style.animation = 'none'; void p.offsetWidth; p.style.animation = '';
+    const p = $('#cookStep'); p.textContent = steps[cur]; p.classList.toggle('long', steps[cur].length > 160); p.style.animation = 'none'; void p.offsetWidth; p.style.animation = '';
     const ings = ingsFor(cur); $('#cookIngs').innerHTML = ings ? `<small>You’ll need</small>${ings}` : '';
     $('#cookBar').style.width = ((cur + 1) / steps.length * 100) + '%';
     $('#prev').disabled = cur === 0;
@@ -149,19 +162,21 @@
   const renderRecipe = (host, r, opts = {}) => {
     const total = r.prep + r.cook;
     const cats = r.categories.map(cat).filter(Boolean);
+    const fact = (label, text) => `<div${String(text).length > 7 ? ' class="long"' : ''}><small>${label}</small><b>${esc(text)}</b></div>`;
+    const makes = !!r.servesUnit;
     const H = opts.h1 ? 'h1' : 'h2';
     host.innerHTML = `
     <div class="wrap rec">
-      <div class="ph reveal">${r.image ? `<img src="${esc(r.image)}" alt="${esc(r.title)}" style="object-position:${r.imagePos || '50% 50%'}">` : `<span class="festive-art plain" aria-hidden="true">${esc(r.title.charAt(0))}</span>`}</div>
+      <div class="ph reveal">${r.image ? `<img src="${esc(r.image)}" alt="${esc(r.title)}" style="object-position:${r.imagePos || '50% 50%'}">` : '<span class="no-photo"><small>Photo coming soon</small></span>'}</div>
       <div class="reveal">
         ${(opts.eyebrow || cats.length) ? `<span class="eyebrow">${esc(opts.eyebrow || cats.map(c => c.name).join(' · '))}</span>` : ''}
         <${H}>${esc(r.title)}</${H}>
         <p class="intro">${esc(r.summary)}</p>
         <div class="facts">
-          <div><small>Prep</small><b>${r.prep}m</b></div>
-          <div><small>Cook</small><b>${r.cook}m</b></div>
-          <div><small>Total</small><b>${total}m</b></div>
-          <div><small>Serves</small><span class="stepper"><button data-s="-1" aria-label="Fewer servings">−</button><b class="serves">${r.serves}</b><button data-s="1" aria-label="More servings">+</button></span></div>
+          ${fact('Prep', r.prepLabel || r.prep + 'm')}
+          ${fact('Cook', r.cookLabel || r.cook + 'm')}
+          ${fact('Total', r.totalLabel || total + 'm')}
+          <div class="serves-fact"><small>${makes ? 'Makes' : 'Serves'}</small><span class="stepper"><button data-s="-1" aria-label="${makes ? 'Make fewer' : 'Fewer servings'}">−</button><b class="serves">${esc(r.servesLabel || r.serves)}</b><button data-s="1" aria-label="${makes ? 'Make more' : 'More servings'}">+</button></span>${makes ? `<small class="unit">${esc(r.servesUnit)}</small>` : ''}</div>
         </div>
         <div class="actions">
           ${r.method.length ? `<button class="btn dark cook-btn">${play(18)}Start Cook Mode</button>` : ''}
@@ -193,12 +208,13 @@
     const q = s => host.querySelector(s), qa = s => [...host.querySelectorAll(s)];
     const note = () => { const n = checked.size; q('.ing-note').textContent = !TOTAL ? 'The ingredients are coming soon.' : n === 0 ? 'Tick things off as you gather them.' : n === TOTAL ? 'Everything’s ready. Time to cook! 🎉' : `${n} of ${TOTAL} gathered`; };
     const renderIng = () => { let h = '', i = 0;
-      r.ingredients.forEach(g => { h += `<div class="ing-group">${esc(g.group)}</div><ul class="ing">`;
-        g.items.forEach(([qq, u, n]) => { const id = i++; h += `<li><label><input type="checkbox" data-i="${id}" ${checked.has(id) ? 'checked' : ''}><span><span class="amt">${esc(amount(qq, u, serves, r.serves))}</span>${esc(n)}</span></label></li>`; });
+      r.ingredients.forEach(g => { h += `${g.group ? `<div class="ing-group">${esc(g.group)}</div>` : ''}<ul class="ing">`;
+        g.items.forEach(([qq, u, n, pre]) => { const id = i++; h += `<li><label><input type="checkbox" data-i="${id}" ${checked.has(id) ? 'checked' : ''}><span><span class="amt">${esc(amount(qq, u, serves, r.serves, pre))}</span>${esc(n)}</span></label></li>`; });
         h += '</ul>'; });
       q('.ing-list').innerHTML = h; note(); };
     q('.ing-list').addEventListener('change', e => { const i = +e.target.dataset.i; e.target.checked ? checked.add(i) : checked.delete(i); note(); });
-    qa('.stepper button').forEach(b => b.onclick = () => { serves = Math.min(12, Math.max(1, serves + +b.dataset.s));
+    const maxServes = Math.max(12, r.serves * 3);
+    qa('.stepper button').forEach(b => b.onclick = () => { serves = Math.min(maxServes, Math.max(1, serves + +b.dataset.s));
       const s = q('.serves'); s.textContent = serves; s.classList.remove('bump'); void s.offsetWidth; s.classList.add('bump'); renderIng(); });
     renderIng();
     q('.steps').addEventListener('click', e => { const li = e.target.closest('li'); if (li) li.classList.toggle('done'); });
@@ -217,8 +233,8 @@
 
   // Printing: open every tip so the whole recipe prints, then put them back
   let printOpened = [];
-  addEventListener('beforeprint', () => { printOpened = $$('details.tip:not([open])'); printOpened.forEach(el => { el.open = true; }); });
+  addEventListener('beforeprint', () => { printOpened = $$('details.tip:not([open]), .recipe-article details:not([open])'); printOpened.forEach(el => { el.open = true; }); });
   addEventListener('afterprint', () => { printOpened.forEach(el => { el.open = false; }); printOpened = []; });
 
-  Object.assign(window.ALC, { renderRecipe, openCook, bindVideos, posterHTML });
+  Object.assign(window.ALC, { renderRecipe, openCook, bindVideos, posterHTML, amount });
 })();

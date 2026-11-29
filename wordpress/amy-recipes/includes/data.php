@@ -31,17 +31,17 @@ function alc_recipe_data( $post, $full = true ) {
 		$py = array_search( $y, $order, true );
 		return ( false === $px ? 999 : $px ) - ( false === $py ? 999 : $py );
 	} );
+	// No recipe photo yet? The site shows a "Photo coming soon" tile instead.
 	$img     = get_the_post_thumbnail_url( $post, 'large' );
-	if ( ! $img && $terms && ! is_wp_error( $terms ) ) {
-		// No recipe photo yet? Borrow the photo from one of its collections.
-		foreach ( $terms as $t ) {
-			$tid = (int) get_term_meta( $t->term_id, 'alc_image', true );
-			if ( $tid ) {
-				$img = wp_get_attachment_image_url( $tid, 'large' );
-				break;
-			}
+	$tags    = get_the_terms( $post, 'recipe_tag' );
+	$tags    = $tags && ! is_wp_error( $tags ) ? array_values( array_map( 'alc_plain', wp_list_pluck( $tags, 'name' ) ) ) : array();
+	$facts   = array();
+	foreach ( array( 'alc_main_ingredient' => 'Main ingredient', 'alc_meal_type' => 'Meal type', 'alc_cook_method' => 'Cooking method', 'alc_cuisine' => 'Cuisine', 'alc_difficulty' => 'Difficulty', 'alc_equipment' => 'Equipment', 'alc_dietary' => 'Dietary' ) as $k => $label ) {
+		if ( '' !== trim( (string) $meta( $k ) ) ) {
+			$facts[] = array( $label, alc_plain( $meta( $k ) ) );
 		}
 	}
+	$intro   = array_values( array_filter( array_map( 'trim', preg_split( '/\r\n|\r|\n/', (string) $meta( 'alc_intro' ) ) ) ) );
 	$yt      = alc_youtube_id( $meta( 'alc_video' ) );
 	$ing     = alc_parse_ingredients( $meta( 'alc_ingredients' ) );
 	$summary = $meta( 'alc_summary' );
@@ -54,9 +54,16 @@ function alc_recipe_data( $post, $full = true ) {
 		'image'       => $img ? $img : '',
 		'imagePos'    => '50% 50%',
 		'summary'     => $summary ? alc_plain( $summary ) : '',
+		'intro'       => array_map( 'alc_plain', $intro ),
 		'prep'        => (int) $meta( 'alc_prep' ),
 		'cook'        => (int) $meta( 'alc_cook' ),
 		'serves'      => max( 1, (int) ( $meta( 'alc_serves' ) ? $meta( 'alc_serves' ) : 4 ) ),
+		'servesUnit'  => alc_plain( $meta( 'alc_serves_unit' ) ),
+		'servesLabel' => alc_plain( $meta( 'alc_serves_label' ) ),
+		'cookLabel'   => alc_plain( $meta( 'alc_cook_label' ) ),
+		'totalLabel'  => alc_plain( $meta( 'alc_total_label' ) ),
+		'facts'       => $facts,
+		'tags'        => $tags,
 		'ingredients' => $ing,
 		'method'      => $method['steps'],
 		'timers'      => $method['timers'],
@@ -75,6 +82,8 @@ function alc_recipe_data( $post, $full = true ) {
 		}
 		$data['keywords'] = trim( $data['keywords'] . ' ' . implode( ' ', $names ) );
 		$data['ingredients'] = array();
+		$data['intro']       = array();
+		$data['facts']       = array();
 		$data['method']      = array();
 		$data['tips']        = array();
 		$data['timers']      = (object) array();
@@ -131,6 +140,7 @@ function alc_site_data( $current = null ) {
 			'about'   => $about ? get_permalink( $about ) : home_url( '/' ),
 		),
 		'current'        => $current,
+		'newsletter'     => array( 'endpoint' => rest_url( 'alc/v1/subscribe' ) ),
 		'aboutImage'     => $about && has_post_thumbnail( $about ) ? get_the_post_thumbnail_url( $about, 'medium' ) : '',
 	);
 	return apply_filters( 'alc_site_data', $data );
@@ -152,20 +162,30 @@ add_action( 'wp_head', function () {
 		'prepTime'           => 'PT' . $r['prep'] . 'M',
 		'cookTime'           => 'PT' . $r['cook'] . 'M',
 		'totalTime'          => 'PT' . ( $r['prep'] + $r['cook'] ) . 'M',
-		'recipeYield'        => (string) $r['serves'],
-		'recipeCategory'     => array_values( array_filter( array_map( function ( $s ) {
+		'recipeYield'        => trim( ( $r['servesLabel'] ? $r['servesLabel'] : (string) $r['serves'] ) . ( $r['servesUnit'] ? ' ' . $r['servesUnit'] : '' ) ),
+		'recipeCategory'     => array_values( array_filter( array_merge( wp_list_pluck( array_filter( $r['facts'], function ( $f ) {
+			return 'Meal type' === $f[0];
+		} ), 1 ), array_map( function ( $s ) {
 			$t = get_term_by( 'slug', $s, 'recipe_collection' );
 			return $t ? alc_plain( $t->name ) : '';
-		}, $r['categories'] ) ) ),
+		}, $r['categories'] ) ) ) ),
 		'recipeIngredient'   => array(),
 		'recipeInstructions' => array(),
 	);
 	if ( $r['image'] ) {
 		$ld['image'] = array( $r['image'] );
 	}
+	foreach ( $r['facts'] as $f ) {
+		if ( 'Cuisine' === $f[0] ) {
+			$ld['recipeCuisine'] = $f[1];
+		}
+	}
+	if ( $r['tags'] ) {
+		$ld['keywords'] = implode( ', ', $r['tags'] );
+	}
 	foreach ( $r['ingredients'] as $g ) {
 		foreach ( $g['items'] as $it ) {
-			$ld['recipeIngredient'][] = trim( ( null === $it[0] ? '' : $it[0] . ( $it[1] ? ' ' . $it[1] : '' ) . ' ' ) . $it[2] );
+			$ld['recipeIngredient'][] = alc_ingredient_text( $it );
 		}
 	}
 	foreach ( $r['method'] as $s ) {

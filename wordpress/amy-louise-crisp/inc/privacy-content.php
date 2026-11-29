@@ -13,13 +13,13 @@ function alc_privacy_content() {
 
 <!-- wp:heading --><h2 class="wp-block-heading">Who I am</h2><!-- /wp:heading -->
 
-<!-- wp:paragraph --><p>This website is run by {SITE}. For anything to do with your personal information, email me at <a href="mailto:{EMAIL}">{EMAIL}</a>.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>This website is run by {SITE}. For anything to do with your personal information, email me at <a href="mailto:{EMAIL}">{EMAIL}</a>. (For brand partnerships and business enquiries, please contact my manager, Ellie, at <a href="mailto:ellie@ballmgmt.co.uk">ellie@ballmgmt.co.uk</a>.)</p><!-- /wp:paragraph -->
 
 <!-- wp:heading --><h2 class="wp-block-heading">What I collect and why</h2><!-- /wp:heading -->
 
 <!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Newsletter</h3><!-- /wp:heading -->
 
-<!-- wp:paragraph --><p>If you sign up, I collect your email address (and your name if you give it) so I can send my monthly email. My newsletter is sent using an email service provider, which stores your details on my behalf. I rely on your <strong>consent</strong>, and every email has an unsubscribe link. I keep your details until you unsubscribe.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>If you sign up, I collect your email address so I can send my monthly email. My newsletter is sent using <strong>MailerLite</strong> (MailerLite Limited), which stores your details and the date you signed up on my behalf, and tells me in general terms whether emails are opened. I rely on your <strong>consent</strong>, and every email has an unsubscribe link. I keep your details until you unsubscribe. You can read <a href="https://www.mailerlite.com/legal/privacy-policy">MailerLite’s privacy policy</a>.</p><!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Emails and messages</h3><!-- /wp:heading -->
 
@@ -32,6 +32,10 @@ function alc_privacy_content() {
 <!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Advertising (only if you allow it)</h3><!-- /wp:heading -->
 
 <!-- wp:paragraph --><p>In the future I may show adverts to help keep my recipes free. If I do, and you allow advertising cookies, my advertising partner may use cookies and similar technologies to choose and measure adverts. I will name my advertising partner on this page when adverts start. I rely on your <strong>consent</strong>.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Amazon links</h3><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Some links on this website, including my Amazon Storefront, are affiliate links. <strong>As an Amazon Associate I earn from qualifying purchases.</strong> This doesn’t cost you anything extra. If you click one of these links, you leave my website and Amazon may use cookies to record that you came from me, as described in Amazon’s privacy notice. I don’t receive any of your personal details from Amazon.</p><!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} --><h3 class="wp-block-heading">Recipe videos</h3><!-- /wp:heading -->
 
@@ -55,7 +59,7 @@ function alc_privacy_content() {
 
 <!-- wp:heading --><h2 class="wp-block-heading">Who I share information with</h2><!-- /wp:heading -->
 
-<!-- wp:paragraph --><p>I never sell your personal information. I only share it with trusted services that help me run the site, such as my website host, my newsletter provider, Google (for statistics and YouTube) and, if adverts are shown, my advertising partner. They may only use it to provide their service to me.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>I never sell your personal information. I only share it with trusted services that help me run the site, such as my website host, MailerLite (my newsletter provider), Google (for statistics and YouTube) and, if adverts are shown, my advertising partner. They may only use it to provide their service to me.</p><!-- /wp:paragraph -->
 
 <!-- wp:paragraph --><p>Some of these services are based outside the UK, for example in the USA. Where this happens, they use approved safeguards (such as the UK International Data Transfer Agreement or the UK–US data bridge) to protect your information.</p><!-- /wp:paragraph -->
 

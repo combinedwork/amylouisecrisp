@@ -1132,3 +1132,182 @@ nav#nav a{white-space:nowrap}
 /* use the short "Tips" label whenever the tab row itself is narrow (any screen) */
 .tabbar{container-type:inline-size}
 @container (max-width:540px){ .tabbar .t-full{display:none} .tabbar .t-short{display:inline} }
+
+/* =====================================================================
+   CLIENT FEEDBACK ROUND 2: recipe stories, tagline band, newsletter
+   everywhere, Amazon storefront, work-with-me
+   ===================================================================== */
+/* recipes without a photo yet */
+.no-photo{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;background:var(--sage-xl) url(img/logo/logo-icon.png) center 42%/52% no-repeat;padding-bottom:14%}
+.ph{position:relative}
+.no-photo small{font-family:var(--caps);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:11.5px;color:var(--sage-dd);background:rgba(255,255,255,.75);padding:5px 12px;border-radius:999px}
+.rec .ph .no-photo small{font-size:13px}
+.results .th .no-photo,.video-poster .no-photo{padding:0}
+.video-poster .no-photo{background-color:var(--sage-l)}
+
+/* recipe facts that are words, e.g. "11–15 mins" */
+.facts>div.long b{font-size:16px;line-height:1.25;display:block;margin-top:3px}
+.facts .serves-fact .unit{margin-top:2px;letter-spacing:.06em;text-transform:none;font-family:inherit;font-size:13px}
+
+/* recipe page: title + Amy's introduction */
+.rec-head{padding:8px 0 40px}
+.rec-head-inner{max-width:820px}
+.rec-head h1{font-size:clamp(34px,5vw,56px);margin:10px 0 10px;line-height:1.08}
+.rec-head-meta{font-family:var(--caps);text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:600;color:var(--sage-d);margin:0 0 18px}
+.rec-intro p{font-size:18px;margin:0 0 14px;max-width:68ch}
+.rec-intro p:first-child{font-size:20px;color:var(--ink)}
+.rec-head-actions{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 18px}
+.tag-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tag-chips a{display:inline-flex;align-items:center;min-height:34px;padding:4px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-family:var(--caps);font-weight:600;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--sage-dd);text-decoration:none;transition:background .2s,border-color .2s}
+.tag-chips a:hover{background:var(--pink-l);border-color:var(--pink)}
+#recipe{scroll-margin-top:84px}
+
+/* recipe page: at a glance + Amy's notes */
+.rec-notes{padding-top:56px}
+.rec-notes-inner{max-width:860px}
+.glance{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px 28px;margin-bottom:40px}
+.glance h2{font-size:26px;margin:0 0 16px}
+.glance dl{margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 28px}
+.glance dl>div{border-top:1px solid var(--line);padding-top:10px}
+.glance dt{font-family:var(--caps);text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:600;color:var(--sage-d)}
+.glance dd{margin:3px 0 0;color:var(--ink)}
+.recipe-article{font-size:17px}
+.recipe-article>*:first-child{margin-top:0}
+.recipe-article h2{font-size:clamp(26px,3vw,34px);margin:44px 0 14px;padding-top:28px;border-top:1px solid var(--line)}
+.recipe-article h2:first-child{border-top:0;padding-top:0}
+.recipe-article h3{font-size:21px;margin:26px 0 8px;color:var(--sage-dd)}
+.recipe-article p{margin:0 0 14px}
+.recipe-article ul{margin:0 0 18px;padding-left:0;list-style:none;display:grid;gap:8px}
+.recipe-article ul li{position:relative;padding-left:26px}
+.recipe-article ul li::before{content:"";position:absolute;left:4px;top:.6em;width:9px;height:9px;border-radius:50%;background:var(--pink)}
+.recipe-article a{color:var(--sage-dd);text-decoration:underline;text-underline-offset:3px}
+.recipe-article details{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:0 0 10px;overflow:hidden}
+.recipe-article details summary{padding:16px 20px;cursor:pointer;font-weight:700;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center}
+.recipe-article details summary::-webkit-details-marker{display:none}
+.recipe-article details summary::after{content:"+";font-size:24px;line-height:1;color:var(--sage-d);transition:transform .25s;flex-shrink:0}
+.recipe-article details[open] summary::after{transform:rotate(45deg)}
+.recipe-article details p{margin:0;padding:0 20px 18px;color:var(--text)}
+.recipe-article .wp-block-details>*:not(summary){padding:0 20px 18px;margin:0}
+.freezer-label{background:#fff;border:2px dashed var(--sage);border-radius:10px;padding:22px 24px;max-width:420px;font-family:var(--caps);font-size:15px;letter-spacing:.04em;margin:0 0 18px}
+.freezer-label p{margin:0 0 6px}
+.freezer-label p:first-child{font-weight:700;font-size:18px;letter-spacing:.14em;color:var(--sage-dd);margin-bottom:12px}
+
+/* "Made this? Tag me" */
+.tag-me{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--pink-l);border-radius:16px;padding:28px 30px;margin:48px 0 24px}
+.tag-me h2{font-size:28px;margin:6px 0 6px}
+.tag-me p{margin:0}
+.tag-me .socials{margin:0;flex-wrap:wrap}
+.tag-me .socials a{background:#fff}
+
+/* inline newsletter on recipe pages */
+.news--inline{padding:36px 34px;margin-bottom:8px}
+.news--inline h2{font-size:clamp(24px,2.6vw,32px)}
+.news .news-slot small a,.foot-news small a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.news-thanks p{margin:0}
+.news-thanks .serif{font-size:28px;margin-bottom:4px}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+.news-form .err:empty{display:none}
+.news-form .err{width:100%;font-size:14px;font-weight:700}
+.news-form button[disabled]{opacity:.7;cursor:progress}
+
+/* tagline band above the footer on every page */
+.tagline-band{background:var(--sage);color:#fff;text-align:center;padding:22px 16px}
+.tagline-band p{margin:0;font-family:var(--caps);font-weight:600;text-transform:uppercase;letter-spacing:.32em;font-size:clamp(13px,1.9vw,20px);line-height:1.6;display:flex;align-items:center;justify-content:center;gap:18px}
+.tagline-band p::before,.tagline-band p::after{content:"";width:34px;height:2px;background:var(--pink);border-radius:2px;flex-shrink:0}
+footer{border-top:0}
+
+/* footer sign-up */
+.foot-news{display:grid;grid-template-columns:1fr 1.1fr;gap:20px 40px;align-items:center;background:var(--sage-xl);border-radius:14px;padding:26px 30px;margin-bottom:44px;scroll-margin-top:90px}
+.foot-news .foot-h{margin:0 0 4px}
+.foot-news p{margin:0;color:var(--muted)}
+.foot-news form{display:flex;gap:10px;flex-wrap:wrap}
+.foot-news input[type=email]{flex:1;min-width:200px;border:1px solid var(--line);border-radius:4px;padding:12px 14px;font:inherit;background:#fff;min-height:48px}
+.foot-news input[type=email].bad{border-color:var(--pink-d)}
+.foot-news .btn{min-height:48px}
+.foot-news .err{color:var(--pink-d)}
+.foot-news small{display:block;margin-top:8px;color:var(--muted);font-size:13px}
+.foot-news .news-thanks .serif{font-size:22px}
+
+/* Amazon storefront + business enquiries */
+.shop-link{display:inline-flex;align-items:center;gap:12px;margin-top:18px;padding:10px 16px 10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);text-decoration:none;transition:border-color .2s,background .2s}
+.shop-link svg{width:30px;height:30px;padding:6px;border-radius:50%;background:var(--pink-l);color:var(--pink-d);flex-shrink:0}
+.shop-link span{display:grid;font-weight:700;font-size:15px;line-height:1.3}
+.shop-link small{font-weight:400;color:var(--muted);font-size:13px}
+.shop-link:hover{border-color:var(--pink);background:var(--pink-l)}
+.foot-biz{font-size:14px;color:var(--muted);margin:18px 0 0;line-height:1.5}
+.foot-biz b{display:block;color:var(--ink);font-size:14px;margin-bottom:2px}
+.foot-biz a{color:var(--sage-dd);text-decoration:underline;text-underline-offset:2px;word-break:break-word}
+.legal .disclosure{display:block;margin-top:6px;font-size:12.5px}
+
+/* About page */
+.about-hero .lead{font-size:20px;color:var(--ink)}
+.aim-band{background:var(--oat);padding:64px 0}
+.aim-band .quote{max-width:28ch}
+.about-more{background:var(--bg)}
+.story--flip{grid-template-columns:1.1fr .9fr}
+.story--flip .ph{order:2}
+.gallery{grid-template-columns:repeat(4,1fr)}
+.work-card{display:grid;grid-template-columns:1.3fr 1fr;gap:28px 40px;align-items:center;background:var(--sage-dd);color:#fff;border-radius:18px;padding:44px 46px}
+.work-card h2{color:#fff;font-size:clamp(28px,3vw,38px);margin:8px 0 12px}
+.work-card .eyebrow{color:#fff}
+.work-card p{margin:0 0 20px;opacity:.95}
+.work-card .btn{background:var(--pink);color:var(--ink);word-break:break-all}
+.work-card .btn:hover{background:#ff69ae}
+.work-social p{font-family:var(--caps);text-transform:uppercase;letter-spacing:.14em;font-size:13px;font-weight:600;margin-bottom:10px}
+.work-social .socials{flex-wrap:wrap;margin:0}
+.work-social .socials a{background:rgba(255,255,255,.14);color:#fff}
+.work-social .socials a:hover{background:#fff;color:var(--sage-dd)}
+.contact a{color:var(--sage-dd);text-decoration:underline;text-underline-offset:2px}
+
+@media (max-width:900px){
+  .foot-news{grid-template-columns:1fr;padding:22px 20px}
+  .glance dl{grid-template-columns:1fr}
+  .work-card{grid-template-columns:1fr;padding:32px 24px}
+  .story--flip{grid-template-columns:1fr}
+  .story--flip .ph{order:0}
+  .rec-head{padding-bottom:28px}
+  .rec-intro p,.rec-intro p:first-child{font-size:17px}
+  .tag-me{padding:24px 20px}
+}
+@media (max-width:520px){
+  .rec-head-actions .btn{flex:1 1 auto;justify-content:center;min-height:48px}
+  .foot-news form{display:grid;grid-template-columns:1fr}
+  .foot-news .btn{justify-content:center}
+  .tagline-band p{letter-spacing:.2em;gap:10px}
+  .tagline-band p::before,.tagline-band p::after{width:18px}
+  .news--inline{padding:28px 20px}
+  .glance{padding:22px 18px}
+}
+@media print{
+  .rec-head-actions,.tag-me,.news--inline,.tagline-band,.foot-news{display:none!important}
+  .recipe-article details{border:0}
+  .recipe-article details>*{display:block}
+}
+
+/* Recipes page: handy filters (recipe tags) */
+.tag-filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:-6px 0 20px}
+.tag-filters[hidden]{display:none}
+.tf-label{font-family:var(--caps);text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:600;color:var(--muted);margin-right:4px}
+.tag-filters button{min-height:36px;padding:4px 14px;border-radius:999px;border:1px dashed var(--sage);background:transparent;color:var(--sage-dd);font:600 13px var(--caps);letter-spacing:.04em;cursor:pointer;transition:background .2s}
+.tag-filters button:hover{background:var(--sage-xl)}
+.tag-filters button.on{background:var(--pink-l);border:1px solid var(--pink);color:var(--ink)}
+.tag-filters button.on::before{content:"✓ "}
+@media (pointer:coarse){.tag-filters button{min-height:44px}}
+@media (max-width:520px){.tag-filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin-right:-16px;scrollbar-width:none}.tag-filters button{flex-shrink:0}.tf-label{flex-shrink:0}}
+.rec-head-inner{max-width:1200px}
+.rec-head-inner>*{max-width:860px}
+@media (min-width:700px){.recipe-article ul:not(:has(strong)){display:block;columns:2;column-gap:36px}.recipe-article ul:not(:has(strong)) li{break-inside:avoid;margin-bottom:8px}}
+
+/* Cook Mode: keep Back/Next readable on hover and after a tap (they were turning the same colour as their text) */
+.cook-nav .btn:hover,.cook-nav .btn:focus-visible{background:var(--pink-l);color:var(--sage-dd)}
+.cook-nav .btn.ghost:hover,.cook-nav .btn.ghost:focus-visible{background:rgba(255,255,255,.12);color:#fff}
+.cook-nav .btn:disabled:hover{background:transparent}
+/* Amy's longer steps: a little smaller so more fits on a phone screen */
+@media (max-width:900px){ .cook-body p.long{font-size:clamp(19px,5.2vw,24px);line-height:1.4} }
+.no-photo small{font-size:12.5px}
+@media (pointer:coarse){ .tag-chips a{min-height:44px;padding:6px 16px} }
+@media (max-width:520px){ .tag-filters{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)} }
+/* contrast: the tagline band uses dark text on sage, like the newsletter box */
+.tagline-band{color:var(--ink)}
+.tagline-band p::before,.tagline-band p::after{background:#fff}
+.tag-me .eyebrow{color:var(--sage-dd)}

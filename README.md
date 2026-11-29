@@ -24,8 +24,9 @@ This repository has two things:
 - [Changing words on the homepage](#changing-words-on-the-homepage)
 - [Editing the About Me page](#editing-the-about-me-page)
 - [Menus](#menus)
-- [Newsletter sign-up](#newsletter-sign-up)
+- [Newsletter sign-up (MailerLite)](#newsletter-sign-up-mailerlite)
 - [Logo, site name, The Seasons font and social links](#logo-site-name-the-seasons-font-and-social-links)
+- [Tagline, “Made this?” box, business enquiries and Amazon](#tagline-made-this-box-business-enquiries-and-amazon)
 - [Advertising (for later)](#advertising-for-later)
 - [Privacy policy and cookie banner](#privacy-policy-and-cookie-banner)
 - [If something goes wrong](#if-something-goes-wrong)
@@ -71,9 +72,11 @@ After logging in you’ll see:
 
 - **Your website** box on the Dashboard: one-click buttons for everything below.
 - **Website Guide** (left menu, with a heart): a full help page inside WordPress, with buttons to each place.
-- **Recipes** (left menu): *All Recipes*, *Add New Recipe*, *Collections*, *Festive Season & Moods*.
-- **Appearance → Customise**: all homepage words and photos, newsletter, social links, logo and font,
-  with a live preview before you publish.
+- **Recipes** (left menu): *All Recipes*, *Add New Recipe*, *Collections*, *Tags*, *Festive Season & Moods*.
+- **Settings → Newsletter (MailerLite)**: connects the sign-up boxes to your MailerLite list.
+- **Appearance → Customise**: all homepage words and photos, newsletter wording, tagline, social links
+  (including your Amazon Storefront), business enquiries, logo and font, with a live preview before you
+  publish.
 
 ---
 
@@ -81,31 +84,45 @@ After logging in you’ll see:
 
 1. Go to **Recipes → Add New Recipe**.
 2. Type the **recipe name** in the big box at the top.
-3. Fill in **Recipe details**:
+3. **Your notes** (the big editor under the name): this is the writing that appears *below* the recipe card:
+   substitutions, serving suggestions, make ahead, leftovers, freezing, FAQs and so on. The headings are
+   already there to get you started; type under each one, delete the ones you don’t need, and use the **+**
+   button to add more. For FAQs, use the **Details** block: the question goes in the top line and the
+   answer underneath (visitors tap the question to open it).
+4. Scroll down and fill in **Recipe details**:
 
    | Box | What to type | Example |
    |---|---|---|
-   | Short description | 1–2 sentences for recipe cards and the top of the recipe | *One of those easy family dinners you’ll make again and again!* |
-   | Prep time / Cook time | minutes | `5` and `15` |
-   | Serves | number of people | `4` |
-   | Ingredients | **one per line, amount first** | `300g dried pasta` |
+   | Introduction | a few friendly paragraphs, each on a new line. Shown under the recipe name, before **Jump to recipe** | *I don’t like to brag but these cookies are an 11/10!* |
+   | Short description | 1–2 sentences for recipe cards, search and the recipe card | *Beautifully golden with a soft, gooey middle.* |
+   | Prep time / Cook time | minutes (your best single number) | `15` and `11` |
+   | Serves / makes | a number, plus what it makes for bakes (leave blank for people) | `4`, or `10` `cookies` |
+   | *Show times as words* (optional) | how times read on the page | `11–15 mins`, `26–30 mins + cooling`, serves `4–6` |
+   | Ingredients | **one per line, amount first** | `300g dried pasta`, `600–800g stewing beef` |
    | Method | **one step per line**, in order | `Heat the oil in a large frying pan.` |
-   | Tips & storage | one per line, `Heading: tip` | `Freezing: Freeze in portions for up to 3 months.` |
-   | YouTube video link | paste the link from YouTube’s **Share** button | `https://youtu.be/FvktW_5l0nY` |
-   | Extra search words | anything people might search for | `kids, freezer friendly` |
+   | Recipe tips | one per line, `Heading: tip`. Shown in the card’s **Tips** tab | `Don’t overmix: Fold until just combined.` |
+   | *Recipe at a glance* (optional) | main ingredient, meal type, cooking method, cuisine, difficulty, equipment, dietary | `Slow cooker`, `Tex-Mex-inspired` |
+   | YouTube video link | paste the link from YouTube’s **Share** button | `https://youtu.be/LjHudYbayLw` |
+   | Extra search words | anything people might search for | `kids, school` |
    | “New” badge | tick to show a pink **New** label | |
 
-4. On the right, tick the **Collections** it belongs to (as many as you like), e.g. *Easy Family Dinners*
-   and *30 Minute Meals*.
-5. On the right, click **Choose recipe photo** → **Upload files** (or pick one from the library) →
-   **Choose recipe photo**.
+5. In the sidebar on the right:
+   - tick the **Collections** it belongs to (as many as you like), e.g. *Slow Cooker Stash* and
+     *Easy Family Dinners*
+   - add **Tags**: handy filters like `Freezer-friendly`, `Vegetarian`, `Make-ahead`, `Budget-friendly`,
+     `Lunchbox-friendly`, `Ready in 30 minutes`. Start typing and pick ones you’ve used before, so they
+     group together. Tags appear as chips under the recipe name and as **Handy filters** on the Recipes page.
+   - **Recipe photo** → **Upload files** (or pick one from the library) → **Set recipe photo**.
 6. Click **Publish**.
 
 That’s it. Automatically:
 
-- it gets its own page, e.g. `yoursite.co.uk/recipe/creamy-chicken-pesto-pasta/`
-- it appears on the **Recipes** page, in **search**, in its **collections** and in the **mood picker**
-- the newest recipe shows on the **homepage** (recipe card and Latest Recipes)
+- it gets its own page, e.g. `yoursite.co.uk/recipe/kinder-cookies/`, with your introduction, a
+  **Jump to recipe** button, the recipe card, a *Recipe at a glance* box, your notes and FAQs, a
+  *Made this recipe?* box and a newsletter sign-up
+- it appears on the **Recipes** page, in **search**, in its **collections**, under its **tags** and in the
+  **mood picker**
+- the newest recipe shows on the **homepage** (slideshow, recipe card and Latest Recipes)
 - **Cook Mode**, the **servings changer**, the **ingredient checklist**, the **Video** tab and the details
   Google uses for recipe search results are all created from what you typed
 
@@ -113,6 +130,9 @@ That’s it. Automatically:
 
 - Start each line with the amount: `300g pasta`, `2 tbsp olive oil`, `½ jar pesto`, `1 1/2 tsp paprika`,
   `3 eggs`. These amounts change when visitors change the servings.
+- **Ranges** scale too: `600–800g stewing beef` becomes `750–1000g` for five people.
+- **Approximate amounts:** start with `Approx.` (or *About*): `Approx. 200g Kinder chocolate` keeps the
+  word and still scales the amount.
 - Lines without an amount are fine (e.g. `Salt and pepper`). They just don’t change with servings.
 - **Groups:** a line ending with a colon starts a new group, e.g. `For the sauce:`
 
@@ -167,7 +187,146 @@ slideshow; square photos for collections and the About photo.
 | Homepage “About Me” photo | **Appearance → Customise → 🏠 Homepage → Top of the page & About Me** → *About Me photo* |
 | “Watch & Cook Along” video thumbnail | **Appearance → Customise → 🏠 Homepage → Watch & Cook Along video** → *Thumbnail photo* |
 | About Me page photos | **Pages → About Me** → click a photo → **Replace** (top toolbar) → **Update** |
-| Logo | **Your logo is already built in**: the wide version (name and tagline) at the top of every page, the
+| Logo | **Appearance → Customise → ✨ Logo, site name & font** ([see below](#logo-site-name-the-seasons-font-and-social-links)) |
+
+A recipe without a photo yet shows a soft sage **“Photo coming soon”** tile with your spoon-and-fork logo,
+so the site never looks broken. In **Recipes → All Recipes** those recipes say *No photo yet* in red.
+
+---
+
+## Collections (recipe categories)
+
+Go to **Recipes → Collections**. Each collection has:
+
+- **Name**, e.g. *Fakeaways*
+- **Description**: the short line shown under its name on the website
+- **Collection photo**
+- **Where it appears**:
+  - **Main**: one of the four *Find Something Delicious* tiles on the homepage
+  - **Extra**: the *Something a little different* cards (like *Fakeaways*, *One Pan Wonders*)
+  - **Seasonal**: *Festive Favourites*, which uses the festive season settings
+  - **Filter only**: just a filter on the Recipes page (like *30 Minute Meals*)
+- **Position**: lower numbers appear first
+
+To **add a new collection** (e.g. *Air Fryer*), fill in the form on the left of the Collections page and
+click **Add New Collection**. It appears on the Recipes page, the footer and search straight away. To add it
+to the top menu, see [Menus](#menus).
+
+---
+
+## Festive Favourites through the year
+
+Go to **Recipes → Festive Season & Moods**.
+
+1. Click a season button (🎄 Christmas, 💕 Valentine’s Day, 🐣 Easter, ☀️ Summer, 🎒 Back to School,
+   🎃 Halloween, 🎆 Bonfire Night). The boxes fill in for you.
+2. Change any of the wording you like.
+3. Click **Save changes**.
+
+The homepage card, the Festive Favourites page and the mood picker all update. Then tick the
+**Festive Favourites** collection on the recipes you want to include, and untick old ones when the
+season ends.
+
+---
+
+## “What are you in the mood for?” buttons
+
+On the same page (**Recipes → Festive Season & Moods**), one button per line: the wording, an equals sign,
+then the collection(s) it should suggest recipes from:
+
+```
+Something quick = 30 Minute Meals
+Comfort food = Easy Family Dinners, Slow Cooker Stash
+Fakeaway night = Fakeaways
+```
+
+When someone taps a button, the site suggests one of your recipes from those collections (a different one
+each tap), or says “coming soon” if there aren’t any yet. The question above the buttons is changed in
+**Customise → 🏠 Homepage → Top of the page & About Me**.
+
+---
+
+## Changing words on the homepage
+
+Go to **Appearance → Customise → 🏠 Homepage**. You’ll see the site on the right and change it live.
+
+- **Top of the page & About Me**: welcome headings and paragraphs, button wording, section headings, and
+  the About Me box (photo, heading, text, sign-off).
+  The big newsletter box sits in the middle of the homepage (words in **💌 Newsletter sign-up**).
+  Put a word between `*stars*` in the big heading to give it the pink highlight:
+  `Family recipes you’ll *actually* make`.
+- **Slideshow**: four photos, each with a label title, a label line and a link. Leave slide 1’s wording
+  blank to always show your newest recipe. You can also set the seconds per slide.
+- **Watch & Cook Along video**: show or hide it, paste a new YouTube link, change the heading, text,
+  quick facts (`20 | Minutes from start to finish`, one per line) and which recipe the
+  **Get the Recipe** button opens.
+
+Click **Publish** to make changes live (or close the Customiser to cancel).
+
+The newest recipe and the Latest Recipes section update by themselves whenever you publish a recipe.
+
+---
+
+## Editing the About Me page
+
+Go to **Pages → About Me**. It’s built with normal WordPress blocks:
+
+- click any text to change it
+- click a photo → **Replace** to swap it
+- click the **+** to add a new block (paragraph, heading, image, gallery, FAQ “Details” block…)
+- the six-dots handle moves a block up or down
+
+Click **Update** when you’re done. The **Email me** button uses the site’s admin email. To use a contact
+form instead, install a free form plugin such as *WPForms Lite* and add its block.
+
+The **Work with me** box (with Ellie’s email for brand partnerships) is near the bottom of the page: click
+its text to change it. The footer menu’s *Work with me* link jumps straight to it.
+
+---
+
+## Menus
+
+Go to **Appearance → Menus**.
+
+- **Main menu**: the menu at the top of every page (and in the mobile menu).
+- **Footer menu**: the “More” links at the bottom.
+
+To add a page, tick it on the left and click **Add to Menu**. To add a collection, use **Custom Links**
+with the address of the Recipes page plus `#` and the collection’s slug, e.g.
+`https://yoursite.co.uk/recipes/#fakeaways`. Drag items to reorder, then click **Save Menu**.
+
+The **Recipes** column in the footer lists your collections automatically.
+
+---
+
+## Newsletter sign-up (MailerLite)
+
+Sign-up boxes appear in three places: a big box in the middle of the **homepage**, a box under **every
+recipe**, and a slim one in the **footer** of every page. They all add people straight to your
+**MailerLite** list.
+
+**Connect MailerLite (once):**
+
+1. In MailerLite, go to **Integrations → API** → **Generate new token**. Call it “Website” and copy it.
+2. In WordPress, go to **Settings → Newsletter (MailerLite)**, paste the token and click **Save**.
+3. Choose the **group** new subscribers should join (create one in MailerLite first under
+   **Subscribers → Groups**, e.g. *Website sign-ups*) and click **Save**.
+4. Recommended: in MailerLite, **Account settings → Subscribe settings**, turn on **double opt-in for API
+   and integrations**, so new subscribers confirm their email first.
+
+The token is like a password for your list: it’s kept safely in WordPress and never shown on the website.
+Until MailerLite is connected, the boxes politely say sign-ups aren’t switched on yet. If MailerLite ever
+refuses sign-ups, the settings page shows the last problem so you know to paste a fresh token.
+
+**Change the words** in **Appearance → Customise → 💌 Newsletter sign-up** (homepage box, recipe pages and
+footer). You can still paste MailerLite’s own form code into *Homepage box: MailerLite form code* if you’d
+rather use their form there, but you don’t need to.
+
+---
+
+## Logo, site name, The Seasons font and social links
+
+**Your logo is already built in**: the wide version (name and tagline) at the top of every page, the
 full version (with the spoon and fork) in the footer, and the spoon and fork as the little icon in the
 browser tab.
 
@@ -182,9 +341,26 @@ browser tab.
   Until then, the similar *Playfair Display* is used. (The Seasons is a paid font, so the web licence is
   needed to use it on a website.)
 
-**Appearance → Customise → 📱 Social media links**: Instagram, Facebook, TikTok and YouTube are
-already filled in. Change or clear any of them, or add Pinterest. Icons only show for the ones filled in.
+**Appearance → Customise → 📱 Social media links**: Instagram, TikTok, Facebook, YouTube and your **Amazon
+Storefront** are already filled in. Change or clear any of them, or add Pinterest. Icons only show for the
+ones filled in. They appear in the footer, the phone menu, the About page and the *Made this recipe?* box
+under every recipe.
 The YouTube channel link is also used for the **Visit my YouTube channel** button in the video section.
+
+---
+
+## Tagline, “Made this?” box, business enquiries and Amazon
+
+**Appearance → Customise → 🍪 Tagline, recipes & work with me**
+
+- **Tagline band:** *FAMILY RECIPES YOU’LL ACTUALLY MAKE* in Josefin Sans capitals, in a sage band above
+  the footer on every page. Change the wording, or clear it to hide the band.
+- **“Made this?” box:** the pink box under every recipe asking people to tag you, with your social icons.
+- **Business enquiries email:** shown in the footer with *Please contact my manager, Ellie:*
+  (`ellie@ballmgmt.co.uk`). Clear it to hide it.
+- **Amazon button wording** and **Amazon disclosure:** the *Shop my kitchen favourites* button in the
+  footer, and the sentence *As an Amazon Associate I earn from qualifying purchases.* which Amazon requires
+  wherever your Storefront link appears. The Storefront address itself is in **📱 Social media links**.
 
 ---
 
@@ -286,7 +462,9 @@ consent.js               Cookie banner; holds back <template data-consent> code 
 privacy.html             Mock-up Privacy & Cookie Policy (built by wordpress/privacy-source.py)
 wordpress/amy-recipes/        The plugin (recipe post type, collections, form, parser, settings, guide)
 wordpress/amy-louise-crisp/   The theme (templates, Customiser, first-run setup)
-wordpress/build.sh            Copies the shared files into the theme and builds wordpress/dist/*.zip
+wordpress/recipes_content.py  Amy's recipes in plain text (one source for the mock-up and WordPress)
+wordpress/recipes-source.py   Builds data.js recipes + the plugin's starter recipes from it
+wordpress/build.sh            Builds recipes, copies shared files + photos into the theme, makes wordpress/dist/*.zip
 img/logo/                     Logo files (wordmark, full, icon, favicons) made from Amy's logo
 ```
 
@@ -297,5 +475,18 @@ new zips.
 
 Ad spaces: `alc_ad( 'slot' )` in the theme templates (`inc/ads.php`); the mock-up shows them with `?ads=preview`.
 
-**Mock-up only:** to add a recipe to the static mock-up, copy the recipe block in `data.js`. Change the
-festive season with `season` at the top of the same file.
+**Recipes in one place:** Amy’s recipes are written once, in the same plain text she uses in the
+WordPress form, in `wordpress/recipes_content.py`. `python3 wordpress/recipes-source.py` (run by
+`build.sh`) parses them with the same rules as the plugin’s `parse.php` and writes both the mock-up’s
+`data.js` recipe list and the plugin’s `includes/starter-recipes.php` (added once on install, or on
+update when `ALC_STARTER_VERSION` goes up; recipes Amy deleted are never brought back). Change the
+festive season with `season` at the top of `data.js`.
+
+**Newsletter:** `includes/newsletter.php` adds **Settings → Newsletter (MailerLite)** and the public
+endpoint `POST /wp-json/alc/v1/subscribe` (`{email, website, source, t}`), which calls MailerLite’s
+`POST https://connect.mailerlite.com/api/subscribers` with the saved group. Protection: hidden
+honeypot field, a minimum time on the page, and 10 sign-ups per 10 minutes per IP address. If the site
+sits behind a proxy or CDN that hides visitors’ addresses, make sure `REMOTE_ADDR` is the visitor’s.
+The token can also be set in `wp-config.php` with `define( 'ALC_MAILERLITE_TOKEN', '…' );`. The filter
+`alc_mailerlite_subscriber` can add MailerLite fields. Every `form.news-form` on a page is handled by
+`site.js`; the mock-up just shows the thank-you message.

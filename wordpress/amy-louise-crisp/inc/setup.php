@@ -78,49 +78,62 @@ function alc_b_details( $q, $a ) {
 }
 
 function alc_about_content() {
-	$amy     = alc_theme_import_image( 'sq-21.jpg', 'Amy holding a freshly baked cookie' );
-	$kitchen = alc_theme_import_image( 'sq-33-1.jpg', 'Amy tasting from the pan in her kitchen' );
+	$mug     = alc_theme_import_image( 'amy-kitchen-mug.jpg', 'Amy sitting on her kitchen worktop with a cup of tea' );
+	$pan     = alc_theme_import_image( 'amy-pesto-pan.jpg', 'Amy holding a pan of creamy pesto pasta' );
+	$smile   = alc_theme_import_image( 'amy-mug-smile.jpg', 'Amy smiling with a mug in her kitchen' );
+	$cookies = alc_theme_import_image( 'amy-cookies.jpg', 'Amy with her freshly baked cookies' );
+	$fork    = alc_theme_import_image( 'cheesy-forkful.jpg', 'A cheesy forkful straight from the pan' );
+	$cookie  = alc_theme_import_image( 'sq-21.jpg', 'Amy holding a freshly baked cookie' );
 	$pizza   = alc_theme_import_image( 'sq-7-1.jpg', 'Pepperoni pizza fresh from the oven' );
 	$pasta   = alc_theme_import_image( 'pasta.jpg', 'Creamy chicken pesto pasta' );
 	$recipes = alc_recipes_url();
 	$email   = 'mailto:' . get_option( 'admin_email' );
+	$biz     = 'ellie@ballmgmt.co.uk';
 
 	$gallery = '<!-- wp:gallery {"columns":4,"linkTo":"none"} --><figure class="wp-block-gallery has-nested-images columns-4 is-cropped">';
-	foreach ( array( $pizza, $pasta, $amy, $kitchen ) as $g ) {
+	foreach ( array( $pan, $fork, $cookies, $mug, $pizza, $pasta, $cookie, $smile ) as $g ) {
+		if ( ! $g ) {
+			continue;
+		}
 		$gallery .= '<!-- wp:image {"id":' . $g . ',"sizeSlug":"large","linkDestination":"none"} --><figure class="wp-block-image size-large"><img src="' . esc_url( wp_get_attachment_image_url( $g, 'large' ) ) . '" alt="' . esc_attr( get_post_meta( $g, '_wp_attachment_image_alt', true ) ) . '" class="wp-image-' . $g . '"/></figure><!-- /wp:image -->';
 	}
 	$gallery .= '</figure><!-- /wp:gallery -->';
 
+	// Amy's own words (client copy, Nov 2026)
 	return implode( "\n\n", array(
 		alc_b_cols( array(
 			alc_b_p( 'About Me', 'eyebrow' ) . alc_b_h( 'Hi, I’m <em>Amy!</em>', 2 ) .
-			alc_b_p( 'I’m a mum of two who loves sharing easy family dinners, delicious baking and lunchbox inspiration.' ) .
-			alc_b_p( 'I believe cooking from scratch doesn’t need to be complicated, expensive or take hours in the kitchen. Here you’ll find simple, family-friendly recipes you’ll actually want to make again and again!' ) .
-			'<!-- wp:buttons --><div class="wp-block-buttons">' . alc_b_button( 'Browse Recipes', $recipes ) . alc_b_button( 'Get in Touch', '#contact', true ) . '</div><!-- /wp:buttons -->',
-			alc_b_img( $amy, 'is-style-rounded' ),
+			alc_b_p( 'I’m a mum of two, wife and food content creator who loves sharing easy family dinners, delicious baking and lunchbox inspiration.', 'lead' ) .
+			'<!-- wp:buttons --><div class="wp-block-buttons">' . alc_b_button( 'Browse Recipes', $recipes ) . alc_b_button( 'Work with me', '#work', true ) . '</div><!-- /wp:buttons -->',
+			alc_b_img( $mug, 'is-style-rounded' ),
 		), 'about-intro' ),
-		'<!-- wp:quote --><blockquote class="wp-block-quote">' . alc_b_p( 'Cooking from scratch doesn’t need to be complicated, expensive or take hours in the kitchen.' ) . '</blockquote><!-- /wp:quote -->',
-		alc_b_p( 'My kitchen rules', 'eyebrow' ) . alc_b_h( 'What every recipe has in common' ),
+		'<!-- wp:quote --><blockquote class="wp-block-quote">' . alc_b_p( 'My aim is simple: to share family recipes you’ll actually make!' ) . '</blockquote><!-- /wp:quote -->',
 		alc_b_cols( array(
-			alc_b_h( 'Simple', 3 ) . alc_b_p( 'Easy-to-follow steps with no fancy techniques or hard-to-find equipment. If I wouldn’t make it on a Tuesday night, it doesn’t go on here.' ),
-			alc_b_h( 'Affordable', 3 ) . alc_b_p( 'Everyday ingredients you can pick up in the weekly shop, so cooking from scratch doesn’t have to cost more.' ),
-			alc_b_h( 'Family-friendly', 3 ) . alc_b_p( 'Food the whole table will actually eat, from fussy little ones to hungry grown-ups. No hours in the kitchen required.' ),
-		), 'values-cols' ),
+			alc_b_img( $pan ),
+			alc_b_p( 'My story', 'eyebrow' ) . alc_b_h( 'The kitchen has always been my happy place' ) .
+			alc_b_p( 'The kitchen has always been my happy place, whether I’m experimenting with new recipes, baking something delicious or cooking dinner for my family. I also love getting the kids involved in the kitchen, making memories together and encouraging them to develop their own love of cooking and baking (even if it does mean a LOT more mess!). For me, food is one of my favourite ways to show the people I love how much I care.' ) .
+			alc_b_p( 'As a busy mum, I know all too well how exhausting it can be constantly thinking about what to cook for dinner, what to put in the kids’ lunchboxes and how to fit it all around the chaos of everyday family life!' ) .
+			alc_b_p( 'I believe cooking from scratch doesn’t need to be complicated, expensive or take hours in the kitchen. I’m passionate about creating simple, family-friendly recipes that are packed with flavour and that you’ll want to make again and again.' ) .
+			alc_b_p( 'From quick 30-minute dinners and freezer-friendly slow cooker meals to indulgent homemade bakes, I want to make life that little bit easier and inspire you to get creative in the kitchen.' ),
+		), 'story-cols' ),
 		alc_b_cols( array(
-			alc_b_img( $kitchen ),
-			alc_b_p( 'My story', 'eyebrow' ) . alc_b_h( 'From busy weeknights to a recipe blog' ) .
-			alc_b_p( 'With two little ones at home, I know how quickly the day disappears, and how tempting it is to reach for something easy. I wanted family meals that were quick, affordable and still made from scratch.' ) .
-			alc_b_p( 'So I started writing down the recipes that worked for us: the dinners everyone finished, the bakes that never lasted long in the tin and the lunchbox ideas that came home empty. This little corner of the internet is where I share them with you.' ) .
+			alc_b_p( 'A little more about me', 'eyebrow' ) . alc_b_h( 'Life is far too short not to eat the cookie!' ) .
+			alc_b_p( 'What started as sharing my love of cooking and baking on social media has grown into a job I absolutely love and a wonderful community that I’m so grateful for.' ) .
+			alc_b_p( 'A little more about me outside of the kitchen… I love spending time with my family, going on holiday, running, and enjoying a glass of wine (or three!). I don’t take myself too seriously, I’m always up for a laugh and I’m a big believer that life is far too short not to eat the cookie!' ) .
+			alc_b_p( 'I wanted to create my own little corner of the internet where all my recipes could have a permanent home, making it easier for you to find your favourites without endlessly scrolling through social media.' ) .
+			alc_b_p( 'So, whether you’re looking for inspiration for tonight’s dinner, trying to get ahead for a busy week or simply fancy baking a batch of my signature cookies, you’re in the right place!' ) .
+			alc_b_p( 'Thank you so much for being here and supporting what I do.' ) .
+			alc_b_p( 'Happy cooking!' ) .
 			alc_b_p( 'Amy x', 'sig' ),
+			alc_b_img( $smile ),
 		), 'story-cols' ),
 		alc_b_p( 'Behind the scenes', 'eyebrow' ) . alc_b_h( 'In my kitchen' ),
 		$gallery,
-		alc_b_p( 'Good to know', 'eyebrow' ) . alc_b_h( 'Frequently Asked Questions' ),
-		alc_b_details( 'Are your recipes suitable for kids?', 'Yes! Everything here is made with families in mind, using simple ingredients and flavours the whole table can enjoy.' ),
-		alc_b_details( 'Do I need any special equipment?', 'Not at all. Most recipes need nothing more than everyday kit like a saucepan, a frying pan and a baking tin.' ),
-		alc_b_details( 'Can I make recipes ahead or freeze them?', 'Where a recipe can be made ahead or frozen, you’ll find tips in the “Tips &amp; Storage” tab on the recipe.' ),
-		alc_b_details( 'How do I hear about new recipes?', 'Pop your email in the newsletter box below. Once a month I’ll send a round-up of new recipes, family favourites and anything else I think you’ll enjoy.' ),
-		alc_b_details( 'Can we work together?', 'I’d love to hear from you! Drop me an email using the button below.' ),
+		'<!-- wp:group {"anchor":"work","className":"work-card"} --><div id="work" class="wp-block-group work-card">' .
+			alc_b_p( 'Work with me', 'eyebrow' ) . alc_b_h( 'Brand partnerships &amp; collaborations' ) .
+			alc_b_p( 'For brand partnerships, collaborations and business enquiries, please contact my manager, Ellie: <a href="mailto:' . $biz . '">' . $biz . '</a>' ) .
+			'<!-- wp:buttons --><div class="wp-block-buttons">' . alc_b_button( 'Email Ellie', 'mailto:' . $biz ) . '</div><!-- /wp:buttons -->' .
+		'</div><!-- /wp:group -->',
 		alc_b_p( 'Get in touch', 'eyebrow' ) . alc_b_h( 'Say hello!', 2, 'contact' ),
 		alc_b_p( 'Made one of my recipes? Got a question, or an idea for something you’d love to see? I’d love to hear from you.' ),
 		'<!-- wp:buttons --><div class="wp-block-buttons">' . alc_b_button( 'Email me', $email ) . '</div><!-- /wp:buttons -->',
@@ -151,7 +164,7 @@ function alc_theme_setup_content() {
 	if ( ! $about ) {
 		$id = wp_insert_post( array( 'post_type' => 'page', 'post_status' => 'publish', 'post_title' => 'About Me', 'post_name' => 'about', 'post_content' => alc_about_content() ) );
 		if ( $id && ! is_wp_error( $id ) ) {
-			set_post_thumbnail( $id, alc_theme_import_image( 'sq-21.jpg', 'Amy holding a freshly baked cookie' ) );
+			set_post_thumbnail( $id, alc_theme_import_image( 'amy-kitchen-mug.jpg', 'Amy sitting on her kitchen worktop with a cup of tea' ) );
 			$about = get_post( $id );
 		}
 	}
@@ -192,9 +205,10 @@ function alc_theme_setup_content() {
 		if ( ! $menu && ! is_wp_error( $fid ) ) {
 			if ( $about ) {
 				wp_update_nav_menu_item( $fid, 0, array( 'menu-item-title' => 'About Me', 'menu-item-object' => 'page', 'menu-item-object-id' => $about->ID, 'menu-item-type' => 'post_type', 'menu-item-status' => 'publish' ) );
+				wp_update_nav_menu_item( $fid, 0, array( 'menu-item-title' => 'Work with me', 'menu-item-url' => get_permalink( $about ) . '#work', 'menu-item-type' => 'custom', 'menu-item-status' => 'publish' ) );
 				wp_update_nav_menu_item( $fid, 0, array( 'menu-item-title' => 'Contact', 'menu-item-url' => get_permalink( $about ) . '#contact', 'menu-item-type' => 'custom', 'menu-item-status' => 'publish' ) );
 			}
-			wp_update_nav_menu_item( $fid, 0, array( 'menu-item-title' => 'Newsletter', 'menu-item-url' => home_url( '/#newsletter' ), 'menu-item-type' => 'custom', 'menu-item-status' => 'publish' ) );
+			wp_update_nav_menu_item( $fid, 0, array( 'menu-item-title' => 'Newsletter', 'menu-item-url' => '#newsletter', 'menu-item-type' => 'custom', 'menu-item-status' => 'publish' ) );
 			$privacy = (int) get_option( 'wp_page_for_privacy_policy' );
 			if ( $privacy && 'publish' === get_post_status( $privacy ) ) {
 				wp_update_nav_menu_item( $fid, 0, array( 'menu-item-title' => 'Privacy Policy', 'menu-item-object' => 'page', 'menu-item-object-id' => $privacy, 'menu-item-type' => 'post_type', 'menu-item-status' => 'publish' ) );
