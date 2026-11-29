@@ -28,7 +28,7 @@
   const openOnYouTube = id => { const a = document.createElement('a'); a.href = 'https://youtu.be/' + id; a.target = '_blank'; a.rel = 'noopener'; document.body.appendChild(a); a.click(); a.remove(); };
   const posterHTML = (v, img, pos, label, sub, size) => `
     <button class="video-poster" aria-label="Play video: ${esc(v.title)}">
-      ${img ? `<img src="${esc(img)}" alt="" style="object-position:${esc(pos || '50% 50%')}">` : '<span class="no-photo" aria-hidden="true"></span>'}
+      ${img ? `<img src="${esc(img)}" alt="${esc(v.title)}" style="object-position:${esc(pos || '50% 50%')}">` : '<span class="no-photo" aria-hidden="true"></span>'}
       <span class="play">${play(size || 26)}</span>
       <span class="video-label"><b>${esc(label)}</b><small>${esc(framed ? 'Opens on YouTube ↗' : sub)}</small></span>
     </button>`;
@@ -193,11 +193,11 @@
         <div class="panel" data-panel="method">
           ${r.method.length ? '' : '<p class="progress-note">The method is coming soon.</p>'}
           <ol class="steps">${r.method.map((s, i) => `<li tabindex="0"><span>${esc(s)}${(r.timers || {})[i + 1] ? `<span class="step-timer">⏱ ${timerLabel(r.timers[i + 1])} timer in Cook Mode</span>` : ''}</span></li>`).join('')}</ol>
-          ${r.method.length ? '<div class="progress-note">Tap a step to mark it done, or use <a href="#" class="open-cook">Cook Mode</a> to follow one step at a time.</div>' : ''}
+          ${r.method.length ? '<div class="progress-note">Tap a step to mark it done, or use <button type="button" class="link-btn open-cook">Cook Mode</button> to follow one step at a time.</div>' : ''}
         </div>
         ${r.video ? `<div class="panel" data-panel="video">
           <div class="video-frame card-video" data-yt="${r.video.youtube}" data-title="${esc(r.video.title)}">${posterHTML(r.video, r.image, r.imagePos, 'Watch me make it', 'See every step in action', 26)}</div>
-          <p class="progress-note">Want to cook along? Press play, then tap <a href="#" class="open-cook">Start Cook Mode</a> to follow the steps one at a time. <a href="https://youtu.be/${r.video.youtube}" target="_blank" rel="noopener">Watch on YouTube ↗</a></p>
+          <p class="progress-note">Want to cook along? Press play, then tap <button type="button" class="link-btn open-cook">Start Cook Mode</button> to follow the steps one at a time. <a href="https://youtu.be/${r.video.youtube}" target="_blank" rel="noopener">Watch on YouTube ↗</a></p>
         </div>` : ''}
         ${r.tips && r.tips.length ? `<div class="panel" data-panel="tips">${r.tips.map(([t, p], i) => `<details class="tip"${i ? '' : ' open'}><summary>${esc(t)}</summary><p>${esc(p)}</p></details>`).join('')}</div>` : ''}
       </div>

@@ -1311,3 +1311,6 @@ footer{border-top:0}
 .tagline-band{color:var(--ink)}
 .tagline-band p::before,.tagline-band p::after{background:#fff}
 .tag-me .eyebrow{color:var(--sage-dd)}
+/* text-style buttons inside sentences (e.g. "use Cook Mode") */
+.link-btn{background:none;border:0;padding:0;font:inherit;color:var(--sage-dd);font-weight:700;text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:3px;cursor:pointer}
+.link-btn:hover{color:var(--ink)}

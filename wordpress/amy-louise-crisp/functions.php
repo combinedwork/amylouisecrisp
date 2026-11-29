@@ -198,3 +198,64 @@ add_action( 'admin_notices', function () {
 	}
 } );
 
+
+/**
+ * Search engines and social sharing: a description, canonical link and share card for every page.
+ * Steps aside if an SEO plugin (Yoast, Rank Math, All in One SEO, SEOPress) is installed.
+ */
+function alc_seo_plugin_active() {
+	return defined( 'WPSEO_VERSION' ) || defined( 'RANK_MATH_VERSION' ) || defined( 'AIOSEO_VERSION' ) || defined( 'SEOPRESS_VERSION' );
+}
+add_action( 'wp_head', function () {
+	if ( alc_seo_plugin_active() || is_404() || is_search() ) {
+		return;
+	}
+	$title = wp_get_document_title();
+	$desc  = (string) alc_mod( 'seo_description' );
+	$img   = alc_mod( 'about_image' );
+	$url   = '';
+	$type  = 'website';
+	if ( is_front_page() ) {
+		$url = home_url( '/' );
+	} elseif ( is_post_type_archive( 'recipe' ) ) {
+		$url  = get_post_type_archive_link( 'recipe' );
+		$desc = 'All of ' . get_bloginfo( 'name' ) . '’s family recipes: easy dinners, slow cooker meals, lunchbox ideas, baking and fakeaways. Search, filter and save your favourites.';
+	} elseif ( is_singular() ) {
+		$post = get_queried_object();
+		$url  = get_permalink( $post );
+		$type = 'article';
+		if ( 'recipe' === $post->post_type && function_exists( 'alc_recipe_data' ) ) {
+			$r    = alc_recipe_data( $post, false );
+			$desc = $r['summary'] ? $r['summary'] : $desc;
+		} else {
+			$text = has_excerpt( $post ) ? get_the_excerpt( $post ) : wp_strip_all_tags( strip_shortcodes( excerpt_remove_blocks( $post->post_content ) ) );
+			$text = trim( preg_replace( '/\s+/', ' ', html_entity_decode( $text, ENT_QUOTES, 'UTF-8' ) ) );
+			$desc = $text ? wp_trim_words( $text, 30, '…' ) : $desc;
+		}
+		if ( has_post_thumbnail( $post ) ) {
+			$img = get_the_post_thumbnail_url( $post, 'large' );
+		}
+	}
+	$desc = wp_strip_all_tags( $desc );
+	if ( $desc ) {
+		printf( '<meta name="description" content="%s">' . "\n", esc_attr( $desc ) );
+	}
+	if ( $url && ! is_singular() ) { // WordPress already adds this on single pages
+		printf( '<link rel="canonical" href="%s">' . "\n", esc_url( $url ) );
+	}
+	$og = array(
+		'og:site_name'   => get_bloginfo( 'name' ),
+		'og:locale'      => get_locale(),
+		'og:type'        => $type,
+		'og:title'       => $title,
+		'og:description' => $desc,
+		'og:url'         => $url,
+		'og:image'       => $img,
+	);
+	foreach ( $og as $k => $v ) {
+		if ( $v ) {
+			printf( '<meta property="%s" content="%s">' . "\n", esc_attr( $k ), 'og:url' === $k || 'og:image' === $k ? esc_url( $v ) : esc_attr( $v ) );
+		}
+	}
+	echo '<meta name="twitter:card" content="summary_large_image">' . "\n";
+}, 3 );

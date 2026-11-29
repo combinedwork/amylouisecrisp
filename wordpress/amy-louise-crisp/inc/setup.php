@@ -158,7 +158,12 @@ function alc_theme_setup_content() {
 		update_option( 'blogdescription', 'Family recipes you’ll actually make' );
 	}
 	if ( ! get_option( 'permalink_structure' ) ) {
-		update_option( 'permalink_structure', '/%postname%/' );
+		// Switch to tidy addresses now, so the menu links created below use them too (not ?page_id=14)
+		global $wp_rewrite;
+		$wp_rewrite->set_permalink_structure( '/%postname%/' );
+		if ( function_exists( 'alc_register_content_types' ) ) {
+			alc_register_content_types();
+		}
 	}
 
 	// About page

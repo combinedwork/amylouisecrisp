@@ -122,6 +122,14 @@ head = about[:about.index('<main>')]
 foot = about[about.index('</main>'):]
 head = head.replace('<title>About Me · Amy Louise Crisp</title>', '<title>Privacy & Cookie Policy · Amy Louise Crisp</title>').replace('data-page="about"', 'data-page="privacy"')
 foot = re.sub(r'<script src="about.js"></script>\s*', '', foot)
+# its own search/social details instead of the About page's
+_pd = 'How Amy Louise Crisp collects and uses personal information, and the cookies this website uses.'
+head = re.sub(r'(<meta name="description" content=")[^"]*', r'\g<1>' + _pd, head)
+head = re.sub(r'(<meta property="og:description" content=")[^"]*', r'\g<1>' + _pd, head)
+head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\g<1>Privacy &amp; Cookie Policy · Amy Louise Crisp', head)
+head = head.replace('amylouisecrisp/about.html"', 'amylouisecrisp/privacy.html"')
+# the photo viewer belongs to the About page only
+foot = re.sub(r'<div class="lightbox".*?</div>\s*', '', foot, flags=re.S)
 fill = lambda s: s.replace('{SITE}', 'Amy Louise Crisp').replace('{EMAIL}', 'hello@amylouisecrisp.co.uk').replace('{URL}', 'amylouisecrisp.co.uk').replace('{DATE}', '26 November 2026')
 body = f'''<main>
   <div class="page-hero page-hero--slim">

@@ -29,6 +29,7 @@ This repository has two things:
 - [Tagline, “Made this?” box, business enquiries and Amazon](#tagline-made-this-box-business-enquiries-and-amazon)
 - [Advertising (for later)](#advertising-for-later)
 - [Privacy policy and cookie banner](#privacy-policy-and-cookie-banner)
+- [Going live: Google checklist](#going-live-google-checklist)
 - [If something goes wrong](#if-something-goes-wrong)
 - [For developers](#for-developers)
 
@@ -432,6 +433,23 @@ site name and admin email filled in. **Please read it through** and keep it up t
 
 This policy is a sensible starting point written for this site, but it isn’t legal advice. If in
 doubt, the ICO website (ico.org.uk) has free guidance for small businesses.
+
+---
+
+## Going live: Google checklist
+
+The site already gives Google what it needs: a description and share picture for every page (recipes use
+their short description and photo), recipe details for Google’s recipe results, tidy web addresses, and a
+sitemap of your recipes and pages at `yoursite.co.uk/wp-sitemap.xml`. When you launch:
+
+1. **Settings → Reading:** untick *“Discourage search engines from indexing this site”* (the dashboard
+   reminds you while it’s ticked).
+2. **Settings → General → Site Language:** choose **English (UK)**.
+3. Add the site to **Google Search Console** (free) and submit `wp-sitemap.xml`.
+4. The homepage description Google shows is in **Appearance → Customise → 🍪 Tagline, recipes & work with
+   me → Google description of your website**.
+
+If you ever install an SEO plugin such as Yoast, the theme steps aside and lets the plugin do this.
 
 ---
 

@@ -22,7 +22,7 @@
   const yieldText = r => r.servesUnit ? `Makes ${r.servesLabel || r.serves} ${r.servesUnit}` : `Serves ${r.servesLabel || r.serves}`;
   const noPhoto = '<span class="no-photo"><small>Photo coming soon</small></span>';
   const heartSvg = '<svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
-  const catThumb = c => c.image ? `<img src="${esc(c.image)}" alt="" style="object-position:${c.pos||'50% 50%'}">` : c.seasonal ? `<span class="festive-art" aria-hidden="true">${D.season.emoji||'✨'}</span>` : `<span class="festive-art plain" aria-hidden="true">${esc(c.name.charAt(0))}</span>`;
+  const catThumb = c => c.image ? `<img src="${esc(c.image)}" alt="${esc(c.name)} recipes" loading="lazy" style="object-position:${c.pos||'50% 50%'}">` : c.seasonal ? `<span class="festive-art" aria-hidden="true">${D.season.emoji||'✨'}</span>` : `<span class="festive-art plain" aria-hidden="true">${esc(c.name.charAt(0))}</span>`;
   const cardHTML = (r, extra='') => {
     const c = cat(r.categories[0]) || { name: 'Recipe' };
     return `<div class="card ${extra}" data-id="${r.slug}" data-cats="${r.categories.join(' ')}">

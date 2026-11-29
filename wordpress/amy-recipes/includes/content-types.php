@@ -109,12 +109,12 @@ add_action( 'template_redirect', 'alc_collection_redirect' );
 function alc_collection_redirect() {
 	if ( is_tax( 'recipe_collection' ) ) {
 		$term = get_queried_object();
-		wp_safe_redirect( get_post_type_archive_link( 'recipe' ) . '#' . $term->slug, 302 );
+		wp_safe_redirect( get_post_type_archive_link( 'recipe' ) . '#' . $term->slug, 301 );
 		exit;
 	}
 	if ( is_tax( 'recipe_tag' ) ) {
 		$term = get_queried_object();
-		wp_safe_redirect( get_post_type_archive_link( 'recipe' ) . '#tag=' . sanitize_title( $term->name ), 302 );
+		wp_safe_redirect( get_post_type_archive_link( 'recipe' ) . '#tag=' . sanitize_title( $term->name ), 301 );
 		exit;
 	}
 }
@@ -155,3 +155,22 @@ add_action( 'manage_recipe_posts_custom_column', function ( $col, $id ) {
 		echo $t ? esc_html( $t . ' mins' ) : '–';
 	}
 }, 10, 2 );
+
+/** Google sitemap: recipes and pages only. Collection and tag addresses just open the Recipes page,
+    and author pages would show login names, so they're left out. */
+add_filter( 'wp_sitemaps_taxonomies', function ( $taxonomies ) {
+	unset( $taxonomies['recipe_collection'], $taxonomies['recipe_tag'] );
+	return $taxonomies;
+} );
+add_filter( 'wp_sitemaps_add_provider', function ( $provider, $name ) {
+	return 'users' === $name ? false : $provider;
+}, 10, 2 );
+
+/** Reminder on the dashboard while search engines are told to stay away (Settings → Reading). */
+add_action( 'admin_notices', function () {
+	$screen = get_current_screen();
+	if ( '0' !== (string) get_option( 'blog_public' ) || ! current_user_can( 'manage_options' ) || ! $screen || 'dashboard' !== $screen->id ) {
+		return;
+	}
+	echo '<div class="notice notice-warning"><p>🔍 <strong>Google can’t see your website yet.</strong> When you’re ready to launch, go to <a href="' . esc_url( admin_url( 'options-reading.php' ) ) . '">Settings → Reading</a> and untick <em>“Discourage search engines from indexing this site”</em>.</p></div>';
+} );

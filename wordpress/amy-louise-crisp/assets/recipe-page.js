@@ -9,6 +9,15 @@
 
   if (!D.current) {
     document.title = r.title + ' · Amy Louise Crisp';
+    // this recipe's own description, link and photo for Google and social sharing
+    const setMeta = (sel, attr, val) => { const m = document.querySelector(sel); if (m && val) m.setAttribute(attr, val); };
+    const here = new URL('recipe.html?r=' + encodeURIComponent(r.slug), (document.querySelector('link[rel=canonical]') || {}).href || location.href).href;
+    setMeta('meta[name="description"]', 'content', r.summary);
+    setMeta('meta[property="og:description"]', 'content', r.summary);
+    setMeta('meta[property="og:title"]', 'content', document.title);
+    setMeta('link[rel=canonical]', 'href', here);
+    setMeta('meta[property="og:url"]', 'content', here);
+    if (r.image) setMeta('meta[property="og:image"]', 'content', new URL(r.image, here).href);
     $('#crumbs').innerHTML = `<a href="${L.home}">Home</a> / <a href="${L.recipes}">Recipes</a> / <a href="${catUrl(c.slug)}">${esc(c.name)}</a> / <span>${esc(r.title)}</span>`;
   }
 

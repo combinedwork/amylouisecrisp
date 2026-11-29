@@ -78,6 +78,7 @@ function alc_defaults() {
 		'tagme_text'      => 'Tag me @amylouisecrisp.x on Instagram and TikTok so I can see what you’ve been cooking.',
 		// Tagline, work with me, Amazon
 		'tagline_band'    => 'Family recipes you’ll actually make',
+		'seo_description' => 'Easy family dinners, delicious baking and lunchbox inspiration from Amy Louise Crisp, mum of two and food content creator. Family recipes you’ll actually make.',
 		'biz_email'       => 'ellie@ballmgmt.co.uk',
 		'biz_text_short'  => 'Please contact my manager, Ellie:',
 		'amazon_label'    => 'Shop my kitchen favourites',
@@ -194,6 +195,7 @@ add_action( 'customize_register', function ( $wp ) {
 	// Recipe pages, tagline and business enquiries
 	$wp->add_section( 'alc_extras', array( 'title' => '🍪 Tagline, recipes & work with me', 'priority' => 27 ) );
 	$add( 'alc_extras', 'tagline_band', 'Tagline band (above the footer)', 'text', 'Shown in capitals on every page. Leave blank to hide it.' );
+	$add( 'alc_extras', 'seo_description', 'Google description of your website', 'textarea', 'The short summary Google and Facebook show for your homepage (about 150–160 characters). Recipes use their own short description automatically.' );
 	$add( 'alc_extras', 'tagme_eyebrow', '“Made this?” box: small heading', 'text', 'Shown under every recipe with your social icons.' );
 	$add( 'alc_extras', 'tagme_heading', '“Made this?” box: heading' );
 	$add( 'alc_extras', 'tagme_text', '“Made this?” box: text', 'textarea' );
