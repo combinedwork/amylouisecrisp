@@ -84,6 +84,7 @@ function alc_about_content() {
 	$cookies = alc_theme_import_image( 'amy-cookies.jpg', 'Amy with her freshly baked cookies' );
 	$fork    = alc_theme_import_image( 'cheesy-forkful.jpg', 'A cheesy forkful straight from the pan' );
 	$cookie  = alc_theme_import_image( 'sq-21.jpg', 'Amy holding a freshly baked cookie' );
+	$sweet   = alc_theme_import_image( 'sweet-sour-chicken.jpg', 'Sweet and sour chicken with egg fried rice' );
 	$wrap    = alc_theme_import_image( 'amy-wrap.jpg', 'Filling a homemade wrap with chicken, peppers and lettuce' );
 	$pizza   = alc_theme_import_image( 'sq-7-1.jpg', 'Pepperoni pizza fresh from the oven' );
 	$pasta   = alc_theme_import_image( 'pasta.jpg', 'Creamy chicken pesto pasta' );
@@ -92,7 +93,7 @@ function alc_about_content() {
 	$biz     = 'ellie@ballmgmt.co.uk';
 
 	$gallery = '<!-- wp:gallery {"columns":4,"linkTo":"none"} --><figure class="wp-block-gallery has-nested-images columns-4 is-cropped">';
-	foreach ( array( $pan, $fork, $wrap, $mug, $pizza, $pasta, $cookie, $smile ) as $g ) {
+	foreach ( array( $pan, $fork, $wrap, $sweet, $pizza, $pasta, $cookie, $smile ) as $g ) {
 		if ( ! $g ) {
 			continue;
 		}
