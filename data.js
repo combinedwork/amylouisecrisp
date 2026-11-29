@@ -29,7 +29,7 @@ window.ALC_DATA = {
   categories: [
     { slug: 'dinners',   name: 'Easy Family Dinners', group: 'main', image: 'img/pasta.jpg', pos: '40% 50%',
       blurb: 'Weeknight wins the whole family will love.' },
-    { slug: 'slow',      name: 'Slow Cooker Stash',   group: 'main', image: 'img/sq-33-1.jpg',
+    { slug: 'slow',      name: 'Slow Cooker Stash',   group: 'main', image: 'img/amy-burger.jpg', pos: '50% 45%',
       blurb: 'Pop it on in the morning and come home to dinner that’s ready and waiting.' },
     { slug: 'lunch',     name: 'Lunchbox Line‑Up',    group: 'main', image: 'img/hero.jpg', pos: '70% 50%',
       blurb: 'Packed lunch ideas the kids will actually eat.' },

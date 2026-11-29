@@ -46,7 +46,7 @@ function alc_seed_content() {
 	}
 	$collections = array(
 		array( 'Easy Family Dinners', 'easy-family-dinners', 'main', 1, 'pasta.jpg', 'Weeknight wins the whole family will love.' ),
-		array( 'Slow Cooker Stash', 'slow-cooker-stash', 'main', 2, 'sq-33-1.jpg', 'Pop it on in the morning and come home to dinner that’s ready and waiting.' ),
+		array( 'Slow Cooker Stash', 'slow-cooker-stash', 'main', 2, 'amy-burger.jpg', 'Pop it on in the morning and come home to dinner that’s ready and waiting.' ),
 		array( 'Lunchbox Line-Up', 'lunchbox-line-up', 'main', 3, 'hero.jpg', 'Packed lunch ideas the kids will actually eat.' ),
 		array( 'Baking', 'baking', 'main', 4, 'sq-21.jpg', 'Bakes, treats and something for the tin.' ),
 		array( 'Festive Favourites', 'festive-favourites', 'seasonal', 5, '', 'Seasonal recipes for every celebration of the year.' ),
