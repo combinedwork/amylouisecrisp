@@ -472,6 +472,13 @@ sitemap of your recipes and pages at `yoursite.co.uk/wp-sitemap.xml`. When you l
 
 If you ever install an SEO plugin such as Yoast, the theme steps aside and lets the plugin do this.
 
+**Old web addresses** from the previous version of the site (for example `/about-me/`, `/slow-cooker-stash/`
+or the old blog post for the pesto pasta) automatically send visitors and Google to the new pages, so old
+links in your social bios keep working. The old, empty pages are kept as **drafts** in Pages and Posts.
+
+**robots.txt:** if your web host has put an empty `robots.txt` file on the site, delete it (in your host’s
+File Manager, in the main website folder) so WordPress can show its own, which points Google to your sitemap.
+
 ---
 
 ## If something goes wrong
