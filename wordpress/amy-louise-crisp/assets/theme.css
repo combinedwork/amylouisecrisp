@@ -142,3 +142,9 @@ nav#nav .current-menu-item>a,nav#nav .current_page_item>a{border-color:var(--pin
 @media (max-width:781px){.about-page .story-cols{padding:48px 0}.about-page .story-cols>.wp-block-column:has(>.wp-block-image){flex-basis:auto!important;max-width:none}}
 .about-page .ab-facts{margin-bottom:0!important}
 @media (max-width:560px){.about-page .ap-top .surprise{margin-left:0}}
+.about-page .card .ph img{width:100%;height:100%!important;object-fit:cover;border-radius:0}
+.about-page .ap-top{flex-wrap:nowrap;align-items:flex-start}
+.about-page .ap-chips{flex:1 1 auto;min-width:0}
+.about-page .ap-top .surprise{margin-left:0;flex:none}
+.about-page .ap-all{flex:none;align-self:center}
+@media (max-width:560px){.about-page .ap-top{display:grid}}
