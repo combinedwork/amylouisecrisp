@@ -50,7 +50,7 @@
   };
 
   const fromHash = () => { const h = decodeURIComponent(location.hash.slice(1));
-    if (h.startsWith('tag=')) { tag = TAGS.find(t => slugT(t) === h.slice(4)) || ''; filter = 'all'; } else filter = h === 'saved' || cat(h) ? h : 'all';
+    if (h.startsWith('tag=')) { tag = TAGS.find(t => slugT(t) === h.slice(4)) || ''; filter = 'all'; } else { filter = h === 'saved' || cat(h) ? h : 'all'; tag = ''; } // a collection link starts fresh
     render(); };
   $$('#tagFilters [data-tag]').forEach(b => b.onclick = () => { tag = tag === b.dataset.tag ? '' : b.dataset.tag;
     if (filter === 'all') history.replaceState(null, '', tag ? '#tag=' + slugT(tag) : location.pathname + location.search); render(); });
