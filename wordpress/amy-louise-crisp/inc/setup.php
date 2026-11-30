@@ -34,9 +34,9 @@ function alc_theme_import_image( $file, $title ) {
 }
 
 /** Block markup helpers for the About page. */
-function alc_b_img( $id, $class = '' ) {
+function alc_b_img( $id, $class = '', $alt = '' ) {
 	$url = wp_get_attachment_image_url( $id, 'large' );
-	$alt = esc_attr( get_post_meta( $id, '_wp_attachment_image_alt', true ) );
+	$alt = esc_attr( $alt ? $alt : get_post_meta( $id, '_wp_attachment_image_alt', true ) );
 	$att = array( 'id' => $id, 'sizeSlug' => 'large', 'linkDestination' => 'none' );
 	if ( $class ) {
 		$att['className'] = $class;
@@ -93,11 +93,23 @@ function alc_about_content() {
 	$biz     = 'ellie@ballmgmt.co.uk';
 
 	$gallery = '<!-- wp:gallery {"columns":4,"linkTo":"none"} --><figure class="wp-block-gallery has-nested-images columns-4 is-cropped">';
-	foreach ( array( $pan, $fork, $wrap, $sweet, $pizza, $pasta, $cookie, $smile ) as $g ) {
+	// Each photo's description is written here, because some are shared with collections (whose descriptions are just their names)
+	$photos = array(
+		array( $pan, 'Amy holding a pan of creamy pesto pasta' ),
+		array( $fork, 'A cheesy forkful straight from the pan' ),
+		array( $wrap, 'Filling a homemade wrap with chicken, peppers and lettuce' ),
+		array( $sweet, 'Sweet and sour chicken with egg fried rice' ),
+		array( $pizza, 'Pepperoni pizza fresh from the oven' ),
+		array( $pasta, 'Creamy chicken pesto pasta' ),
+		array( $cookie, 'Amy holding a freshly baked cookie' ),
+		array( $smile, 'Amy smiling with a mug in her kitchen' ),
+	);
+	foreach ( $photos as $ph ) {
+		list( $g, $alt ) = $ph;
 		if ( ! $g ) {
 			continue;
 		}
-		$gallery .= '<!-- wp:image {"id":' . $g . ',"sizeSlug":"large","linkDestination":"none"} --><figure class="wp-block-image size-large"><img src="' . esc_url( wp_get_attachment_image_url( $g, 'large' ) ) . '" alt="' . esc_attr( get_post_meta( $g, '_wp_attachment_image_alt', true ) ) . '" class="wp-image-' . $g . '"/></figure><!-- /wp:image -->';
+		$gallery .= '<!-- wp:image {"id":' . $g . ',"sizeSlug":"large","linkDestination":"none"} --><figure class="wp-block-image size-large"><img src="' . esc_url( wp_get_attachment_image_url( $g, 'large' ) ) . '" alt="' . esc_attr( $alt ) . '" class="wp-image-' . $g . '"/></figure><!-- /wp:image -->';
 	}
 	$gallery .= '</figure><!-- /wp:gallery -->';
 
@@ -132,12 +144,12 @@ function alc_about_content() {
 			alc_b_p( 'About Me', 'eyebrow' ) . alc_b_h( 'Hi, I’m <em>Amy!</em>', 1 ) .
 			alc_b_p( 'I’m a mum of two, wife and food content creator who loves sharing easy family dinners, delicious baking and lunchbox inspiration.', 'lead' ) .
 			'<!-- wp:buttons --><div class="wp-block-buttons">' . alc_b_button( 'Browse Recipes', $recipes ) . alc_b_button( 'Work with me', '#work', true ) . '</div><!-- /wp:buttons -->',
-			$group( 'about-stack', alc_b_img( $mug ) . alc_b_img( $cookies ) . alc_b_p( '🍪 Life’s far too short not to eat the cookie!', 'about-sticker' ) ),
+			$group( 'about-stack', alc_b_img( $mug, '', 'Amy sitting on her kitchen worktop with a cup of tea' ) . alc_b_img( $cookies, '', 'Amy with her freshly baked cookies' ) . alc_b_p( '🍪 Life’s far too short not to eat the cookie!', 'about-sticker' ) ),
 		), 'about-intro' ),
 		'<!-- wp:quote --><blockquote class="wp-block-quote">' . alc_b_p( 'My aim is simple: to share family recipes you’ll actually make!' ) . '</blockquote><!-- /wp:quote -->',
 		$group( 'ab-band ab-facts', alc_b_p( 'Get to know me', 'eyebrow' ) . alc_b_h( 'A few things about me' ) . alc_b_p( 'Tap a card to find out more.', 'sec-sub' ) . $list ),
 		alc_b_cols( array(
-			alc_b_img( $pan ),
+			alc_b_img( $pan, '', 'Amy holding a pan of creamy pesto pasta' ),
 			alc_b_p( 'My story', 'eyebrow' ) . alc_b_h( 'The kitchen has always been my happy place' ) .
 			alc_b_p( 'The kitchen has always been my happy place, whether I’m experimenting with new recipes, baking something delicious or cooking dinner for my family. I also love getting the kids involved in the kitchen, making memories together and encouraging them to develop their own love of cooking and baking (even if it does mean a LOT more mess!). For me, food is one of my favourite ways to show the people I love how much I care.' ) .
 			alc_b_p( 'As a busy mum, I know all too well how exhausting it can be constantly thinking about what to cook for dinner, what to put in the kids’ lunchboxes and how to fit it all around the chaos of everyday family life!' ) .
@@ -153,7 +165,7 @@ function alc_about_content() {
 			alc_b_p( 'Thank you so much for being here and supporting what I do.' ) .
 			alc_b_p( 'Happy cooking!' ) .
 			alc_b_p( 'Amy x', 'sig' ),
-			alc_b_img( $smile ),
+			alc_b_img( $smile, '', 'Amy smiling with a mug in her kitchen' ),
 		), 'story-cols story-flip' ),
 		$group( 'ab-band ab-picker', alc_b_p( 'Where should I start?', 'eyebrow' ) . alc_b_h( 'What are you in the mood for?' ) . alc_b_p( 'Pick a collection, or let me choose for you.', 'sec-sub' ) . $html( '<div data-about-picker></div>' ) ),
 		alc_b_p( 'Behind the scenes', 'eyebrow' ) . alc_b_h( 'In my kitchen' ),
@@ -161,8 +173,8 @@ function alc_about_content() {
 		$group( 'ab-social', alc_b_p( 'Come and say hi', 'eyebrow' ) . alc_b_h( 'Follow along for new recipes' ) . alc_b_p( 'New recipes, behind-the-scenes and everyday family life.', 'sec-sub' ) . $html( '<div data-about-socials></div>' ) ),
 		'<!-- wp:group {"anchor":"work","className":"work-card"} --><div id="work" class="wp-block-group work-card">' .
 			alc_b_p( 'Work with me', 'eyebrow' ) . alc_b_h( 'Brand partnerships &amp; collaborations' ) .
-			alc_b_p( 'For brand partnerships, collaborations and business enquiries, please contact my manager, Ellie: <a href="mailto:' . $biz . '">' . $biz . '</a>' ) .
-			'<!-- wp:buttons --><div class="wp-block-buttons">' . alc_b_button( 'Email Ellie', 'mailto:' . $biz ) . '</div><!-- /wp:buttons -->' .
+			alc_b_p( 'For brand partnerships, collaborations and business enquiries, please contact my manager, Ellie:' ) .
+			'<!-- wp:buttons --><div class="wp-block-buttons">' . alc_b_button( '✉ ' . $biz, 'mailto:' . $biz ) . '</div><!-- /wp:buttons -->' .
 		'</div><!-- /wp:group -->',
 		alc_b_p( 'Get in touch', 'eyebrow' ) . alc_b_h( 'Say hello!', 2, 'contact' ),
 		alc_b_p( 'Made one of my recipes? Got a question, or an idea for something you’d love to see? I’d love to hear from you.' ),

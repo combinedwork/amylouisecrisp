@@ -13,6 +13,20 @@ function alc_plain( $s ) {
 	return trim( wp_strip_all_tags( html_entity_decode( (string) $s, ENT_QUOTES | ENT_HTML5, 'UTF-8' ) ) );
 }
 
+/** The collections and tags of a starter recipe, in the order they were written. */
+function alc_starter_order( $slug ) {
+	static $map = null;
+	if ( null === $map ) {
+		$map = array();
+		if ( function_exists( 'alc_starter_recipes' ) ) {
+			foreach ( alc_starter_recipes() as $r ) {
+				$map[ $r['slug'] ] = array( 'collections' => (array) $r['collections'], 'tags' => (array) ( $r['tags'] ?? array() ) );
+			}
+		}
+	}
+	return $map[ $slug ] ?? array( 'collections' => array(), 'tags' => array() );
+}
+
 function alc_recipe_data( $post, $full = true ) {
 	$post    = get_post( $post );
 	$meta    = function ( $k ) use ( $post ) {
@@ -26,15 +40,26 @@ function alc_recipe_data( $post, $full = true ) {
 	if ( null === $order ) {
 		$order = wp_list_pluck( alc_collections_data(), 'slug' );
 	}
-	usort( $cats, function ( $x, $y ) use ( $order ) {
-		$px = array_search( $x, $order, true );
-		$py = array_search( $y, $order, true );
-		return ( false === $px ? 999 : $px ) - ( false === $py ? 999 : $py );
+	// Starter recipes keep the order they were written in (their first collection is the label on the card)
+	$starter = alc_starter_order( $post->post_name );
+	$rank    = function ( $x, $list, $fallback ) {
+		$i = array_search( $x, $list, true );
+		return false === $i ? 1000 + (int) array_search( $x, $fallback, true ) : $i;
+	};
+	usort( $cats, function ( $x, $y ) use ( $order, $starter, $rank ) {
+		return $rank( $x, $starter['collections'], $order ) - $rank( $y, $starter['collections'], $order );
 	} );
 	// No recipe photo yet? The site shows a "Photo coming soon" tile instead.
 	$img     = get_the_post_thumbnail_url( $post, 'large' );
 	$tags    = get_the_terms( $post, 'recipe_tag' );
 	$tags    = $tags && ! is_wp_error( $tags ) ? array_values( array_map( 'alc_plain', wp_list_pluck( $tags, 'name' ) ) ) : array();
+	if ( $starter['tags'] ) {
+		usort( $tags, function ( $x, $y ) use ( $starter ) {
+			$px = array_search( $x, $starter['tags'], true );
+			$py = array_search( $y, $starter['tags'], true );
+			return ( false === $px ? 999 : $px ) - ( false === $py ? 999 : $py );
+		} );
+	}
 	$facts   = array();
 	foreach ( array( 'alc_main_ingredient' => 'Main ingredient', 'alc_meal_type' => 'Meal type', 'alc_cook_method' => 'Cooking method', 'alc_cuisine' => 'Cuisine', 'alc_difficulty' => 'Difficulty', 'alc_equipment' => 'Equipment', 'alc_dietary' => 'Dietary' ) as $k => $label ) {
 		if ( '' !== trim( (string) $meta( $k ) ) ) {

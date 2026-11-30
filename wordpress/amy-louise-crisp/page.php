@@ -10,7 +10,7 @@ while ( have_posts() ) : the_post(); ?>
     </div>
   </div>
   <section class="page-body">
-    <div class="wrap entry-content">
+    <div class="wrap entry-content policy">
       <?php the_content(); ?>
     </div>
   </section>

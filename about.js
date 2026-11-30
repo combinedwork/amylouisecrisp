@@ -42,6 +42,8 @@
         <button type="button" class="btn line surprise" data-surprise><span aria-hidden="true">🎲</span> Surprise me</button>
       </div>
       <div class="ap-out" aria-live="polite"></div>`;
+    // WordPress pages don't have the "All recipes" link in the heading, so add it by the buttons
+    if (!box.closest('section')?.querySelector('.sec-head .more')) box.querySelector('.ap-top').insertAdjacentHTML('beforeend', `<a class="more ap-all" href="${esc(window.ALC.links.recipes)}">All recipes →</a>`);
     const out = box.querySelector('.ap-out');
     const showCat = slug => {
       const c = cats.find(x => x.slug === slug); const list = inCat(slug).slice(0, 3);

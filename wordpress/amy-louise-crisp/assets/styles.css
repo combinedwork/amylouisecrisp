@@ -1384,3 +1384,6 @@ footer{border-top:0}
   .about-facts-sec .sec-head,.about-picker .sec-head{flex-direction:column;align-items:flex-start;gap:12px}
 }
 @media (max-width:560px){.social-cards{grid-template-columns:1fr;gap:12px}.social-card{flex-direction:row;align-items:center;padding:14px}.sc-cta{margin-top:0}.sc-text em{display:none}}
+.ap-all{font-weight:700;font-size:15px;color:var(--sage-d);white-space:nowrap;text-decoration:none}
+.about-page .ap-top .surprise{margin-left:auto}
+@media (max-width:560px){.gallery{grid-template-columns:repeat(2,1fr)}}

@@ -46,7 +46,13 @@ for ( $i = 1; $i <= 4; $i++ ) {
 }
 $yt      = function_exists( 'alc_youtube_id' ) ? alc_youtube_id( alc_mod( 'video_url' ) ) : '';
 $vrecipe = (int) alc_mod( 'video_recipe' );
+if ( ( ! $vrecipe || ! get_post( $vrecipe ) ) && $yt ) {
+	// No recipe chosen: use the recipe that has this video
+	$found   = get_posts( array( 'post_type' => 'recipe', 'post_status' => 'publish', 'numberposts' => 1, 'fields' => 'ids', 'meta_query' => array( array( 'key' => 'alc_video', 'value' => $yt, 'compare' => 'LIKE' ) ) ) );
+	$vrecipe = $found ? (int) $found[0] : 0;
+}
 $vlink   = $vrecipe && get_post( $vrecipe ) ? get_permalink( $vrecipe ) : ( $latest ? get_permalink( $latest ) : alc_recipes_url() );
+$vsub    = $vrecipe && get_post( $vrecipe ) ? get_the_title( $vrecipe ) . ' · YouTube' : 'YouTube';
 ?>
   <div class="hero">
     <div class="wrap hero-grid">
@@ -125,7 +131,7 @@ $vlink   = $vrecipe && get_post( $vrecipe ) ? get_permalink( $vrecipe ) : ( $lat
         </div>
       </div>
       <div class="video-wrap reveal">
-        <div class="video-frame" id="videoFrame" data-yt="<?php echo esc_attr( $yt ); ?>" data-title="<?php echo esc_attr( alc_mod( 'video_title' ) ); ?>" data-img="<?php echo esc_url( alc_mod( 'video_image' ) ); ?>" data-label="Watch me make it" data-sub="<?php echo esc_attr( alc_mod( 'video_title' ) ); ?>"></div>
+        <div class="video-frame" id="videoFrame" data-yt="<?php echo esc_attr( $yt ); ?>" data-title="<?php echo esc_attr( alc_mod( 'video_title' ) ); ?>" data-img="<?php echo esc_url( alc_mod( 'video_image' ) ); ?>" data-pos="<?php echo esc_attr( alc_img_pos( alc_mod( 'video_image' ) ) ); ?>" data-label="Watch me make it" data-sub="<?php echo esc_attr( wp_strip_all_tags( html_entity_decode( $vsub ) ) ); ?>"></div>
         <p class="video-note">Video not playing? <a href="https://youtu.be/<?php echo esc_attr( $yt ); ?>" target="_blank" rel="noopener">Watch it on YouTube</a></p>
       </div>
     </div>

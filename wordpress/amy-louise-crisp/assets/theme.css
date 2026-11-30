@@ -4,8 +4,6 @@
 .brand-logo .custom-logo-link{display:block;line-height:0}
 nav#nav .current-menu-item>a,nav#nav .current_page_item>a{border-color:var(--pink);color:var(--ink)}
 .drawer .current-menu-item>a,.drawer .current_page_item>a{color:var(--sage-dd);font-weight:700;background:var(--sage-xl);box-shadow:inset 3px 0 0 var(--pink)}
-.page-hero--slim{padding:40px 0 34px}
-.page-body{padding-top:48px}
 .pager{margin-top:32px}
 
 /* Newsletter form pasted from MailerLite / Kit / Mailchimp */
@@ -122,3 +120,25 @@ nav#nav .current-menu-item>a,nav#nav .current_page_item>a{border-color:var(--pin
   .ab-band{padding:44px 0;margin:44px 0!important}
   .entry-content .story-flip{flex-direction:column-reverse}
 }
+
+/* Ordinary pages (Privacy Policy etc.) use the design's reading layout */
+.entry-content.policy{max-width:780px}
+.entry-content.policy h2{font-size:clamp(24px,3vw,30px);margin:40px 0 12px}
+.entry-content.policy h3{font-size:20px;margin:24px 0 8px}
+.entry-content.policy>*{margin-bottom:14px}
+
+/* About page: match the design's bands and photo frames */
+.about-page .wp-block-quote{position:relative;background:var(--oat);box-shadow:0 0 0 100vmax var(--oat);clip-path:inset(0 -100vmax);border-radius:0;padding:64px 0;margin:48px 0 0}
+.about-page .wp-block-quote p{max-width:28ch}
+.about-page .ab-facts{margin-top:0!important}
+.about-page .story-cols{margin:0!important;padding:72px 0}
+.about-page .story-cols:not(.story-flip){position:relative;background:var(--oat);box-shadow:0 0 0 100vmax var(--oat);clip-path:inset(0 -100vmax)}
+.about-page .ab-facts+.story-cols{padding-top:8px}
+.about-page .story-cols>.wp-block-column:has(>.wp-block-image){flex:0 0 42%!important;max-width:440px}
+.entry-content .story-cols .wp-block-image img{border:10px solid #fff;box-shadow:0 20px 40px -24px rgba(43,45,43,.6);border-radius:14px}
+.about-page .ab-picker{background:transparent;box-shadow:none;clip-path:none;padding:16px 0;margin:40px 0!important}
+.entry-content.policy p{margin:0 0 14px}
+.entry-content.policy h3{margin-bottom:12px}
+@media (max-width:781px){.about-page .story-cols{padding:48px 0}.about-page .story-cols>.wp-block-column:has(>.wp-block-image){flex-basis:auto!important;max-width:none}}
+.about-page .ab-facts{margin-bottom:0!important}
+@media (max-width:560px){.about-page .ap-top .surprise{margin-left:0}}
