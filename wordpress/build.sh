@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 python3 wordpress/recipes-source.py
-for f in styles.css site.js consent.js recipe-card.js home.js recipes-page.js recipe-page.js; do
+for f in styles.css site.js consent.js recipe-card.js home.js recipes-page.js recipe-page.js about.js; do
   cp "$f" wordpress/amy-louise-crisp/assets/
 done
 cp img/*.jpg wordpress/amy-louise-crisp/assets/img/

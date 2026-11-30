@@ -80,3 +80,45 @@ nav#nav .current-menu-item>a,nav#nav .current_page_item>a{border-color:var(--pin
 .entry-content .work-card .wp-block-button__link{background:var(--pink);color:var(--ink)}
 .entry-content .work-card .eyebrow{color:#fff}
 .entry-content .story-cols .wp-block-image img{border-radius:14px}
+
+/* ---------- About Me page (page-about.php): Amy's blocks styled like the design ---------- */
+.about-page{padding-top:28px}
+.about-page .crumbs{margin-bottom:12px}
+.about-page .about-intro{margin-top:0;align-items:center!important}
+.about-page .about-intro h1{font-size:clamp(38px,5vw,62px);margin:10px 0 18px;line-height:1.08}
+.about-page .about-intro h1 em{color:var(--sage-d);font-weight:500;background:linear-gradient(transparent 62%,var(--pink-l) 62%)}
+.about-page .lead{font-size:clamp(18px,1.6vw,21px);max-width:44ch}
+.about-page .about-title{font-size:clamp(38px,5vw,56px);margin:8px 0 24px}
+.about-stack .wp-block-group__inner-container{position:static}
+.about-stack{position:relative;aspect-ratio:4/5;max-width:460px;width:100%;margin:0 0 0 auto!important}
+.about-stack .wp-block-image{position:absolute;margin:0!important;border-radius:12px;overflow:hidden;box-shadow:0 24px 50px -24px rgba(43,45,43,.55);transition:transform .4s}
+.about-stack .wp-block-image img{width:100%;height:100%!important;object-fit:cover;border-radius:0}
+.about-stack .wp-block-image:first-child{inset:0 18% 18% 0;transform:rotate(-3deg)}
+.about-stack .wp-block-image:first-child img{object-position:52% 40%}
+.about-stack .wp-block-image:nth-child(2){inset:38% 0 0 34%;border:8px solid #fff;transform:rotate(4deg)}
+.about-stack .wp-block-image:nth-child(2) img{object-position:52% 40%}
+.about-stack:hover .wp-block-image:first-child{transform:rotate(-1deg) translate(-6px,-6px)}
+.about-stack:hover .wp-block-image:nth-child(2){transform:rotate(1deg) translate(6px,6px)}
+.entry-content .about-stack .about-sticker{position:absolute;margin:0}
+.ab-band{position:relative;background:var(--sage-xl);box-shadow:0 0 0 100vmax var(--sage-xl);clip-path:inset(0 -100vmax);padding:64px 0;margin:64px 0!important}
+.ab-picker{background:var(--surface);box-shadow:0 0 0 100vmax var(--surface)}
+.entry-content .ab-band>p.eyebrow,.entry-content .ab-social>p.eyebrow{margin-top:0}
+.entry-content .sec-sub{margin:0 0 26px;color:var(--muted)}
+.entry-content .ab-band h2,.entry-content .ab-social h2{margin:8px 0 6px}
+.flip-all-wrap{margin:24px 0 0!important;text-align:center}
+.entry-content .story-cols .wp-block-image img{aspect-ratio:1;object-fit:cover;border-radius:14px;box-shadow:0 20px 40px -26px rgba(43,45,43,.5)}
+.entry-content .story-flip .wp-block-image img{object-position:86% 40%}
+.ab-social{margin:64px 0!important}
+.about-page .social-card,.about-page .card a,.about-page .ap-more,.about-page .picker-more{text-decoration:none!important;color:inherit}
+.about-page .ap-more{color:var(--sage-d)}
+.about-page .card h3{font-size:20px;margin:6px 0}
+.about-page .facts-grid,.about-page .social-cards{max-width:none}
+.about-page .about-gallery figure.wp-block-image button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px;overflow:hidden}
+.about-page .about-gallery figure.wp-block-image button img{display:block}
+.about-page .work-card{margin-top:64px}
+@media (max-width:781px){
+  .about-page{padding-top:16px}
+  .about-stack{margin:8px auto 0!important;max-width:380px}
+  .ab-band{padding:44px 0;margin:44px 0!important}
+  .entry-content .story-flip{flex-direction:column-reverse}
+}

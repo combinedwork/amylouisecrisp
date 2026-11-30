@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ALC_THEME_VERSION', '1.1.0' );
+define( 'ALC_THEME_VERSION', '1.2.0' );
 
 require get_template_directory() . '/inc/customizer.php';
 require get_template_directory() . '/inc/setup.php';
@@ -125,6 +125,9 @@ add_action( 'wp_enqueue_scripts', function () {
 	}
 	if ( is_singular( 'recipe' ) ) {
 		wp_enqueue_script( 'alc-recipe-page', $uri . 'recipe-page.js', array( 'alc-recipe-card' ), $v, true );
+	}
+	if ( is_page( 'about' ) ) {
+		wp_enqueue_script( 'alc-about', $uri . 'about.js', array( 'alc-site' ), $v, true );
 	}
 } );
 
