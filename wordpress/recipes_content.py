@@ -351,7 +351,7 @@ Cool before slicing: Allow the bars to cool completely before slicing to help th
 # ---------------------------------------------------------------------------------------------
 dict(
  slug='homemade-steak-onion-pie', title='Homemade Steak & Onion Pie', collections=['dinners'], is_new=True,
- image='', image_pos='50% 50%',
+ image='img/amy-steak-pie.jpg', image_pos='50% 55%',
  summary='Beautifully tender, slow-cooked beef in a rich onion gravy, topped with golden, flaky puff pastry. The ultimate comforting family dinner!',
  intro=[
   'Beautifully tender, slow-cooked beef in a rich onion gravy, topped with golden, flaky puff pastry. This homemade steak and onion pie is a proper family favourite and the ultimate comforting family dinner!',

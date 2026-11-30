@@ -785,8 +785,8 @@ window.ALC_DATA = {
         "dinners"
       ],
       "isNew": true,
-      "image": "",
-      "imagePos": "50% 50%",
+      "image": "img/amy-steak-pie.jpg",
+      "imagePos": "50% 55%",
       "summary": "Beautifully tender, slow-cooked beef in a rich onion gravy, topped with golden, flaky puff pastry. The ultimate comforting family dinner!",
       "intro": [
         "Beautifully tender, slow-cooked beef in a rich onion gravy, topped with golden, flaky puff pastry. This homemade steak and onion pie is a proper family favourite and the ultimate comforting family dinner!",

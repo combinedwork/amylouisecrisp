@@ -512,7 +512,7 @@ Cool before slicing: Allow the bars to cool completely before slicing to help th
 			'title' => 'Homemade Steak & Onion Pie',
 			'collections' => array( 'easy-family-dinners' ),
 			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Dairy-free adaptable' ),
-			'image' => '',
+			'image' => 'amy-steak-pie.jpg',
 			'image_alt' => 'Homemade Steak & Onion Pie',
 			'meta' => array(
 				'alc_summary' => 'Beautifully tender, slow-cooked beef in a rich onion gravy, topped with golden, flaky puff pastry. The ultimate comforting family dinner!',
