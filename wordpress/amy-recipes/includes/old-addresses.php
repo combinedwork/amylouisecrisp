@@ -51,3 +51,31 @@ add_action( 'template_redirect', function () {
 		exit;
 	}
 }, 1 );
+
+/** Add the main Recipes page (/recipes/) to the sitemap for Google; WordPress leaves it out by default. */
+add_action( 'init', function () {
+	if ( ! function_exists( 'wp_register_sitemap_provider' ) || ! class_exists( 'WP_Sitemaps_Provider' ) ) {
+		return;
+	}
+	wp_register_sitemap_provider( 'recipeindex', new class() extends WP_Sitemaps_Provider {
+		public function __construct() {
+			$this->name        = 'recipeindex';
+			$this->object_type = 'recipeindex';
+		}
+		public function get_url_list( $page_num, $object_subtype = '' ) {
+			$link = post_type_exists( 'recipe' ) ? get_post_type_archive_link( 'recipe' ) : '';
+			if ( 1 !== (int) $page_num || ! $link ) {
+				return array();
+			}
+			$latest = get_posts( array( 'post_type' => 'recipe', 'post_status' => 'publish', 'numberposts' => 1, 'orderby' => 'modified' ) );
+			$entry  = array( 'loc' => $link );
+			if ( $latest ) {
+				$entry['lastmod'] = get_post_modified_time( DATE_W3C, true, $latest[0] );
+			}
+			return array( $entry );
+		}
+		public function get_max_num_pages( $object_subtype = '' ) {
+			return 1;
+		}
+	} );
+}, 20 );
