@@ -166,6 +166,7 @@ function alc_site_data( $current = null ) {
 		),
 		'current'        => $current,
 		'newsletter'     => array( 'endpoint' => rest_url( 'alc/v1/subscribe' ) ),
+		'contact'        => array( 'endpoint' => rest_url( 'alc/v1/contact' ), 'reasons' => alc_contact_reasons() ),
 		'aboutImage'     => $about && has_post_thumbnail( $about ) ? get_the_post_thumbnail_url( $about, 'medium' ) : '',
 	);
 	return apply_filters( 'alc_site_data', $data );

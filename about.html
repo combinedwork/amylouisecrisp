@@ -180,25 +180,7 @@
         <p>Made one of my recipes? Got a question, or an idea for something you’d love to see? I’d love to hear from you.</p>
         <p style="color:var(--muted)">For brand partnerships and business enquiries, please email my manager, Ellie, at <a href="mailto:ellie@ballmgmt.co.uk">ellie@ballmgmt.co.uk</a>.</p>
       </div>
-      <div class="reveal" id="contactWrap">
-        <form id="contactForm" novalidate>
-          <div class="row">
-            <label>Your name<input id="cName" autocomplete="name"></label>
-            <label>Email<input id="cEmail" type="email" autocomplete="email"></label>
-          </div>
-          <label>What’s it about?
-            <select id="cReason">
-              <option>A question about a recipe</option>
-              <option>I made one of your recipes!</option>
-              <option>Recipe request</option>
-              <option>Just saying hi</option>
-            </select>
-          </label>
-          <label>Message<textarea id="cMsg" maxlength="600" placeholder="Write your message…"></textarea><span class="cnt" id="cCnt">0 / 600</span></label>
-          <div class="err" id="cErr" role="alert" style="color:var(--pink-d)"></div>
-          <button class="btn dark" type="submit" style="justify-self:start">Send message</button>
-        </form>
-      </div>
+      <div class="reveal" data-contact-form></div>
     </div>
   </section>
 

@@ -277,8 +277,29 @@ Go to **Pages → About Me**. It’s built with normal WordPress blocks:
 - click the **+** to add a new block (paragraph, heading, image, gallery, FAQ “Details” block…)
 - the six-dots handle moves a block up or down
 
-Click **Update** when you’re done. The **Email me** button uses the site’s admin email. To use a contact
-form instead, install a free form plugin such as *WPForms Lite* and add its block.
+Click **Update** when you’re done.
+
+**The “Get to know me” cards** are the bulleted list under *A few things about me*. Each line becomes one
+card: the **bold** words are the question on the front (start with an emoji, e.g. **🍪 My signature bake?**),
+and the rest of the line is the answer on the back. Add, remove or reorder lines like any list.
+
+**“What are you in the mood for?”**, **“Follow along”** and the **contact form** are small *Custom HTML*
+blocks that fill themselves in: the picker shows your collections and recipes, the social cards use your
+social links (Customise → Social media links). Leave those blocks as they are, though you can move them.
+
+### Messages from the “Say hello!” form
+
+When someone fills in the contact form on your About Me page:
+
+- you get an **email** (to the address in **Settings → General → Administration Email Address**), and
+  pressing **Reply** answers them directly
+- it’s also saved in your dashboard under **Messages**, so nothing gets lost. Click a message to read it,
+  or **Reply by email**
+
+The form has built-in spam protection and limits how many messages one person can send in a few minutes.
+If you notice messages in **Messages** but no emails arriving, your web host may be blocking emails sent by
+WordPress: install the free *WP Mail SMTP* plugin and connect it to your email account (it takes about
+five minutes), and the Messages screen will tell you if any emails failed.
 
 The **Work with me** box (with Ellie’s email for brand partnerships) is near the bottom of the page: click
 its text to change it. The footer menu’s *Work with me* link jumps straight to it.

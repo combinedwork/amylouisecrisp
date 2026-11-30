@@ -148,3 +148,10 @@ nav#nav .current-menu-item>a,nav#nav .current_page_item>a{border-color:var(--pin
 .about-page .ap-top .surprise{margin-left:0;flex:none}
 .about-page .ap-all{flex:none;align-self:center}
 @media (max-width:560px){.about-page .ap-top{display:grid}}
+/* About page: "Say hello!" form beside the text, as in the design */
+.about-page .contact-cols{margin-top:72px!important}
+.about-page .contact-cols>.wp-block-column{align-self:flex-start!important}
+.about-page .contact-cols>.wp-block-column:first-child{flex:0 0 42%!important}
+.about-page .contact-cols h2{margin-top:8px}
+.entry-content p.muted{color:var(--muted)}
+@media (max-width:781px){.about-page .contact-cols>.wp-block-column:first-child{flex-basis:auto!important}}

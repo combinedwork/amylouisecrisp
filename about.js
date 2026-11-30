@@ -117,12 +117,37 @@
         e.preventDefault(); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
   }
 
-  /* ---------- contact form (mock-up only) ---------- */
+  /* ---------- "Say hello!" contact form ----------
+     In WordPress the form is built here and sent to the website (saved in Messages and emailed to Amy).
+     The static mock-up has the form in its HTML and just says thank you. */
+  const CT = D.contact || {};
+  $$('[data-contact-form]').forEach(box => {
+    const reasons = CT.reasons || ['A question about a recipe', 'I made one of your recipes!', 'Recipe request', 'Just saying hi'];
+    const privacy = (document.querySelector('footer a[href*="privacy"]') || {}).href || '';
+    box.id = 'contactWrap';
+    box.innerHTML = `<form id="contactForm" class="contact-form" novalidate>
+      <div class="row">
+        <label>Your name<input id="cName" name="name" autocomplete="name" maxlength="80" required></label>
+        <label>Email<input id="cEmail" name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <label>What’s it about?<select id="cReason" name="reason">${reasons.map(r => `<option>${esc(r)}</option>`).join('')}</select></label>
+      <label>Message<textarea id="cMsg" name="message" maxlength="600" placeholder="Write your message…" required></textarea><span class="cnt" id="cCnt" aria-live="polite">0 / 600</span></label>
+      <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+      <div class="err" id="cErr" role="alert"></div>
+      <button class="btn dark" type="submit">Send message</button>
+      ${privacy ? `<p class="form-note">I’ll only use your details to reply to you. <a href="${esc(privacy)}">Privacy policy</a></p>` : ''}
+    </form>`;
+  });
   const form = $('#contactForm');
   if (form) {
+    const started = Date.now();
     $('#cMsg').oninput = e => { $('#cCnt').textContent = e.target.value.length + ' / 600'; e.target.classList.remove('bad'); };
     ['#cName', '#cEmail'].forEach(s => $(s).addEventListener('input', e => e.target.classList.remove('bad')));
-    form.onsubmit = e => {
+    const thanks = first => {
+      $('#contactWrap').innerHTML = `<div class="contact-form sent" tabindex="-1"><div class="big" aria-hidden="true">💌</div><h3 style="font-size:26px;margin:8px 0">Thanks, ${esc(first)}!</h3><p style="color:var(--muted);margin:0">Your message is on its way. I’ll get back to you as soon as I can.</p></div>`;
+      $('#contactWrap .sent').focus(); toast('Message sent');
+    };
+    form.onsubmit = async e => {
       e.preventDefault();
       const n = $('#cName'), em = $('#cEmail'), m = $('#cMsg'); const bad = [];
       if (!n.value.trim()) bad.push([n, 'your name']);
@@ -130,9 +155,21 @@
       if (m.value.trim().length < 5) bad.push([m, 'a message']);
       bad.forEach(([el]) => el.classList.add('bad'));
       if (bad.length) { $('#cErr').textContent = 'Please add ' + bad.map(b => b[1]).join(', ').replace(/, ([^,]*)$/, ' and $1') + '.'; bad[0][0].focus(); return; }
-      const first = n.value.trim().split(' ')[0].replace(/[<>&"]/g, '');
-      $('#contactWrap').innerHTML = `<form style="display:block"><div class="sent"><div class="big">💌</div><h3 style="font-size:26px;margin:8px 0">Thanks, ${first}!</h3><p style="color:var(--muted);margin:0">Your message is on its way. I’ll get back to you as soon as I can.</p></div></form>`;
-      toast('Message sent');
+      $('#cErr').textContent = '';
+      const first = n.value.trim().split(' ')[0];
+      if (!CT.endpoint) { thanks(first); return; } // mock-up: nothing is sent anywhere
+      const btn = form.querySelector('button[type=submit]'); btn.disabled = true; btn.textContent = 'Sending…';
+      try {
+        const res = await fetch(CT.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name: n.value.trim(), email: em.value.trim(), reason: $('#cReason').value, message: m.value.trim(),
+            website: form.elements.website ? form.elements.website.value : '', t: Date.now() - started }) });
+        const j = await res.json().catch(() => ({}));
+        if (res.ok && j.ok) { thanks(first); return; }
+        $('#cErr').textContent = j.message || 'Sorry, something went wrong. Please try again.';
+      } catch (err) {
+        $('#cErr').textContent = 'Sorry, your message couldn’t be sent. Please check your connection and try again.';
+      }
+      btn.disabled = false; btn.textContent = 'Send message';
     };
   }
   reveal();

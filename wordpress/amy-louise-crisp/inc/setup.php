@@ -89,7 +89,6 @@ function alc_about_content() {
 	$pizza   = alc_theme_import_image( 'sq-7-1.jpg', 'Pepperoni pizza fresh from the oven' );
 	$pasta   = alc_theme_import_image( 'pasta.jpg', 'Creamy chicken pesto pasta' );
 	$recipes = alc_recipes_url();
-	$email   = 'mailto:' . get_option( 'admin_email' );
 	$biz     = 'ellie@ballmgmt.co.uk';
 
 	$gallery = '<!-- wp:gallery {"columns":4,"linkTo":"none"} --><figure class="wp-block-gallery has-nested-images columns-4 is-cropped">';
@@ -176,9 +175,12 @@ function alc_about_content() {
 			alc_b_p( 'For brand partnerships, collaborations and business enquiries, please contact my manager, Ellie:' ) .
 			'<!-- wp:buttons --><div class="wp-block-buttons">' . alc_b_button( '✉ ' . $biz, 'mailto:' . $biz ) . '</div><!-- /wp:buttons -->' .
 		'</div><!-- /wp:group -->',
-		alc_b_p( 'Get in touch', 'eyebrow' ) . alc_b_h( 'Say hello!', 2, 'contact' ),
-		alc_b_p( 'Made one of my recipes? Got a question, or an idea for something you’d love to see? I’d love to hear from you.' ),
-		'<!-- wp:buttons --><div class="wp-block-buttons">' . alc_b_button( 'Email me', $email ) . '</div><!-- /wp:buttons -->',
+		alc_b_cols( array(
+			alc_b_p( 'Get in touch', 'eyebrow' ) . alc_b_h( 'Say hello!', 2, 'contact' ) .
+			alc_b_p( 'Made one of my recipes? Got a question, or an idea for something you’d love to see? I’d love to hear from you.' ) .
+			alc_b_p( 'For brand partnerships and business enquiries, please email my manager, Ellie, at <a href="mailto:' . $biz . '">' . $biz . '</a>.', 'muted' ),
+			$html( '<div data-contact-form></div>' ),
+		), 'contact-cols' ),
 	) );
 }
 
