@@ -276,7 +276,7 @@ Label your freezer bags: Add the cooking instructions and any additional ingredi
 # ---------------------------------------------------------------------------------------------
 dict(
  slug='carrot-cake-bars', title='Carrot Cake Bars', collections=['lunch', 'baking'], is_new=True,
- image='', image_pos='50% 50%',
+ image='img/amy-carrot-cake-bars.jpg', image_pos='50% 50%',
  summary='SO soft and bouncy, packed with grated carrot, juicy raisins and a hint of cinnamon and ginger. Perfect for school lunchboxes!',
  intro=[
   'These carrot cake bars are SO soft and bouncy, packed with grated carrot, juicy raisins and a little hint of cinnamon and ginger!',

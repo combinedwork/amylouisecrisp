@@ -405,7 +405,7 @@ Label your freezer bags: Add the cooking instructions and any additional ingredi
 			'title' => 'Carrot Cake Bars',
 			'collections' => array( 'lunchbox-line-up', 'baking' ),
 			'tags' => array( 'Lunchbox-friendly', 'Vegetarian', 'Nut-free', 'Freezer-friendly', 'Make-ahead' ),
-			'image' => '',
+			'image' => 'amy-carrot-cake-bars.jpg',
 			'image_alt' => 'Carrot Cake Bars',
 			'meta' => array(
 				'alc_summary' => 'SO soft and bouncy, packed with grated carrot, juicy raisins and a hint of cinnamon and ginger. Perfect for school lunchboxes!',

@@ -614,7 +614,7 @@ window.ALC_DATA = {
         "baking"
       ],
       "isNew": true,
-      "image": "",
+      "image": "img/amy-carrot-cake-bars.jpg",
       "imagePos": "50% 50%",
       "summary": "SO soft and bouncy, packed with grated carrot, juicy raisins and a hint of cinnamon and ginger. Perfect for school lunchboxes!",
       "intro": [
