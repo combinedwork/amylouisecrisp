@@ -1429,3 +1429,18 @@ footer{border-top:0}
 .timer .t-go.on{background:#fff;color:var(--sage-dd)}
 .timer.ring .t-go{animation:bump .6s infinite}
 @media (prefers-reduced-motion:reduce){.timer .t-go:hover{transform:none}.timer.ring .t-go{animation:none}}
+
+/* About page: one even rhythm between sections (was up to 260px) */
+[data-page="about"] main section{padding:50px 0}
+[data-page="about"] .about-hero{padding:48px 0 50px}
+[data-page="about"] .aim-band{padding:50px 0}
+[data-page="about"] .about-facts-sec .sec-head,[data-page="about"] .about-picker .sec-head,[data-page="about"] .about-social .sec-head{margin-bottom:22px}
+[data-page="about"] .work{padding-top:50px;padding-bottom:0}
+[data-page="about"] #contact{padding-top:50px;padding-bottom:64px}
+@media (max-width:760px){
+  [data-page="about"] main section{padding:38px 0}
+  [data-page="about"] .about-hero{padding:20px 0 38px}
+  [data-page="about"] .aim-band{padding:38px 0}
+  [data-page="about"] .work{padding-top:38px;padding-bottom:0}
+  [data-page="about"] #contact{padding-top:38px;padding-bottom:48px}
+}

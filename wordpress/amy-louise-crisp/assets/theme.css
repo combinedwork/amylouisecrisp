@@ -167,3 +167,23 @@ nav#nav .current-menu-item>a,nav#nav .current_page_item>a{border-color:var(--pin
 /* Cook Mode sits below the WordPress admin bar when Amy is logged in */
 .admin-bar .cook{top:32px}
 @media (max-width:782px){.admin-bar .cook{top:46px}}
+
+/* About page: one even rhythm between sections (was up to 210px) */
+.about-page{--ab-gap:50px;padding-bottom:64px}
+.about-page .entry-content>*{margin-top:0;margin-bottom:0}
+.about-page .about-intro{padding-bottom:var(--ab-gap);margin:0!important}
+.about-page .wp-block-quote{padding:var(--ab-gap) 0;margin:0!important}
+.about-page .ab-band{padding:var(--ab-gap) 0;margin:0!important}
+.about-page .story-cols{padding:var(--ab-gap) 0;margin:0!important}
+.about-page .ab-facts+.story-cols{padding-top:var(--ab-gap)}
+.about-page .ab-picker{padding:var(--ab-gap) 0;margin:0!important}
+.about-page .entry-content>p.eyebrow{margin-top:var(--ab-gap)}
+.about-page .entry-content>p.eyebrow+.wp-block-heading{margin:8px 0 22px}
+.about-page .ab-social{padding:0;margin:var(--ab-gap) 0 0!important}
+.about-page .work-card{margin:var(--ab-gap) 0 0!important}
+.about-page .contact-cols{margin:var(--ab-gap) 0 0!important}
+.entry-content .ab-band h2,.entry-content .ab-social h2{margin-bottom:6px}
+.about-page .sec-sub{margin-bottom:22px}
+@media (max-width:781px){.about-page{--ab-gap:38px;padding-bottom:48px}}
+.about-page .wp-block-group p.eyebrow:first-child,.about-page .wp-block-group__inner-container>p.eyebrow:first-child,.about-page .wp-block-column>p.eyebrow:first-child{margin-top:0}
+.about-page .wp-block-quote+.ab-facts{padding-top:12px}
