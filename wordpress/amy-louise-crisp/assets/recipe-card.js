@@ -79,7 +79,7 @@
       <div class="timer" id="timer">
         <span class="t" id="tDisp">0:00</span>
         <button data-add="60">+1 min</button><button data-add="300">+5 min</button>
-        <button id="tGo">Start</button><button id="tReset">Reset</button>
+        <button id="tGo" class="t-go">${play(16)}<span>Start timer</span></button><button id="tReset">Reset</button>
       </div>
       <div class="swipe-hint">Swipe left or right to change step</div>
     </div>
@@ -92,8 +92,9 @@
   let R = null, steps = [], cur = 0, secs = 0, run = null, wl = null, servesNow = 4;
   const tShow = () => { const h = Math.floor(secs / 3600), m = Math.floor(secs % 3600 / 60), s2 = String(secs % 60).padStart(2, '0');
     $('#tDisp').textContent = h ? `${h}:${String(m).padStart(2, '0')}:${s2}` : `${m}:${s2}`; };
-  const tStop = () => { clearInterval(run); run = null; $('#tGo').textContent = 'Start'; };
-  const tStart = () => { if (!secs) return; $('#timer').classList.remove('ring'); $('#tGo').textContent = 'Pause';
+  const goLabel = on => { $('#tGo').innerHTML = on ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><span>Pause</span>' : play(16) + '<span>Start timer</span>'; $('#tGo').classList.toggle('on', !!on); };
+  const tStop = () => { clearInterval(run); run = null; goLabel(false); };
+  const tStart = () => { if (!secs) { toast('Add some time first with +1 min or +5 min'); return; } $('#timer').classList.remove('ring'); goLabel(true);
     run = setInterval(() => { secs--; tShow(); if (secs <= 0) { tStop(); $('#timer').classList.add('ring'); toast('⏰ Time’s up!'); try { navigator.vibrate && navigator.vibrate([200, 100, 200]); } catch (e) {} } }, 1000); };
   const stepTimer = i => ((R.timers || {})[i + 1] || 0) * 60;
   const allItems = () => R.ingredients.flatMap(g => g.items);

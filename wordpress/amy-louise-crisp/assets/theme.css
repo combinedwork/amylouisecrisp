@@ -164,3 +164,6 @@ nav#nav .current-menu-item>a,nav#nav .current_page_item>a{border-color:var(--pin
   .about-page .story-flip{flex-direction:column-reverse}
 }
 @media (pointer:coarse){.about-page .ap-all,.about-page .ap-more,.ap-all,.ap-more{display:inline-flex;align-items:center;min-height:44px}}
+/* Cook Mode sits below the WordPress admin bar when Amy is logged in */
+.admin-bar .cook{top:32px}
+@media (max-width:782px){.admin-bar .cook{top:46px}}

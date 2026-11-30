@@ -1422,3 +1422,10 @@ footer{border-top:0}
 @media (prefers-reduced-motion:reduce){.cook-btn .cb-ico{animation:none}.actions .cook-btn:hover{transform:none}}
 @media (max-width:560px){.actions .cook-btn{justify-content:center;min-height:60px}}
 @media (pointer:coarse){.ap-all,.ap-more{display:inline-flex;align-items:center;min-height:44px}}
+/* Cook Mode: the timer's Start button is the main action */
+.timer .t-go{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--pink);color:var(--ink);border:0;font-weight:700;font-size:16px;padding:10px 22px;min-height:48px;box-shadow:0 10px 22px -12px rgba(0,0,0,.55);transition:background .2s,transform .15s}
+.timer .t-go:hover{background:#ff6aae;transform:translateY(-1px)}
+.timer .t-go:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.timer .t-go.on{background:#fff;color:var(--sage-dd)}
+.timer.ring .t-go{animation:bump .6s infinite}
+@media (prefers-reduced-motion:reduce){.timer .t-go:hover{transform:none}.timer.ring .t-go{animation:none}}
