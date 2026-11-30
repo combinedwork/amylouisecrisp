@@ -179,7 +179,7 @@
           <div class="serves-fact"><small>${makes ? 'Makes' : 'Serves'}</small><span class="stepper"><button data-s="-1" aria-label="${makes ? 'Make fewer' : 'Fewer servings'}">−</button><b class="serves">${esc(r.servesLabel || r.serves)}</b><button data-s="1" aria-label="${makes ? 'Make more' : 'More servings'}">+</button></span>${makes ? `<small class="unit">${esc(r.servesUnit)}</small>` : ''}</div>
         </div>
         <div class="actions">
-          ${r.method.length ? `<button class="btn dark cook-btn">${play(18)}Start Cook Mode</button>` : ''}
+          ${r.method.length ? `<button class="btn cook-btn"><span class="cb-ico" aria-hidden="true">${play(18)}</span><span class="cb-txt"><b>Start Cook Mode</b><small>Step by step, with timers</small></span></button>` : ''}
           <button class="btn line save-btn">♡ Save recipe</button>
           <button class="btn line" onclick="window.print()">Print</button>
         </div>

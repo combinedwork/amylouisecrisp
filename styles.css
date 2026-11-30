@@ -482,7 +482,7 @@
     .rec .ph{border-radius:12px}
     .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
     .actions .btn{justify-content:center;min-height:50px;padding:12px}
-    .actions #cookBtn{grid-column:1/-1}
+    .actions .cook-btn{grid-column:1/-1}
     .stepper button{width:36px;height:36px;font-size:20px}
     .tabbar{position:sticky;top:56px;background:var(--oat);z-index:5;margin-left:-20px;margin-right:-20px;padding:0 20px}
     .tabbar button{flex:1;min-height:48px;padding:10px 4px}
@@ -1383,7 +1383,7 @@ footer{border-top:0}
   .ap-chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:2px 16px 6px;scrollbar-width:none}.ap-chips::-webkit-scrollbar{display:none}.pchip{flex:none}
   .about-facts-sec .sec-head,.about-picker .sec-head{flex-direction:column;align-items:flex-start;gap:12px}
 }
-@media (max-width:560px){.social-cards{grid-template-columns:1fr;gap:12px}.social-card{flex-direction:row;align-items:center;padding:14px}.sc-cta{margin-top:0}.sc-text em{display:none}}
+@media (max-width:560px){.social-cards{grid-template-columns:minmax(0,1fr);gap:12px}.social-cards li{min-width:0}.social-card{flex-direction:row;align-items:center;padding:14px}.sc-cta{margin-top:0}.sc-text em{display:none}}
 .ap-all{font-weight:700;font-size:15px;color:var(--sage-d);white-space:nowrap;text-decoration:none}
 .about-page .ap-top .surprise{margin-left:auto}
 @media (max-width:560px){.gallery{grid-template-columns:repeat(2,1fr)}}
@@ -1407,3 +1407,18 @@ footer{border-top:0}
 .contact-form.sent:focus{outline:none}
 .contact-form.sent .big{font-size:48px}
 @media (max-width:560px){.contact-form{padding:20px}.contact-form .row{grid-template-columns:1fr}}
+
+/* Start Cook Mode: the main action on every recipe */
+.actions .cook-btn{background:var(--pink);color:var(--ink);padding:9px 24px 9px 9px;gap:12px;border-radius:999px;min-height:58px;box-shadow:0 12px 26px -14px rgba(184,54,111,.75);transition:background .2s,transform .15s,box-shadow .2s}
+.actions .cook-btn:hover{background:#ff6aae;color:var(--ink);transform:translateY(-2px);box-shadow:0 16px 30px -14px rgba(184,54,111,.85)}
+.actions .cook-btn:active{transform:translateY(0)}
+.actions .cook-btn:focus-visible{outline:3px solid var(--sage-dd);outline-offset:3px}
+.cook-btn .cb-ico{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#fff;color:var(--pink-d);animation:cbPulse 2.4s ease-out 1s 3}
+.cook-btn .cb-ico svg{margin-left:2px}
+.cook-btn .cb-txt{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15;text-align:left}
+.cook-btn .cb-txt b{font-size:17px}
+.cook-btn .cb-txt small{font-size:12.5px;font-weight:700;color:var(--ink);margin-top:2px}
+@keyframes cbPulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.9)}70%{box-shadow:0 0 0 12px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+@media (prefers-reduced-motion:reduce){.cook-btn .cb-ico{animation:none}.actions .cook-btn:hover{transform:none}}
+@media (max-width:560px){.actions .cook-btn{justify-content:center;min-height:60px}}
+@media (pointer:coarse){.ap-all,.ap-more{display:inline-flex;align-items:center;min-height:44px}}

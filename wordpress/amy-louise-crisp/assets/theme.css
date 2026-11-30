@@ -155,3 +155,12 @@ nav#nav .current-menu-item>a,nav#nav .current_page_item>a{border-color:var(--pin
 .about-page .contact-cols h2{margin-top:8px}
 .entry-content p.muted{color:var(--muted)}
 @media (max-width:781px){.about-page .contact-cols>.wp-block-column:first-child{flex-basis:auto!important}}
+/* About page below 782px: story and contact sections stack, as in the design */
+@media (max-width:781px){
+  .about-page .story-cols,.about-page .contact-cols{flex-wrap:wrap!important}
+  .about-page .story-cols>.wp-block-column,.about-page .contact-cols>.wp-block-column,
+  .about-page .story-cols>.wp-block-column:has(>.wp-block-image),.about-page .contact-cols>.wp-block-column:first-child{flex:1 1 100%!important;max-width:none}
+  .about-page .story-cols .wp-block-image{max-width:440px}
+  .about-page .story-flip{flex-direction:column-reverse}
+}
+@media (pointer:coarse){.about-page .ap-all,.about-page .ap-more,.ap-all,.ap-more{display:inline-flex;align-items:center;min-height:44px}}
