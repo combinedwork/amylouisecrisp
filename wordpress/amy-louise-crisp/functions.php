@@ -286,3 +286,28 @@ remove_filter( 'the_content_feed', 'wp_staticize_emoji' );
 remove_filter( 'comment_text_rss', 'wp_staticize_emoji' );
 remove_filter( 'wp_mail', 'wp_staticize_emoji_for_email' );
 add_filter( 'emoji_svg_url', '__return_false' );
+
+/** “Welcome to Amy’s Kitchen”: the entrance shown once per visit over the homepage (Customize → Homepage). */
+function alc_entrance_on() {
+	return is_front_page() && ! is_paged() && ! is_customize_preview() && alc_mod( 'entrance_show' );
+}
+add_action( 'wp_body_open', function () {
+	if ( alc_entrance_on() ) {
+		get_template_part( 'template-parts/entrance' );
+	}
+}, 1 );
+add_action( 'wp_enqueue_scripts', function () {
+	if ( ! alc_entrance_on() ) {
+		return;
+	}
+	$uri = get_template_directory_uri() . '/assets/';
+	wp_enqueue_style( 'alc-entrance-font', 'https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap', array(), null );
+	wp_enqueue_style( 'alc-entrance', $uri . 'entrance.css', array( 'alc-styles' ), ALC_THEME_VERSION );
+	wp_enqueue_script( 'gsap', $uri . 'vendor/gsap.min.js', array(), '3.12.5', true );
+	wp_enqueue_script( 'alc-entrance', $uri . 'entrance.js', array( 'gsap' ), ALC_THEME_VERSION, true );
+} );
+add_action( 'wp_head', function () {
+	if ( alc_entrance_on() ) {
+		printf( '<link rel="preload" as="image" href="%s" fetchpriority="high">' . "\n", esc_url( alc_theme_img( 'entrance/amy-hero.webp' ) ) );
+	}
+}, 2 );

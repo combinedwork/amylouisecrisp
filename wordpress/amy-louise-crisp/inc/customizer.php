@@ -78,6 +78,7 @@ function alc_defaults() {
 		'tagme_text'      => 'Tag me @amylouisecrisp.x on Instagram and TikTok so I can see what you’ve been cooking.',
 		// Tagline, work with me, Amazon
 		'tagline_band'    => 'Family recipes you’ll actually make',
+		'entrance_show'   => true,
 		'seo_description' => 'Easy family dinners, delicious baking and lunchbox inspiration from Amy Louise Crisp, mum of two and food content creator. Family recipes you’ll actually make.',
 		'biz_email'       => 'ellie@ballmgmt.co.uk',
 		'biz_text_short'  => 'Please contact my manager, Ellie:',
@@ -169,6 +170,7 @@ add_action( 'customize_register', function ( $wp ) {
 		}
 	}
 	$wp->add_section( 'alc_home_video', array( 'title' => 'Watch & Cook Along video', 'panel' => 'alc_home', 'priority' => 30 ) );
+	$add( 'alc_home_hero', 'entrance_show', 'Show the “Welcome to Amy’s Kitchen” entrance', 'checkbox', 'Plays once per visit when someone first opens the homepage. Visitors arriving on a recipe or another page never see it.' );
 	$add( 'alc_home_video', 'video_show', 'Show this section', 'checkbox' );
 	$add( 'alc_home_video', 'video_url', 'YouTube link', 'url', 'Paste the link from YouTube’s Share button.' );
 	$add( 'alc_home_video', 'video_title', 'Video title', 'text', 'Read out by screen readers.' );
