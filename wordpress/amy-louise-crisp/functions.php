@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ALC_THEME_VERSION', '1.3.0' );
+define( 'ALC_THEME_VERSION', '1.3.1' );
 
 require get_template_directory() . '/inc/customizer.php';
 require get_template_directory() . '/inc/setup.php';
@@ -301,7 +301,7 @@ add_action( 'wp_enqueue_scripts', function () {
 		return;
 	}
 	$uri = get_template_directory_uri() . '/assets/';
-	wp_enqueue_style( 'alc-entrance-font', 'https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap', array(), null );
+	wp_enqueue_style( 'alc-entrance-font', 'https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap&text=abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789%20%26%21%3F%2C.%E2%80%99%E2%86%92-', array(), null );
 	wp_enqueue_style( 'alc-entrance', $uri . 'entrance.css', array( 'alc-styles' ), ALC_THEME_VERSION );
 	wp_enqueue_script( 'gsap', $uri . 'vendor/gsap.min.js', array(), '3.12.5', true );
 	wp_enqueue_script( 'alc-entrance', $uri . 'entrance.js', array( 'gsap' ), ALC_THEME_VERSION, true );

@@ -50,6 +50,15 @@
   const onVis = () => document.hidden ? heroFlour.stop() : heroFlour.start();
   document.addEventListener('visibilitychange', onVis);
 
+  /* ---------- dish photos: fetched as the plates come near, so the opening isn't competing for bandwidth ---------- */
+  const lazy = $$('img[data-src]');
+  const loadImg = i => { if (i.dataset.src) { i.src = i.dataset.src; i.removeAttribute('data-src'); } };
+  if ('IntersectionObserver' in window) {
+    const lio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { lio.unobserve(e.target); loadImg(e.target); } }), { root: E, rootMargin: '400px 0px' });
+    lazy.forEach(i => lio.observe(i));
+  } else lazy.forEach(loadImg);
+  setTimeout(() => lazy.forEach(loadImg), 6000); // fetch the rest once things are quiet
+
   /* ---------- ingredient messages ---------- */
   const tip = $('.e-tip'); let tipFor = null, lastPointer = 'mouse';
   const showTip = (el) => {
@@ -141,7 +150,6 @@
       if (ptr && l.el.classList.contains('e-ing') && l.c) { const dx = l.c.x + x - ptr.x, dy = l.c.y - E.scrollTop + y - ptr.y, d = Math.hypot(dx, dy) || 1;
         if (d < 170) { const f = (1 - d / 170) * 46 * l.d; x += dx / d * f; y += dy / d * f; } }
       l.qx(x); l.qy(y); });
-    if (amyImg) amyImg.style.filter = `drop-shadow(${(-px * 22).toFixed(1)}px ${(40 - py * 10).toFixed(1)}px 50px rgba(63,89,77,.24))`;
   };
   if (!reduced) {
     hero.addEventListener('pointermove', e => { px = e.clientX / innerWidth * 2 - 1; py = e.clientY / innerHeight * 2 - 1; ptr = { x: e.clientX, y: e.clientY }; update(); }, { passive: true });

@@ -27,7 +27,7 @@ mock = src.replace('{{IMG}}', 'img/').replace('{{HOME}}', 'index.html').replace(
 mock = re.sub(r'\{\{CAT:([a-z]+)\}\}', lambda m: CATS[m.group(1)][0], mock)
 p = os.path.join(ROOT, 'index.html')
 page = open(p, encoding='utf-8').read()
-HEAD = ('<!-- ENTRANCE-HEAD -->\n<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap" rel="stylesheet">\n'
+HEAD = ('<!-- ENTRANCE-HEAD -->\n<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap&text=abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789%20%26%21%3F%2C.%E2%80%99%E2%86%92-" rel="stylesheet">\n'
         '<link rel="stylesheet" href="entrance/entrance.css">\n<link rel="preload" as="image" href="img/entrance/amy-hero.webp" fetchpriority="high">\n<!-- /ENTRANCE-HEAD -->\n')
 BODY = '<!-- ENTRANCE -->\n' + mock.strip() + '\n<!-- /ENTRANCE -->\n'
 FOOT = ('<!-- ENTRANCE-JS -->\n<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>\n'

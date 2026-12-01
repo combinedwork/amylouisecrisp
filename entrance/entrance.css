@@ -49,17 +49,17 @@ html.alc-ent-on .e-door { display: block; }
 /* hero */
 #alc-entrance .e-hero { position: relative; height: 100vh; height: 100svh; min-height: 640px; overflow: hidden; background: linear-gradient(180deg, #fbf8f2 0%, var(--cream) 55%, #f3ece0 100%); isolation: isolate; }
 #alc-entrance .e-sunlight { position: absolute; inset: -10%; background: radial-gradient(38% 42% at 72% 18%, rgba(255,210,140,.5), transparent 70%), radial-gradient(30% 35% at 85% 85%, rgba(139,170,155,.22), transparent 70%), radial-gradient(25% 30% at 8% 30%, rgba(255,126,185,.10), transparent 70%); z-index: 0; }
-#alc-entrance .e-rays { position: absolute; right: -12%; top: -30%; width: 80vw; height: 120vh; z-index: 0; opacity: .5; background: repeating-conic-gradient(from 200deg at 80% 0%, rgba(255,230,190,0) 0deg, rgba(255,230,190,.35) 3deg, rgba(255,230,190,0) 7deg, rgba(255,230,190,0) 14deg); -webkit-mask: radial-gradient(70% 60% at 75% 10%, #000 20%, transparent 75%); mask: radial-gradient(70% 60% at 75% 10%, #000 20%, transparent 75%); animation: e-rays 18s ease-in-out infinite alternate; }
+#alc-entrance .e-rays { position: absolute; right: -12%; top: -30%; width: 80vw; height: 120vh; z-index: 0; opacity: .5; background: repeating-conic-gradient(from 200deg at 80% 0%, rgba(255,230,190,0) 0deg, rgba(255,230,190,.35) 3deg, rgba(255,230,190,0) 7deg, rgba(255,230,190,0) 14deg); -webkit-mask: radial-gradient(70% 60% at 75% 10%, #000 20%, transparent 75%); mask: radial-gradient(70% 60% at 75% 10%, #000 20%, transparent 75%); }
 @keyframes e-rays { to { transform: rotate(5deg) translateX(-2%); opacity: .35; } }
 #alc-entrance .e-flour { z-index: 6; }
-#alc-entrance .e-layer { will-change: transform; } #alc-entrance .e-far .e-ing { will-change: auto; }
+#alc-entrance .e-layer { will-change: transform; }
 #alc-entrance .e-backword { position: absolute; z-index: 1; left: 0; right: 0; bottom: 3vh; text-align: center; pointer-events: none; }
 #alc-entrance .e-backword span { font-family: var(--e-display); font-style: italic; font-weight: 500; font-size: clamp(120px, 24vw, 420px); line-height: .8; color: transparent; -webkit-text-stroke: 1.2px rgba(85,117,101,.16); letter-spacing: -.02em; white-space: nowrap; display: inline-block; transform: translateX(14vw); }
 #alc-entrance .e-amy { position: absolute; z-index: 3; right: 2vw; bottom: 0; width: min(64vw, 1000px); }
 #alc-entrance .e-amy-img { width: 100%; height: auto; filter: drop-shadow(0 40px 50px rgba(63,89,77,.22)); -webkit-mask-image: linear-gradient(to bottom, #000 82%, transparent 99%); mask-image: linear-gradient(to bottom, #000 82%, transparent 99%); }
 #alc-entrance .e-amy-glow { position: absolute; left: 22%; right: 10%; top: 4%; bottom: 10%; background: radial-gradient(closest-side, rgba(255,255,255,.9), rgba(255,255,255,0)); filter: blur(10px); z-index: -1; }
 #alc-entrance .e-steam { position: absolute; left: 10%; bottom: 23%; width: 9%; opacity: .85; pointer-events: none; }
-#alc-entrance .e-steam path, #alc-entrance .e-p-steam path { fill: none; stroke: rgba(255,255,255,.9); stroke-width: 5; stroke-linecap: round; filter: blur(3px); stroke-dasharray: 60 200; animation: e-steam 4.2s ease-in-out infinite; }
+#alc-entrance .e-steam path, #alc-entrance .e-p-steam path { fill: none; stroke: rgba(255,255,255,.9); stroke-width: 5; stroke-linecap: round; opacity: .7; stroke-dasharray: 60 200; animation: e-steam 4.2s ease-in-out infinite; }
 #alc-entrance .e-steam path:nth-child(2), #alc-entrance .e-p-steam path:nth-child(2) { animation-delay: -1.4s; }
 #alc-entrance .e-steam path:nth-child(3) { animation-delay: -2.8s; }
 @keyframes e-steam { 0% { stroke-dashoffset: 260; opacity: 0; } 25% { opacity: .9; } 100% { stroke-dashoffset: 0; opacity: 0; } }
@@ -219,3 +219,6 @@ html.alc-ent-on .e-door { display: block; }
   #alc-entrance .e-grain { display: none; }
 }
 #alc-entrance .e-p-art > img { position: absolute; inset: 0; margin: auto; }
+
+/* While the entrance is open, the homepage underneath isn't drawn at all (it's hidden behind it anyway). */
+html.alc-ent-on body > :not(#alc-entrance):not(.e-door):not(script):not(style):not(link) { content-visibility: hidden; }
