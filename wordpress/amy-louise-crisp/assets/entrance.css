@@ -219,3 +219,4 @@ html.alc-ent-on .e-door { display: block; }
   #alc-entrance { scroll-behavior: auto; }
   #alc-entrance .e-grain { display: none; }
 }
+#alc-entrance .e-p-art > img { position: absolute; inset: 0; margin: auto; }
