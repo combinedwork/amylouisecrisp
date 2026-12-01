@@ -22,9 +22,11 @@
   function flour(canvas, opts = {}) {
     if (!canvas) return { start() {}, stop() {} };
     const ctx = canvas.getContext('2d'); let W = 0, H = 0, parts = [], raf = 0, running = false; const mouse = { x: -9999, y: -9999 };
+    const speck = document.createElement('canvas'); speck.width = speck.height = 32;
+    { const c = speck.getContext('2d'), g = c.createRadialGradient(16, 16, 0, 16, 16, 16); g.addColorStop(0, 'rgba(255,252,244,1)'); g.addColorStop(1, 'rgba(255,252,244,0)'); c.fillStyle = g; c.fillRect(0, 0, 32, 32); }
     const mk = (any) => { const z = Math.random(); return { x: Math.random() * W, y: any ? Math.random() * H : H + 10, z, r: .5 + z * (opts.big || 2.2), vx: (Math.random() - .5) * .15, vy: -(.06 + z * .32), a: .25 + z * .55, t: Math.random() * 6.28 }; };
-    const size = () => { const dpr = Math.min(devicePixelRatio || 1, 2); W = canvas.clientWidth; H = canvas.clientHeight; canvas.width = W * dpr; canvas.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      parts = Array.from({ length: Math.round(Math.min(160, (W * H) / (phone() ? 9000 : 11000)) * (opts.density || 1)) }, () => mk(true)); };
+    const size = () => { const dpr = Math.min(devicePixelRatio || 1, 1.5); W = canvas.clientWidth; H = canvas.clientHeight; canvas.width = W * dpr; canvas.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      parts = Array.from({ length: Math.round(Math.min(70, (W * H) / (phone() ? 16000 : 20000)) * (opts.density || 1)) }, () => mk(true)); };
     const draw = () => {
       ctx.clearRect(0, 0, W, H);
       for (const p of parts) {
@@ -32,8 +34,7 @@
         const dx = p.x - mouse.x, dy = p.y - mouse.y, d2 = dx * dx + dy * dy;
         if (d2 < 14400) { const f = (1 - Math.sqrt(d2) / 120) * 1.6 * (p.z + .2); p.x += dx / 60 * f; p.y += dy / 60 * f; }
         if (p.y < -10 || p.x < -20 || p.x > W + 20) Object.assign(p, mk(false), { x: Math.random() * W });
-        const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 2.4); g.addColorStop(0, `rgba(255,252,244,${p.a})`); g.addColorStop(1, 'rgba(255,252,244,0)');
-        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y, p.r * 2.4, 0, 6.283); ctx.fill();
+        const s = p.r * 4.8; ctx.globalAlpha = p.a; ctx.drawImage(speck, p.x - s / 2, p.y - s / 2, s, s);
       }
       if (running) raf = requestAnimationFrame(draw);
     };
@@ -49,30 +50,6 @@
   const onVis = () => document.hidden ? heroFlour.stop() : heroFlour.start();
   document.addEventListener('visibilitychange', onVis);
 
-  /* ---------- gentle kitchen sounds (made in the browser, off until asked for) ---------- */
-  const sound = (() => {
-    let ac = null, master = null, on = false, timer = 0;
-    const build = () => {
-      ac = new (window.AudioContext || window.webkitAudioContext)(); master = ac.createGain(); master.gain.value = 0; master.connect(ac.destination);
-      const len = ac.sampleRate * 4, buf = ac.createBuffer(1, len, ac.sampleRate), d = buf.getChannelData(0); let last = 0;
-      for (let i = 0; i < len; i++) { const w = Math.random() * 2 - 1; last = (last + .02 * w) / 1.02; d[i] = last * 3.2; }
-      const src = ac.createBufferSource(); src.buffer = buf; src.loop = true;
-      const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 700;
-      const g = ac.createGain(); g.gain.value = .5; const lfo = ac.createOscillator(); lfo.frequency.value = .15; const lg = ac.createGain(); lg.gain.value = .18; lfo.connect(lg).connect(g.gain); lfo.start();
-      src.connect(lp).connect(g).connect(master); src.start();
-    };
-    const tink = (f = 1800, v = .05) => { if (!on || !ac) return; const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime;
-      o.type = 'sine'; o.frequency.value = f; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + .005); g.gain.exponentialRampToValueAtTime(.0001, t + .9); o.connect(g).connect(master); o.start(t); o.stop(t + 1); };
-    const loop = () => { tink(1400 + Math.random() * 1200, .02 + Math.random() * .02); timer = setTimeout(loop, 3500 + Math.random() * 6000); };
-    return {
-      tink,
-      toggle() { try { if (!ac) build(); on = !on; ac.resume(); master.gain.cancelScheduledValues(ac.currentTime); master.gain.linearRampToValueAtTime(on ? .55 : 0, ac.currentTime + .6); clearTimeout(timer); if (on) timer = setTimeout(loop, 1200); } catch (e) { on = false; } return on; },
-      stop() { clearTimeout(timer); if (ac) { try { master.gain.linearRampToValueAtTime(0, ac.currentTime + .4); setTimeout(() => ac.close(), 600); } catch (e) {} } on = false; }
-    };
-  })();
-  const soundBtn = $('.e-sound');
-  soundBtn.addEventListener('click', () => { const on = sound.toggle(); soundBtn.setAttribute('aria-pressed', on); $('.e-sr', soundBtn).textContent = on ? 'Kitchen sounds on' : 'Kitchen sounds'; });
-
   /* ---------- ingredient messages ---------- */
   const tip = $('.e-tip'); let tipFor = null, lastPointer = 'mouse';
   const showTip = (el) => {
@@ -82,7 +59,6 @@
     let x = r.left + r.width * .7, y = r.top - 46; if (x + tw > innerWidth - 10) x = innerWidth - tw - 10; if (y < 70) y = r.bottom + 10;
     tip.style.left = x + 'px'; tip.style.top = y + 'px'; tip.classList.add('show');
     if (G && !reduced) G.fromTo(el.querySelector('svg, img'), { scale: 1 }, { scale: 1.18, duration: .35, yoyo: true, repeat: 1, ease: 'power2.out' });
-    sound.tink(1500 + Math.random() * 600);
   };
   const hideTip = (el) => { if (el && tipFor !== el) return; tip.classList.remove('show'); $$('a.e-ing.is-on').forEach(b => b.classList.remove('is-on')); tipFor = null; };
   E.addEventListener('pointerdown', e => { lastPointer = e.pointerType; if (!e.target.closest('a.e-ing')) hideTip(); }, { capture: true, passive: true });
@@ -99,7 +75,7 @@
   let leaving = false, cursorEl = null;
   const restore = () => { behind.forEach(n => { n.inert = false; }); };
   const cleanUp = () => {
-    heroFlour.stop(); heroIO.disconnect(); document.removeEventListener('visibilitychange', onVis); sound.stop();
+    heroFlour.stop(); heroIO.disconnect(); document.removeEventListener('visibilitychange', onVis);
     root.classList.remove('alc-ent-on', 'alc-ent-reduced'); restore(); E.remove(); if (cursorEl) cursorEl.remove();
     const main = document.getElementById('main') || document.querySelector('main');
     if (main) { if (!main.hasAttribute('tabindex')) main.setAttribute('tabindex', '-1'); main.focus({ preventScroll: true }); }
@@ -118,16 +94,15 @@
     tl.to($('.e-amy'), { scale: 1.06, opacity: .25, filter: 'blur(6px)', duration: .7, ease: 'power2.in' }, 0)
       .to($$('.e-copy, .e-m-head, .e-plates, .e-m-ctas, .e-note, .e-stamp'), { opacity: 0, y: -20, duration: .4, ease: 'power2.in' }, 0)
       .set(door, { visibility: 'visible' }, .1)
-      .fromTo('.e-door-blob', { scale: 0, rotation: -20 }, { scale: 1, rotation: 0, duration: .75, ease: 'power3.inOut' }, .1)
+      .fromTo('.e-door-blob', { scale: 0, rotation: -20 }, { scale: 1, rotation: 0, duration: .6, ease: 'power3.inOut' }, .05)
       .fromTo('.e-door-mark', { opacity: 0, scale: .7 }, { opacity: 1, scale: 1, duration: .3, ease: 'back.out(2)' }, .55);
     if (home) {
       // open the door onto the homepage underneath
-      tl.add(cleanUp, .9)
-        .to('.e-door-mark', { opacity: 0, scale: 1.2, duration: .3 }, .95)
-        .to('.e-door-blob', { scale: 1.15, opacity: 0, duration: .6, ease: 'power2.out' }, 1)
+      tl.add(cleanUp, .7)
+        .to('.e-door-mark', { opacity: 0, scale: 1.2, duration: .25 }, .72)
+        .to('.e-door-blob', { scale: 1.15, opacity: 0, duration: .45, ease: 'power2.out' }, .75)
         .add(() => door.remove());
-    } else tl.add(() => { location.href = url; }, .9);
-    sound.tink(1200, .05);
+    } else tl.add(() => { location.href = url; }, .65);
   }
   E.addEventListener('click', e => {
     const a = e.target.closest('a[href]'); if (!a || e.defaultPrevented) return;
@@ -181,7 +156,7 @@
   /* plates: steam and a shimmer on hover; they rise into view */
   const ripple = $('.e-ripple-map');
   $$('.e-plate').forEach(p => {
-    const on = () => { if (reduced) return; p.classList.add('ripple'); G.fromTo(ripple, { attr: { scale: 0 } }, { attr: { scale: 14 }, duration: .35, yoyo: true, repeat: 1, ease: 'sine.inOut', onComplete: () => p.classList.remove('ripple') }); sound.tink(1700 + Math.random() * 500, .03); };
+    const on = () => { if (reduced) return; p.classList.add('ripple'); G.fromTo(ripple, { attr: { scale: 0 } }, { attr: { scale: 14 }, duration: .35, yoyo: true, repeat: 1, ease: 'sine.inOut', onComplete: () => p.classList.remove('ripple') }); };
     p.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') on(); }); p.addEventListener('focus', on);
   });
   if (!reduced) {
@@ -216,12 +191,12 @@
     const opening = $('.e-opening'); const opFlour = flour($('.e-op-flour'), { density: 1.2, big: 2.8 }); opFlour.start();
     G.set($$('.e-hero .e-ing svg, .e-hero .e-ing img, .e-amy, .e-copy > *, .e-stamp, .e-note'), { opacity: 0 });
     const tl = G.timeline({ onComplete: () => { opFlour.stop(); opening.remove(); finishIntro(); } });
-    tl.to($('.e-op-name img'), { clipPath: 'inset(0 0% 0 0)', duration: 1.3, ease: 'power2.inOut' }, .3)
-      .fromTo($('.e-op-name img'), { y: 16, scale: .98 }, { y: 0, scale: 1, duration: 1.6, ease: 'power3.out' }, .3)
-      .to($$('.e-op-line span'), { opacity: 1, y: 0, duration: .7, stagger: .32, ease: 'power3.out' }, 1.1)
-      .to($('.e-op-centre'), { y: -30, opacity: 0, duration: .6, ease: 'power2.in' }, 2.75)
-      .fromTo(opening, { clipPath: 'circle(150% at 50% 50%)' }, { clipPath: 'circle(0% at 62% 58%)', duration: 1.1, ease: 'power3.inOut' }, 3.05)
-      .add(() => { G.set($$('.e-copy > *'), { opacity: 1 }); heroIn(false); }, 3.2);
+    tl.to($('.e-op-name img'), { clipPath: 'inset(0 0% 0 0)', duration: .8, ease: 'power2.inOut' }, .1)
+      .fromTo($('.e-op-name img'), { y: 16, scale: .98 }, { y: 0, scale: 1, duration: 1, ease: 'power3.out' }, .1)
+      .to($$('.e-op-line span'), { opacity: 1, y: 0, duration: .5, stagger: .16, ease: 'power3.out' }, .55)
+      .to($('.e-op-centre'), { y: -30, opacity: 0, duration: .4, ease: 'power2.in' }, 1.45)
+      .fromTo(opening, { clipPath: 'circle(150% at 50% 50%)' }, { clipPath: 'circle(0% at 62% 58%)', duration: .8, ease: 'power3.inOut' }, 1.6)
+      .add(() => { G.set($$('.e-copy > *'), { opacity: 1 }); heroIn(true); }, 1.65);
     const skip = () => { if (!E.classList.contains('playing')) return; tl.progress(1); G.globalTimeline.getChildren(false, true, true).forEach(t => t !== tl && t.repeat() !== -1 && t.progress(1)); };
     $('.e-skip').addEventListener('click', skip);
     opening.addEventListener('click', skip);
