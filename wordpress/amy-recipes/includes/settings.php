@@ -29,7 +29,7 @@ function alc_season_presets() {
 }
 
 function alc_moods_default() {
-	return "Something quick = 30 Minute Meals\nComfort food = Easy Family Dinners, Slow Cooker Stash\nFakeaway night = Fakeaways\nLess washing up = One Pan Wonders\nA sweet treat = Baking\nSchool lunches = Lunchbox Line-Up\nSomething festive = Festive Favourites";
+	return "Something quick = 30 Minute Meals\nComfort food = Easy Family Dinners, Slow Cooker Stash\nLess washing up = One Pan Wonders\nA sweet treat = Baking\nSchool lunches = Lunchbox Line-Up\nSomething festive = Festive Favourites";
 }
 
 function alc_get_season() {

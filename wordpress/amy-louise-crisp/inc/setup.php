@@ -167,7 +167,7 @@ function alc_about_content() {
 			alc_b_p( 'Amy x', 'sig' ),
 			alc_b_img( $smile, '', 'Amy smiling with a mug in her kitchen' ),
 		), 'story-cols story-flip' ),
-		$group( 'ab-band ab-picker', alc_b_p( 'Where should I start?', 'eyebrow' ) . alc_b_h( 'What are you in the mood for?' ) . alc_b_p( 'Pick a collection, or let me choose for you.', 'sec-sub' ) . $html( '<div data-about-picker="Easy Family Dinners|Fakeaways|One Pan Wonders|Baking|30 Minute Meals"></div>' ) ),
+		$group( 'ab-band ab-picker', alc_b_p( 'Where should I start?', 'eyebrow' ) . alc_b_h( 'What are you in the mood for?' ) . alc_b_p( 'Pick a collection, or let me choose for you.', 'sec-sub' ) . $html( '<div data-about-picker="Easy Family Dinners|30 Minute Meals|One Pan Wonders|Baking"></div>' ) ),
 		alc_b_p( 'Behind the scenes', 'eyebrow' ) . alc_b_h( 'In my kitchen' ),
 		$gallery,
 		$group( 'ab-social', alc_b_p( 'Come and say hi', 'eyebrow' ) . alc_b_h( 'Follow along for new recipes' ) . alc_b_p( 'New recipes, behind-the-scenes and everyday family life.', 'sec-sub' ) . $html( '<div data-about-socials></div>' ) ),

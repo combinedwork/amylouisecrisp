@@ -49,7 +49,6 @@ window.ALC_DATA = {
   moods: [
     { label: 'Something quick',   match: ['quick'] },
     { label: 'Comfort food',      match: ['dinners', 'slow'] },
-    { label: 'Fakeaway night',    match: ['fakeaways'] },
     { label: 'Less washing up',   match: ['onepan'] },
     { label: 'A sweet treat',     match: ['baking'] },
     { label: 'School lunches',    match: ['lunch'] },

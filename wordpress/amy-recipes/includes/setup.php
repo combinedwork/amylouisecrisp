@@ -163,3 +163,19 @@ add_action( 'init', function () {
 		update_option( 'alc_rewrite_version', ALC_RECIPES_VERSION, true );
 	}
 }, 99 );
+
+/** Dec 2026: Amy dropped "Fakeaway night" from the homepage mood buttons. Removed once from the saved list; she can add it back in Recipes → Festive Season & Moods. */
+add_action( 'init', function () {
+	if ( get_option( 'alc_moods_r3' ) ) {
+		return;
+	}
+	$moods = get_option( 'alc_moods', false );
+	if ( false !== $moods ) {
+		$lines = preg_split( '/\r\n|\r|\n/', (string) $moods );
+		$lines = array_filter( $lines, function ( $l ) {
+			return 0 !== stripos( trim( $l ), 'Fakeaway night' );
+		} );
+		update_option( 'alc_moods', implode( "\n", $lines ) );
+	}
+	update_option( 'alc_moods_r3', 1, true );
+}, 20 );
