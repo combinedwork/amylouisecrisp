@@ -12,8 +12,8 @@ function alc_defaults() {
 		// Top of the homepage
 		'hero_eyebrow'    => 'Welcome to Amy Louise Crisp',
 		'hero_heading'    => 'Family recipes you’ll *actually* make',
-		'hero_text1'      => 'Hi, I’m Amy! A mum of two, wife and food content creator who loves sharing easy family dinners, delicious baking and lunchbox inspiration.',
-		'hero_text2'      => 'Cooking from scratch doesn’t need to be complicated, expensive or take hours in the kitchen. So grab a cuppa and find something delicious to make!',
+		'hero_text1'      => 'Hi, I’m Amy!',
+		'hero_text2'      => 'I’m a mum of two who believes cooking from scratch doesn’t need to be complicated. So grab a cuppa and find something delicious to make!',
 		'hero_btn1'       => 'Browse Recipes',
 		'hero_btn2'       => 'About Me',
 		'mood_heading'    => 'What are you in the mood for?',
@@ -78,7 +78,7 @@ function alc_defaults() {
 		'tagme_text'      => 'Tag me @amylouisecrisp.x on Instagram and TikTok so I can see what you’ve been cooking.',
 		// Tagline, work with me, Amazon
 		'tagline_band'    => 'Family recipes you’ll actually make',
-		'entrance_show'   => true,
+		'entrance_show'   => false,
 		'seo_description' => 'Easy family dinners, delicious baking and lunchbox inspiration from Amy Louise Crisp, mum of two and food content creator. Family recipes you’ll actually make.',
 		'biz_email'       => 'ellie@ballmgmt.co.uk',
 		'biz_text_short'  => 'Please contact my manager, Ellie:',
@@ -90,7 +90,7 @@ function alc_defaults() {
 		'alc_pinterest'   => '',
 		'alc_tiktok'      => 'https://www.tiktok.com/@amylouisecrisp.x',
 		'alc_youtube'     => 'https://www.youtube.com/channel/UCjtX0o8ZOkc6L4hd2mzneVA',
-		'alc_amazon'      => 'https://amzn.to/49fvUS9',
+		'alc_amazon'      => 'https://www.amazon.co.uk/shop/amylouisecrisp.x/list/B3RO3O5N7S0?ref_=aip_sf_cur_spv_ons_d&tag=amycrisp-21',
 		'footer_logo'     => alc_theme_img( 'logo/logo-full.png' ),
 	);
 }

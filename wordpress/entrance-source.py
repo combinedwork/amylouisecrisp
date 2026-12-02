@@ -32,15 +32,20 @@ HEAD = ('<!-- ENTRANCE-HEAD -->\n<link href="https://fonts.googleapis.com/css2?f
 BODY = '<!-- ENTRANCE -->\n' + mock.strip() + '\n<!-- /ENTRANCE -->\n'
 FOOT = ('<!-- ENTRANCE-JS -->\n<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>\n'
         '<script src="entrance/entrance.js"></script>\n<!-- /ENTRANCE-JS -->\n')
+# Amy chose to go straight to the homepage (Dec 2026): the preview homepage no longer includes the entrance.
+# Set MOCK_ENTRANCE = True to put it back. In WordPress it's the Customize → Homepage switch (off by default).
+MOCK_ENTRANCE = False
+if not MOCK_ENTRANCE:
+    HEAD = BODY = FOOT = ''
 for start, end, block, anchor in (('<!-- ENTRANCE-HEAD -->', '<!-- /ENTRANCE-HEAD -->\n', HEAD, '</head>'),
                                   ('<!-- ENTRANCE -->', '<!-- /ENTRANCE -->\n', BODY, None),
                                   ('<!-- ENTRANCE-JS -->', '<!-- /ENTRANCE-JS -->\n', FOOT, '</body>')):
     if start in page:
         a = page.index(start); b = page.index(end) + len(end)
         page = page[:a] + block + page[b:]
-    elif anchor:
+    elif anchor and block:
         page = page.replace(anchor, block + anchor, 1)
-    else:
+    elif block:
         m = re.search(r'<body[^>]*>\n', page)
         page = page[:m.end()] + block + page[m.end():]
 open(p, 'w', encoding='utf-8').write(page)

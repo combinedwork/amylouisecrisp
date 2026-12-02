@@ -24,145 +24,8 @@
 <link rel="icon" href="img/logo/favicon.png" sizes="512x512">
 <link rel="apple-touch-icon" href="img/logo/apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
-<!-- ENTRANCE-HEAD -->
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap&text=abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789%20%26%21%3F%2C.%E2%80%99%E2%86%92-" rel="stylesheet">
-<link rel="stylesheet" href="entrance/entrance.css">
-<link rel="preload" as="image" href="img/entrance/amy-hero.webp" fetchpriority="high">
-<!-- /ENTRANCE-HEAD -->
 </head>
 <body data-page="home">
-<!-- ENTRANCE -->
-<!-- Amy's Kitchen entrance: shown once per visit, over the homepage only.
-     Source for both the preview (index.html) and WordPress (template-parts/entrance.php):
-     edit here, then run  python3 wordpress/entrance-source.py
-     Placeholders: IMG (image folder), HOME, RECIPES, CAT:collection, PRIVACY, each written in double curly brackets -->
-<script>
-  /* Decide before anything paints. Shown only on a first visit this session, never when someone has
-     already been browsing the site (came from one of its own pages) or follows a link to a section. */
-  (function () {
-    var d = document.documentElement, seen = false, rm = false, own = false, force = /[?&]intro=1/.test(location.search);
-    try { seen = sessionStorage.getItem('alc-entered') === '1'; } catch (e) {}
-    try { rm = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
-    try { own = !!document.referrer && new URL(document.referrer).host === location.host; } catch (e) {}
-    if (force || (!seen && !own && !location.hash)) { d.classList.add('alc-ent-on'); if (rm) d.classList.add('alc-ent-reduced'); }
-    else { try { sessionStorage.setItem('alc-entered', '1'); } catch (e) {} }
-  })();
-</script>
-<div id="alc-entrance" class="ent" role="dialog" aria-modal="true" aria-label="Welcome to Amy’s Kitchen">
-
-  <!-- opening sequence (decorative) -->
-  <div class="e-opening" aria-hidden="true">
-    <div class="e-op-sun"></div>
-    <canvas class="e-op-flour"></canvas>
-    <div class="e-op-centre">
-      <div class="e-op-name"><img src="img/logo/logo-name.png" alt="" width="1086" height="160"></div>
-      <p class="e-op-line"><span>Good food.</span> <span>Real life.</span> <span>Happy families.</span></p>
-    </div>
-  </div>
-
-  <header class="e-head">
-    <a class="e-logo" href="index.html" data-home aria-label="Amy Louise Crisp – go to the website">
-      <img src="img/logo/logo-wordmark.png" alt="" width="1152" height="240">
-    </a>
-    <div class="e-tools">
-      <button class="e-tool e-skip" type="button">Skip intro <span aria-hidden="true">→</span></button>
-      <a class="e-tool e-enter-site" href="index.html" data-home>Enter site <span aria-hidden="true">→</span></a>
-    </div>
-  </header>
-
-  <!-- hero -->
-  <section class="e-hero" aria-labelledby="eTitle">
-    <div class="e-sunlight" aria-hidden="true"></div>
-    <div class="e-rays" aria-hidden="true"></div>
-    <canvas class="e-flour" aria-hidden="true"></canvas>
-    <div class="e-backword e-layer" data-depth="0.15" aria-hidden="true"><span>kitchen</span></div>
-
-    <div class="e-ingredients e-far" aria-hidden="true">
-      <i class="e-ing e-layer f-leaves b1" data-depth="0.25"><img src="img/entrance/fruit-leaves.webp" alt="" loading="eager" decoding="async"></i>
-      <i class="e-ing e-layer f-blue b2" data-depth="0.3"><img src="img/entrance/fruit-blueberry-2.webp" alt="" loading="eager" decoding="async"></i>
-      <i class="e-ing e-layer f-half b3" data-depth="0.22"><img src="img/entrance/fruit-strawberry-half.webp" alt="" loading="eager" decoding="async"></i>
-      <i class="e-ing e-layer f-blue b4" data-depth="0.28"><img src="img/entrance/fruit-blueberry.webp" alt="" loading="eager" decoding="async"></i>
-      <i class="e-ing e-layer f-mango b5" data-depth="0.2"><img src="img/entrance/fruit-mango.webp" alt="" loading="eager" decoding="async"></i>
-      <i class="e-ing e-layer f-blue b6" data-depth="0.26"><img src="img/entrance/fruit-blueberry-2.webp" alt="" loading="eager" decoding="async"></i>
-    </div>
-
-    <figure class="e-amy e-layer" data-depth="0.45">
-      <div class="e-amy-glow" aria-hidden="true"></div>
-      <img class="e-amy-img" src="img/entrance/amy-hero.webp" alt="Amy Louise Crisp in her kitchen, smiling and holding one of her freshly baked cookies" width="1300" height="931" fetchpriority="high">
-      <svg class="e-steam" viewBox="0 0 120 160" aria-hidden="true"><path d="M30 150 C 10 120, 50 105, 30 75 S 45 30, 30 5"/><path d="M60 155 C 40 125, 80 110, 60 80 S 75 35, 60 10"/><path d="M90 150 C 70 120, 110 105, 90 75 S 105 30, 90 5"/></svg>
-    </figure>
-
-    <div class="e-copy">
-      <p class="e-eyebrow"><span class="e-dash"></span>Family recipes you’ll actually make</p>
-      <h2 id="eTitle" class="e-title">
-        <span class="ln"><span class="w">Welcome</span> <span class="w">to</span></span>
-        <span class="ln"><em class="w">Amy’s</em> <span class="w">Kitchen.</span></span>
-      </h2>
-      <p class="e-sub">Real ingredients. Real life. Really good food.</p>
-      <div class="e-ctas">
-        <a class="e-cta e-magnetic" href="index.html" data-home>
-          <span class="e-cta-fill" aria-hidden="true"></span><span class="e-cta-label">Let’s get cooking</span>
-          <span class="e-cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-        <a class="e-cta-line" href="recipes.html">Explore all recipes</a>
-      </div>
-    </div>
-
-    <div class="e-ingredients e-near">
-      <a class="e-ing e-layer e-hot f-straw n1" data-depth="0.8" href="recipes.html#baking" data-tip="Something sweet?"><img src="img/entrance/fruit-strawberry.webp" alt="" loading="eager" decoding="async"><span class="e-sr">Strawberries: something sweet? Baking recipes</span></a>
-      <a class="e-ing e-layer e-hot f-mango n2" data-depth="0.95" href="recipes.html#lunch" data-tip="Something fresh?"><img src="img/entrance/fruit-mango.webp" alt="" loading="eager" decoding="async"><span class="e-sr">Mango: something fresh? Lunchbox recipes</span></a>
-      <a class="e-ing e-layer e-hot f-bhalf n3" data-depth="0.7" href="recipes.html#quick" data-tip="Something quick?"><img src="img/entrance/fruit-blueberry-half.webp" alt="" loading="eager" decoding="async"><span class="e-sr">Blueberries: something quick? 30 minute meals</span></a>
-      <a class="e-ing e-layer e-hot f-leaves n4" data-depth="1.05" href="recipes.html#dinners" data-tip="Dinner inspiration?"><img src="img/entrance/fruit-leaves.webp" alt="" loading="eager" decoding="async"><span class="e-sr">Fresh leaves: dinner inspiration? Easy family dinners</span></a>
-      <i class="e-ing e-layer f-leaves n5" data-depth="1.2" aria-hidden="true"><img src="img/entrance/fruit-leaves.webp" alt="" loading="eager" decoding="async"></i>
-      <i class="e-ing e-layer f-blue n6" data-depth="0.9" aria-hidden="true"><img src="img/entrance/fruit-blueberry.webp" alt="" loading="eager" decoding="async"></i>
-      <i class="e-ing e-layer f-straw n7" data-depth="1.1" aria-hidden="true"><img src="img/entrance/fruit-strawberry.webp" alt="" loading="eager" decoding="async"></i>
-      <i class="e-ing e-layer f-half n8" data-depth="0.75" aria-hidden="true"><img src="img/entrance/fruit-strawberry-half.webp" alt="" loading="eager" decoding="async"></i>
-    </div>
-
-    <div class="e-note e-layer" data-depth="0.6" aria-hidden="true">
-      <span>baked fresh<br>this morning!</span>
-      <svg viewBox="0 0 120 70"><path d="M8 8 C 40 10, 70 22, 88 48 M 88 48 l -14 -2 M 88 48 l 2 -14"/></svg>
-    </div>
-    <div class="e-stamp e-layer" data-depth="0.55" aria-hidden="true">
-      <svg viewBox="0 0 120 120"><defs><path id="e-stampCircle" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#e-stampCircle">MADE FOR REAL LIFE · MADE FOR REAL LIFE ·</textPath></text></svg>
-      <span class="e-stamp-heart">♥</span>
-    </div>
-    <p class="e-tip" role="status" aria-live="polite"></p>
-    <a class="e-scroll-cue" href="#eMoods"><i aria-hidden="true"></i><span>What are you in the mood for?</span></a>
-  </section>
-
-  <!-- what are you in the mood for? -->
-  <section class="e-moods" id="eMoods" aria-labelledby="eMoodTitle">
-    <div class="e-m-head">
-      <p class="e-eyebrow"><span class="e-dash"></span>Where shall we start?</p>
-      <h2 id="eMoodTitle">What are you in the <em>mood</em> for?</h2>
-      <p class="e-m-sub">Pick a plate and I’ll take you straight there.</p>
-    </div>
-    <ul class="e-plates" role="list">
-      <li><a class="e-plate" href="recipes.html#quick" style="--tilt:-4deg"><span class="e-p-art"><span class="e-p-shadow"></span><img data-src="img/entrance/dish-pesto-bowl.webp" alt="" width="620" height="464"><svg class="e-p-steam" viewBox="0 0 120 160" aria-hidden="true"><path d="M40 150 C 20 120, 60 105, 40 75 S 55 30, 40 5"/><path d="M80 150 C 60 120, 100 105, 80 75 S 95 30, 80 5"/></svg></span><span class="e-p-name">Quick &amp; Easy</span><span class="e-p-note">On the table in 30</span></a></li>
-      <li><a class="e-plate" href="recipes.html#dinners" style="--tilt:3deg"><span class="e-p-art"><span class="e-p-shadow"></span><img data-src="img/entrance/dish-pie.webp" alt="" width="760" height="537"><svg class="e-p-steam" viewBox="0 0 120 160" aria-hidden="true"><path d="M40 150 C 20 120, 60 105, 40 75 S 55 30, 40 5"/><path d="M80 150 C 60 120, 100 105, 80 75 S 95 30, 80 5"/></svg></span><span class="e-p-name">Family Favourites</span><span class="e-p-note">Weeknight wins</span></a></li>
-      <li><a class="e-plate" href="recipes.html#slow" style="--tilt:-2deg"><span class="e-p-art"><span class="e-p-shadow"></span><img data-src="img/entrance/dish-chilli-bowl.webp" alt="" width="620" height="537"><svg class="e-p-steam" viewBox="0 0 120 160" aria-hidden="true"><path d="M40 150 C 20 120, 60 105, 40 75 S 55 30, 40 5"/><path d="M80 150 C 60 120, 100 105, 80 75 S 95 30, 80 5"/></svg></span><span class="e-p-name">Slow Cooker</span><span class="e-p-note">Pop it on, walk away</span></a></li>
-      <li><a class="e-plate" href="recipes.html#baking" style="--tilt:4deg"><span class="e-p-art"><span class="e-p-shadow"></span><img data-src="img/entrance/dish-carrotcake.webp" alt="" width="760" height="533"></span><span class="e-p-name">Something Sweet</span><span class="e-p-note">Bakes &amp; treats</span></a></li>
-      <li><a class="e-plate" href="recipes.html#lunch" style="--tilt:-3deg"><span class="e-p-art"><span class="e-p-shadow"></span><img data-src="img/entrance/dish-salmon-bowl.webp" alt="" width="620" height="449"><svg class="e-p-steam" viewBox="0 0 120 160" aria-hidden="true"><path d="M40 150 C 20 120, 60 105, 40 75 S 55 30, 40 5"/><path d="M80 150 C 60 120, 100 105, 80 75 S 95 30, 80 5"/></svg></span><span class="e-p-name">Healthy &amp; Delicious</span><span class="e-p-note">Lunchbox line-up</span></a></li>
-      <li><a class="e-plate" href="recipes.html#fakeaways" style="--tilt:2deg"><span class="e-p-art"><span class="e-p-shadow"></span><img data-src="img/entrance/dish-comfort.webp" alt="" width="640" height="520"><svg class="e-p-steam" viewBox="0 0 120 160" aria-hidden="true"><path d="M40 150 C 20 120, 60 105, 40 75 S 55 30, 40 5"/><path d="M80 150 C 60 120, 100 105, 80 75 S 95 30, 80 5"/></svg></span><span class="e-p-name">Comfort Food</span><span class="e-p-note">Fakeaway night</span></a></li>
-    </ul>
-    <p class="e-swipe-hint" aria-hidden="true">Swipe for more <span>→</span></p>
-    <div class="e-m-ctas">
-      <a class="e-cta e-magnetic" href="index.html" data-home><span class="e-cta-fill" aria-hidden="true"></span><span class="e-cta-label">Let’s get cooking</span><span class="e-cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <a class="e-cta-line" href="recipes.html">Explore all recipes</a>
-    </div>
-    <p class="e-foot">— Family recipes you’ll actually make — <a href="privacy.html">Privacy &amp; cookies</a></p>
-  </section>
-
-  <div class="e-thumb-bar"><a class="e-cta" href="index.html" data-home><span class="e-cta-fill" aria-hidden="true"></span><span class="e-cta-label">Let’s get cooking</span><span class="e-cta-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
-  <div class="e-grain" aria-hidden="true"></div>
-
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <filter id="e-ripple"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="0" class="e-ripple-map"/></filter>
-  </svg>
-</div>
-<div class="e-door" aria-hidden="true"><div class="e-door-blob"></div><img src="img/logo/logo-icon.png" alt="" class="e-door-mark" width="512" height="512"></div>
-<!-- /ENTRANCE -->
 
 <header id="hdr">
   <div class="wrap head">
@@ -172,7 +35,7 @@
         <li><a href="index.html" data-nav="home">Home</a></li>
         <li><a href="recipes.html" data-nav="recipes">Recipes</a></li>
         <li><a href="recipes.html#festive" data-nav="recipes">Festive Favourites</a></li>
-        <li><a href="recipes.html#fakeaways" data-nav="recipes">Fakeaways</a></li>
+        <li><a href="recipes.html#quick" data-nav="recipes">30 Minutes or Less</a></li>
         <li><a href="recipes.html#onepan" data-nav="recipes">One Pan Wonders</a></li>
         <li><a href="about.html" data-nav="about">About Me</a></li>
       </ul>
@@ -192,8 +55,8 @@
       <div class="reveal">
         <span class="eyebrow">Welcome to Amy Louise Crisp</span>
         <h1>Family recipes you’ll <em>actually</em> make</h1>
-        <p>Hi, I’m Amy! A mum of two, wife and food content creator who loves sharing easy family dinners, delicious baking and lunchbox inspiration.</p>
-        <p>Cooking from scratch doesn’t need to be complicated, expensive or take hours in the kitchen. So grab a cuppa and find something delicious to make!</p>
+        <p>Hi, I’m Amy!</p>
+        <p>I’m a mum of two who believes cooking from scratch doesn’t need to be complicated. So grab a cuppa and find something delicious to make!</p>
         <div class="cta">
           <a href="recipes.html" class="btn">Browse Recipes</a>
           <a href="about.html" class="btn line">About Me</a>
@@ -352,16 +215,16 @@
           <a href="https://www.tiktok.com/@amylouisecrisp.x" aria-label="TikTok" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.4 2.2 1.8 3.7 4 4v3.2c-1.5 0-2.9-.4-4-1.2v6.6a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v3.3a2.4 2.4 0 1 0 1.5 2.2V3z"/></svg></a>
           <a href="https://www.facebook.com/profile.php?id=61556348852629" aria-label="Facebook" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v7h4v-7h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
           <a href="https://www.youtube.com/channel/UCjtX0o8ZOkc6L4hd2mzneVA" aria-label="YouTube" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg></a>
-          <a href="https://amzn.to/49fvUS9" aria-label="My Amazon Storefront" target="_blank" rel="noopener sponsored"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M9 13.5c1.8 1.4 4.2 1.4 6 0"/></svg></a>
+          <a href="https://www.amazon.co.uk/shop/amylouisecrisp.x/list/B3RO3O5N7S0?ref_=aip_sf_cur_spv_ons_d&amp;tag=amycrisp-21" aria-label="My Amazon Storefront" target="_blank" rel="noopener sponsored"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M9 13.5c1.8 1.4 4.2 1.4 6 0"/></svg></a>
         </div>
-        <a class="shop-link" href="https://amzn.to/49fvUS9" target="_blank" rel="noopener sponsored"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M9 13.5c1.8 1.4 4.2 1.4 6 0"/></svg><span>Shop my kitchen favourites<small>My Amazon Storefront ↗</small></span></a>
+        <a class="shop-link" href="https://www.amazon.co.uk/shop/amylouisecrisp.x/list/B3RO3O5N7S0?ref_=aip_sf_cur_spv_ons_d&amp;tag=amycrisp-21" target="_blank" rel="noopener sponsored"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M9 13.5c1.8 1.4 4.2 1.4 6 0"/></svg><span>Shop my kitchen favourites<small>My Amazon Storefront ↗</small></span></a>
       </div>
       <div><h2 class="foot-h">Recipes</h2><ul data-cat-links></ul></div>
       <div><h2 class="foot-h">More</h2><ul><li><a href="about.html">About Me</a></li><li><a href="about.html#work">Work with me</a></li><li><a href="about.html#contact">Contact</a></li><li><a href="#footer-newsletter">Newsletter</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul>
         <p class="foot-biz"><b>Brand partnerships &amp; business enquiries</b>Please contact my manager, Ellie: <a href="mailto:ellie@ballmgmt.co.uk">ellie@ballmgmt.co.uk</a></p>
       </div>
     </div>
-    <div class="legal">© 2026 Amy Louise Crisp · <a href="privacy.html">Privacy &amp; cookies</a> · <a href="#cookie-settings" data-cookie-settings>Cookie settings</a><span class="disclosure">As an Amazon Associate I earn from qualifying purchases.</span></div>
+    <div class="legal">© 2026 Amy Louise Crisp · <a href="privacy.html">Privacy &amp; cookies</a> · <a href="#cookie-settings" data-cookie-settings>Cookie settings</a> · Photography by <a href="https://www.sianrichardson.co.uk" target="_blank" rel="noopener">Sian Richardson</a><span class="disclosure">As an Amazon Associate I earn from qualifying purchases.</span></div>
   </div>
 </footer>
 
@@ -370,9 +233,5 @@
 <script src="site.js"></script>
 <script src="recipe-card.js"></script>
 <script src="home.js"></script>
-<!-- ENTRANCE-JS -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="entrance/entrance.js"></script>
-<!-- /ENTRANCE-JS -->
 </body>
 </html>

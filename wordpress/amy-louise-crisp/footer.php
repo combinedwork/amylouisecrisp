@@ -29,7 +29,7 @@ $privacy = function_exists( 'alc_privacy_url' ) ? alc_privacy_url() : get_privac
         <?php if ( $biz ) : ?><p class="foot-biz"><b>Brand partnerships &amp; business enquiries</b><?php echo esc_html( alc_mod( 'biz_text_short' ) ); ?> <a href="mailto:<?php echo esc_attr( antispambot( $biz ) ); ?>"><?php echo esc_html( antispambot( $biz ) ); ?></a></p><?php endif; ?>
       </div>
     </div>
-    <div class="legal">© <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php bloginfo( 'name' ); ?> · <a href="<?php echo esc_url( $privacy ); ?>">Privacy &amp; cookies</a> · <a href="#cookie-settings" data-cookie-settings>Cookie settings</a><?php if ( $amazon && alc_mod( 'amazon_disclosure' ) ) : ?><span class="disclosure"><?php echo esc_html( alc_mod( 'amazon_disclosure' ) ); ?></span><?php endif; ?></div>
+    <div class="legal">© <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php bloginfo( 'name' ); ?> · <a href="<?php echo esc_url( $privacy ); ?>">Privacy &amp; cookies</a> · <a href="#cookie-settings" data-cookie-settings>Cookie settings</a> · Photography by <a href="https://www.sianrichardson.co.uk" target="_blank" rel="noopener">Sian Richardson</a><?php if ( $amazon && alc_mod( 'amazon_disclosure' ) ) : ?><span class="disclosure"><?php echo esc_html( alc_mod( 'amazon_disclosure' ) ); ?></span><?php endif; ?></div>
   </div>
 </footer>
 <?php wp_footer(); ?>

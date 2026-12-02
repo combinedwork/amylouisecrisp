@@ -1444,3 +1444,8 @@ footer{border-top:0}
   [data-page="about"] .work{padding-top:38px;padding-bottom:0}
   [data-page="about"] #contact{padding-top:38px;padding-bottom:48px}
 }
+/* About picker: a collection with no recipes yet */
+.ap-soon{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;background:var(--surface);border:1px dashed var(--line);border-radius:16px;padding:22px 24px}
+.ap-soon p{margin:0;flex:1 1 280px;color:var(--muted)}
+.ap-soon strong{color:var(--ink);font-family:var(--display);font-size:20px;font-weight:500;display:block;margin-bottom:2px}
+.ap-soon-ico{font-size:34px;line-height:1}

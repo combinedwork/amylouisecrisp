@@ -35,10 +35,15 @@
 
   /* ---------- "Where should I start?" recipe picker ---------- */
   $$('[data-about-picker]').forEach(box => {
-    const cats = D.categories.filter(c => inCat(c.slug).length);
+    // data-about-picker="Name|Name|…" chooses the collections (in that order); empty = every collection with recipes
+    const norm = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '');
+    const wanted = (box.dataset.aboutPicker || '').split('|').map(s => s.trim()).filter(Boolean);
+    const cats = wanted.length
+      ? wanted.map(w => D.categories.find(c => norm(c.name) === norm(w) || norm(c.slug) === norm(w))).filter(Boolean)
+      : D.categories.filter(c => inCat(c.slug).length);
     if (!cats.length) { box.closest('.about-picker, section')?.setAttribute('hidden', ''); return; }
     box.innerHTML = `<div class="ap-top">
-        <div class="ap-chips" role="group" aria-label="Pick a collection">${cats.map((c, i) => `<button type="button" class="pchip" data-slug="${esc(c.slug)}" aria-pressed="${i === 0}">${esc(c.name)}<span class="n">${inCat(c.slug).length}</span></button>`).join('')}</div>
+        <div class="ap-chips" role="group" aria-label="Pick a collection">${cats.map((c, i) => `<button type="button" class="pchip" data-slug="${esc(c.slug)}" aria-pressed="${i === 0}">${esc(c.name)}${inCat(c.slug).length ? `<span class="n">${inCat(c.slug).length}</span>` : ""}</button>`).join('')}</div>
         <button type="button" class="btn line surprise" data-surprise><span aria-hidden="true">🎲</span> Surprise me</button>
       </div>
       <div class="ap-out" aria-live="polite"></div>`;
@@ -48,8 +53,11 @@
     const showCat = slug => {
       const c = cats.find(x => x.slug === slug); const list = inCat(slug).slice(0, 3);
       box.querySelectorAll('.pchip').forEach(b => b.setAttribute('aria-pressed', b.dataset.slug === slug));
-      out.innerHTML = `<div class="grid ap-grid">${list.map(r => cardHTML(r)).join('')}</div>
-        <a class="more ap-more" href="${esc(catUrl(slug))}">See all ${esc(c.name)} →</a>`;
+      out.innerHTML = list.length
+        ? `<div class="grid ap-grid">${list.map(r => cardHTML(r)).join('')}</div>
+        <a class="more ap-more" href="${esc(catUrl(slug))}">See all ${esc(c.name)} →</a>`
+        : `<div class="ap-soon"><span class="ap-soon-ico" aria-hidden="true">🍳</span><p><strong>${esc(c.name)} recipes are coming soon!</strong> ${esc(c.blurb || '')}</p>
+        <a class="more ap-more" href="${esc(window.ALC.links.recipes)}">Browse all recipes →</a></div>`;
       syncFavs(); reveal(out);
     };
     box.addEventListener('click', e => {
@@ -60,7 +68,7 @@
       out.innerHTML = `<div class="surprise-pick"><p class="surprise-label">Tonight, why not try…</p><div class="grid ap-grid">${cardHTML(r)}</div></div>`;
       syncFavs(); reveal(out);
     });
-    showCat(cats[0].slug);
+    showCat((cats.find(c => inCat(c.slug).length) || cats[0]).slug);
   });
 
   /* ---------- "Come and say hi" social cards (built from the footer's social links) ---------- */

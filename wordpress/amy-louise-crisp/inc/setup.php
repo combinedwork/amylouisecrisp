@@ -123,10 +123,10 @@ function alc_about_content() {
 		return '<!-- wp:html -->' . $markup . '<!-- /wp:html -->';
 	};
 	$facts = array(
-		'👪 Who’s in my kitchen?'    => 'My two kids! I love getting them involved, making memories together (even if it does mean a LOT more mess!).',
+		'👪 Who’s in my kitchen?'    => 'Not my husband! He’s an air fryer food-only kind of man (which I’m not sad about!). My two kids, however, often join me. I love it when they get involved in the kitchen, even if it means a lot more mess!',
 		'🍪 My signature bake?'      => 'My cookies – I’m a big believer that life is far too short not to eat the cookie!',
 		'🏃‍♀️ Outside the kitchen?' => 'Spending time with my family, going on holiday, running, and enjoying a glass of wine (or three!).',
-		'⏱️ My kind of cooking?'     => 'Simple, family-friendly recipes packed with flavour – from quick 30-minute dinners to freezer-friendly slow cooker meals.',
+		'⏱️ My kind of cooking'      => 'I love quick and easy dinners that the whole family will enjoy. Clean plates = happy mum! But I also love hosting and cooking something a bit special for friends and family.',
 		'💛 Why I love to cook?'     => 'Food is one of my favourite ways to show the people I love how much I care.',
 		'📱 How it all started?'     => 'Sharing my love of cooking and baking on social media – it’s grown into a job I absolutely love and a wonderful community.',
 	);
@@ -141,8 +141,9 @@ function alc_about_content() {
 	return implode( "\n\n", array(
 		alc_b_cols( array(
 			alc_b_p( 'About Me', 'eyebrow' ) . alc_b_h( 'Hi, I’m <em>Amy!</em>', 1 ) .
-			alc_b_p( 'I’m a mum of two, wife and food content creator who loves sharing easy family dinners, delicious baking and lunchbox inspiration.', 'lead' ) .
-			'<!-- wp:buttons --><div class="wp-block-buttons">' . alc_b_button( 'Browse Recipes', $recipes ) . alc_b_button( 'Work with me', '#work', true ) . '</div><!-- /wp:buttons -->',
+			alc_b_p( 'I’m a mum of two who loves sharing easy family dinners, delicious baking and lunchbox inspiration.', 'lead' ) .
+			alc_b_p( 'The kitchen has always been my happy place, whether I’m experimenting with new recipes, baking something delicious or cooking dinner for my family. For me, food is one of my favourite ways to show the people I love how much I care.' ) .
+			'<!-- wp:buttons --><div class="wp-block-buttons">' . alc_b_button( 'Work with me', '#work' ) . '</div><!-- /wp:buttons -->',
 			$group( 'about-stack', alc_b_img( $mug, '', 'Amy sitting on her kitchen worktop with a cup of tea' ) . alc_b_img( $cookies, '', 'Amy with her freshly baked cookies' ) . alc_b_p( '🍪 Life’s far too short not to eat the cookie!', 'about-sticker' ) ),
 		), 'about-intro' ),
 		'<!-- wp:quote --><blockquote class="wp-block-quote">' . alc_b_p( 'My aim is simple: to share family recipes you’ll actually make!' ) . '</blockquote><!-- /wp:quote -->',
@@ -166,7 +167,7 @@ function alc_about_content() {
 			alc_b_p( 'Amy x', 'sig' ),
 			alc_b_img( $smile, '', 'Amy smiling with a mug in her kitchen' ),
 		), 'story-cols story-flip' ),
-		$group( 'ab-band ab-picker', alc_b_p( 'Where should I start?', 'eyebrow' ) . alc_b_h( 'What are you in the mood for?' ) . alc_b_p( 'Pick a collection, or let me choose for you.', 'sec-sub' ) . $html( '<div data-about-picker></div>' ) ),
+		$group( 'ab-band ab-picker', alc_b_p( 'Where should I start?', 'eyebrow' ) . alc_b_h( 'What are you in the mood for?' ) . alc_b_p( 'Pick a collection, or let me choose for you.', 'sec-sub' ) . $html( '<div data-about-picker="Easy Family Dinners|Fakeaways|One Pan Wonders|Baking|30 Minute Meals"></div>' ) ),
 		alc_b_p( 'Behind the scenes', 'eyebrow' ) . alc_b_h( 'In my kitchen' ),
 		$gallery,
 		$group( 'ab-social', alc_b_p( 'Come and say hi', 'eyebrow' ) . alc_b_h( 'Follow along for new recipes' ) . alc_b_p( 'New recipes, behind-the-scenes and everyday family life.', 'sec-sub' ) . $html( '<div data-about-socials></div>' ) ),
@@ -234,7 +235,7 @@ function alc_theme_setup_content() {
 				array( 'Home', home_url( '/' ) ),
 				array( 'Recipes', alc_recipes_url() ),
 				array( 'Festive Favourites', alc_recipes_url( 'festive-favourites' ) ),
-				array( 'Fakeaways', alc_recipes_url( 'fakeaways' ) ),
+				array( '30 Minutes or Less', alc_recipes_url( '30-minute-meals' ) ),
 				array( 'One Pan Wonders', alc_recipes_url( 'one-pan-wonders' ) ),
 			);
 			foreach ( $items as $it ) {
