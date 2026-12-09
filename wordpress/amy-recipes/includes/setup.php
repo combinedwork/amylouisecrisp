@@ -229,3 +229,15 @@ add_action( 'init', function () {
 		}
 	}
 }, 26 );
+
+/** Dec 2026: feature the Healthy 2-Ingredient Mini Pizzas on the homepage. Set once; change it in Appearance → Customise → Homepage. */
+add_action( 'init', function () {
+	if ( get_option( 'alc_home_recipe_r6' ) || ! get_option( 'alc_seeded' ) ) {
+		return;
+	}
+	update_option( 'alc_home_recipe_r6', 1, true );
+	$p = get_page_by_path( 'healthy-2-ingredient-mini-pizzas', OBJECT, 'recipe' );
+	if ( $p && ! get_theme_mod( 'home_recipe' ) && 'amy-louise-crisp' === get_stylesheet() ) {
+		set_theme_mod( 'home_recipe', $p->ID );
+	}
+}, 27 );

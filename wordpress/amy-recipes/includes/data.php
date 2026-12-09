@@ -151,14 +151,28 @@ function alc_site_data( $current = null ) {
 	$posts   = get_posts( array( 'post_type' => 'recipe', 'post_status' => 'publish', 'numberposts' => 300, 'orderby' => 'date', 'order' => 'DESC' ) );
 	$about   = get_page_by_path( 'about' );
 	$season  = alc_get_season();
+	// Homepage featured card: the recipe chosen in Appearance → Customise, else the newest one with a photo
+	$feat = (int) get_theme_mod( 'home_recipe', 0 );
+	if ( ! $feat || 'publish' !== get_post_status( $feat ) ) {
+		$feat = 0;
+		foreach ( $posts as $p ) {
+			if ( has_post_thumbnail( $p ) ) {
+				$feat = $p->ID;
+				break;
+			}
+		}
+	}
+	$featured = $feat ? get_post_field( 'post_name', $feat ) : '';
 	$data    = array(
 		'season'         => $season,
+		'featured'       => $featured,
+		'featuredChosen' => (bool) get_theme_mod( 'home_recipe', 0 ),
 		'youtubeChannel' => (string) ( function_exists( 'alc_mod' ) ? alc_mod( 'alc_youtube' ) : get_theme_mod( 'alc_youtube', '' ) ),
 		'categories'     => alc_collections_data(),
 		'moods'          => alc_get_moods(),
-		'recipes'        => array_map( function ( $p ) use ( $current, $posts ) {
-			// The page's own recipe and the newest one (homepage card) get every detail
-			return alc_recipe_data( $p, $p->post_name === $current || $p === $posts[0] );
+		'recipes'        => array_map( function ( $p ) use ( $current, $featured ) {
+			// The page's own recipe and the homepage's featured one get every detail
+			return alc_recipe_data( $p, $p->post_name === $current || $p->post_name === $featured );
 		}, $posts ),
 		'links'          => array(
 			'home'    => home_url( '/' ),

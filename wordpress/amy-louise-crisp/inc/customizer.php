@@ -61,6 +61,7 @@ function alc_defaults() {
 		'video_points'    => "20 | Minutes from start to finish\n4 | Hungry people fed\n2 | Pans: just a frying pan and a saucepan",
 		'video_image'     => alc_theme_img( 'pasta.jpg' ),
 		'video_recipe'    => 0,
+		'home_recipe'     => 0,
 		// Newsletter
 		'news_eyebrow'    => 'The monthly round-up',
 		'news_heading'    => 'New recipes, straight to your inbox',
@@ -143,6 +144,8 @@ add_action( 'customize_register', function ( $wp ) {
 	$add( 'alc_home_hero', 'cats_heading', 'Categories: heading', 'text', 'Which collections appear here is set in Recipes → Collections (“Where it appears”).' );
 	$add( 'alc_home_hero', 'coll_eyebrow', 'Extra collections: small heading' );
 	$add( 'alc_home_hero', 'coll_heading', 'Extra collections: heading' );
+	$feature = array( 0 => '— Your newest recipe with a photo —' ) + array_slice( $recipes, 1, null, true );
+	$add( 'alc_home_hero', 'home_recipe', 'Featured recipe card', 'select', 'The big recipe card near the top of the homepage, with ingredients and method.', array( 'choices' => $feature ) );
 	$add( 'alc_home_hero', 'latest_eyebrow', 'Latest recipes: small heading' );
 	$add( 'alc_home_hero', 'latest_heading', 'Latest recipes: heading' );
 	$add( 'alc_home_hero', 'about_image', 'About Me photo', 'image', 'A square photo works best.' );

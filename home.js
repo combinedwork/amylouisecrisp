@@ -18,8 +18,8 @@
 
   /* ---------- latest recipe card + cook mode (newest recipes with a photo come first) ---------- */
   const shown = D.recipes.filter(r => r.image).concat(D.recipes.filter(r => !r.image));
-  const latest = shown[0];
-  if (latest) renderRecipe($('#recipe'), latest, { eyebrow: 'Latest recipe' + ((cat(latest.categories[0]) || {}).name ? ' · ' + cat(latest.categories[0]).name : '') });
+  const latest = D.recipes.find(r => r.slug === D.featured) || shown[0];
+  if (latest) renderRecipe($('#recipe'), latest, { eyebrow: (D.featuredChosen ? 'Featured recipe' : 'Latest recipe') + ((cat(latest.categories[0]) || {}).name ? ' · ' + cat(latest.categories[0]).name : '') });
   else $('#recipe').remove();
 
   /* ---------- watch & cook along ---------- */
