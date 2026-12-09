@@ -85,7 +85,7 @@ add_action( 'edited_recipe_collection', 'alc_save_collection_meta' );
 /** Friendlier wording on the Collections screen. */
 add_filter( 'manage_edit-recipe_collection_columns', function ( $cols ) {
 	unset( $cols['description'], $cols['slug'] );
-	$out = array( 'cb' => $cols['cb'], 'alc_photo' => 'Photo' );
+	$out = isset( $cols['cb'] ) ? array( 'cb' => $cols['cb'], 'alc_photo' => 'Photo' ) : array( 'alc_photo' => 'Photo' );
 	unset( $cols['cb'] );
 	$out          = array_merge( $out, $cols );
 	$out['alc_group'] = 'Where it appears';

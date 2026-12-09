@@ -119,11 +119,13 @@
   const savedFavs = store.get('alc-favs', []);
   const favs = new Set(Array.isArray(savedFavs) ? savedFavs.filter(x => typeof x === 'string') : []);
   const listeners = [];
+  let syncing = false; // a page that redraws its saved list calls syncFavs again: don't loop
   const syncFavs = () => {
     $$('[data-id] .heart').forEach(h => h.classList.toggle('on', favs.has(h.closest('[data-id]').dataset.id)));
     $$('#favCount,[data-favcount]').forEach(n => { n.textContent=favs.size; n.classList.toggle('show', favs.size>0); });
-    store.set('alc-favs', [...favs]);
-    listeners.forEach(f => f());
+    if (syncing) return;
+    syncing = true;
+    try { store.set('alc-favs', [...favs]); listeners.forEach(f => f()); } finally { syncing = false; }
   };
   const toggleFav = (id, el) => {
     const on=!favs.has(id); on?favs.add(id):favs.delete(id);
