@@ -144,6 +144,12 @@ add_action( 'customize_register', function ( $wp ) {
 	$add( 'alc_home_hero', 'cats_heading', 'Categories: heading', 'text', 'Which collections appear here is set in Recipes → Collections (“Where it appears”).' );
 	$add( 'alc_home_hero', 'coll_eyebrow', 'Extra collections: small heading' );
 	$add( 'alc_home_hero', 'coll_heading', 'Extra collections: heading' );
+	$recipes = array( 0 => '— Your newest recipe —' );
+	if ( post_type_exists( 'recipe' ) ) {
+		foreach ( get_posts( array( 'post_type' => 'recipe', 'numberposts' => 200 ) ) as $p ) {
+			$recipes[ $p->ID ] = $p->post_title;
+		}
+	}
 	$feature = array( 0 => '— Your newest recipe with a photo —' ) + array_slice( $recipes, 1, null, true );
 	$add( 'alc_home_hero', 'home_recipe', 'Featured recipe card', 'select', 'The big recipe card near the top of the homepage, with ingredients and method.', array( 'choices' => $feature ) );
 	$add( 'alc_home_hero', 'latest_eyebrow', 'Latest recipes: small heading' );
@@ -166,12 +172,6 @@ add_action( 'customize_register', function ( $wp ) {
 	}
 
 	// Video
-	$recipes = array( 0 => '— Your newest recipe —' );
-	if ( post_type_exists( 'recipe' ) ) {
-		foreach ( get_posts( array( 'post_type' => 'recipe', 'numberposts' => 200 ) ) as $p ) {
-			$recipes[ $p->ID ] = $p->post_title;
-		}
-	}
 	$wp->add_section( 'alc_home_video', array( 'title' => 'Watch & Cook Along video', 'panel' => 'alc_home', 'priority' => 30 ) );
 	$add( 'alc_home_hero', 'entrance_show', 'Show the “Welcome to Amy’s Kitchen” entrance', 'checkbox', 'Plays once per visit when someone first opens the homepage. Visitors arriving on a recipe or another page never see it.' );
 	$add( 'alc_home_video', 'video_show', 'Show this section', 'checkbox' );
@@ -233,6 +233,6 @@ add_action( 'customize_register', function ( $wp ) {
 		'description' => 'The larger logo at the bottom of every page.',
 		'priority'    => 9,
 	) ) );
-	$wp->get_control( 'custom_logo' )->description = 'Your logo is already built into the theme. To use a different one, click “Select logo”. A wide version (name and tagline side by side) works best at the top of the page.';
-	$wp->get_section( 'title_tagline' )->title = '✨ Logo, site name & font';
+	if ( $wp->get_control( 'custom_logo' ) ) $wp->get_control( 'custom_logo' )->description = 'Your logo is already built into the theme. To use a different one, click “Select logo”. A wide version (name and tagline side by side) works best at the top of the page.';
+	if ( $wp->get_section( 'title_tagline' ) ) $wp->get_section( 'title_tagline' )->title = '✨ Logo, site name & font';
 } );
