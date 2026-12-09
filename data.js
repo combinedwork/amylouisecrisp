@@ -76,12 +76,12 @@ window.ALC_DATA = {
       "intro": [
         "A rich, creamy three-cheese sauce with crispy chorizo and a lovely smoky flavour running throughout. The ultimate comfort food for a busy midweek evening!"
       ],
-      "prep": 0,
-      "cook": 25,
+      "prep": 5,
+      "cook": 20,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 25 mins",
-      "totalLabel": "About 25 mins",
+      "prepLabel": "5 mins",
+      "cookLabel": "20 mins",
+      "totalLabel": "25 mins",
       "facts": [
         [
           "Main ingredient",
@@ -228,12 +228,12 @@ window.ALC_DATA = {
       "intro": [
         "A rich, mild beef chilli with fluffy rice, smashed avocado and crunchy tortilla chips. A quick family favourite made with everyday ingredients."
       ],
-      "prep": 0,
+      "prep": 5,
       "cook": 20,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 20 mins",
-      "totalLabel": "About 20 mins",
+      "prepLabel": "5 mins",
+      "cookLabel": "20 mins",
+      "totalLabel": "25 mins",
       "facts": [
         [
           "Main ingredient",
@@ -400,12 +400,12 @@ window.ALC_DATA = {
       "intro": [
         "Juicy chicken, smoky bacon and pasta in a rich tomato sauce, finished with golden melted mozzarella. A simple family dinner with plenty of chicken for potential leftovers."
       ],
-      "prep": 0,
-      "cook": 29,
+      "prep": 10,
+      "cook": 20,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 29 mins",
-      "totalLabel": "About 29 mins",
+      "prepLabel": "10 mins",
+      "cookLabel": "20 mins",
+      "totalLabel": "30 mins",
       "facts": [
         [
           "Main ingredient",
@@ -568,12 +568,12 @@ window.ALC_DATA = {
       "intro": [
         "Golden crispy chicken coated in a sticky, sweet and tangy sauce, served with homemade egg fried rice. A delicious family fakeaway."
       ],
-      "prep": 0,
-      "cook": 34,
+      "prep": 15,
+      "cook": 25,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 34 mins",
-      "totalLabel": "About 34 mins",
+      "prepLabel": "15 mins",
+      "cookLabel": "25 mins",
+      "totalLabel": "40 mins",
       "facts": [
         [
           "Main ingredient",
@@ -763,12 +763,12 @@ window.ALC_DATA = {
       "intro": [
         "Juicy seasoned chicken, softened peppers and onions, homemade smashed avocado and plenty of cheese, all wrapped up in a soft tortilla. Let everyone build their own!"
       ],
-      "prep": 0,
-      "cook": 19,
+      "prep": 10,
+      "cook": 15,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 19 mins",
-      "totalLabel": "About 19 mins",
+      "prepLabel": "10 mins",
+      "cookLabel": "15 mins",
+      "totalLabel": "25 mins",
       "facts": [
         [
           "Main ingredient",
@@ -913,12 +913,12 @@ window.ALC_DATA = {
       "intro": [
         "Juicy homemade smash burgers, melted cheese, caramelised onions, toasted brioche buns and crispy seasoned potatoes. A proper family fakeaway."
       ],
-      "prep": 0,
-      "cook": 28,
+      "prep": 10,
+      "cook": 20,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 28 mins",
-      "totalLabel": "About 28 mins",
+      "prepLabel": "10 mins",
+      "cookLabel": "20–25 mins",
+      "totalLabel": "30–35 mins",
       "facts": [
         [
           "Main ingredient",
@@ -1065,12 +1065,12 @@ window.ALC_DATA = {
       "intro": [
         "All the delicious flavours of pepperoni pizza in a cheesy, easy one-pan rice dish. Perfect for busy midweek dinners."
       ],
-      "prep": 0,
-      "cook": 28,
+      "prep": 5,
+      "cook": 25,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 28 mins",
-      "totalLabel": "About 28 mins",
+      "prepLabel": "5 mins",
+      "cookLabel": "25 mins",
+      "totalLabel": "30 mins",
       "facts": [
         [
           "Main ingredient",
@@ -1223,12 +1223,12 @@ window.ALC_DATA = {
       "intro": [
         "Creamy sausage pasta packed with herbs, Parmesan and a squeeze of lemon. Ridiculously easy and perfect for a busy midweek dinner."
       ],
-      "prep": 0,
+      "prep": 5,
       "cook": 20,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 20 mins",
-      "totalLabel": "About 20 mins",
+      "prepLabel": "5 mins",
+      "cookLabel": "20 mins",
+      "totalLabel": "25 mins",
       "facts": [
         [
           "Main ingredient",
@@ -1384,12 +1384,12 @@ window.ALC_DATA = {
       "intro": [
         "These might just be the nicest carrots and parsnips I’ve ever made! I’ve well and truly perfected my recipe! Beautifully golden, sticky and caramelised, with no peeling or chopping to worry about on Christmas morning!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 20,
+      "cook": 25,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "prepLabel": "20 mins",
+      "cookLabel": "20–25 mins",
+      "totalLabel": "45 mins",
       "facts": [
         [
           "Main ingredient",
@@ -1515,12 +1515,12 @@ window.ALC_DATA = {
       "intro": [
         "Boursin, Leek & Cauliflower Cheese is a lovely way to make something delicious from everyday ingredients, without making things complicated."
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 15,
+      "cook": 40,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "prepLabel": "15 mins",
+      "cookLabel": "40 mins",
+      "totalLabel": "55 mins",
       "facts": [
         [
           "Main ingredient",
@@ -1641,13 +1641,13 @@ window.ALC_DATA = {
       "intro": [
         "Soft, fluffy buns filled with orange, cinnamon and ginger butter and topped with orange cream cheese frosting These were an 11/10 and it took every ounce of self-control not to eat all 12!"
       ],
-      "prep": 0,
-      "cook": 180,
+      "prep": 165,
+      "cook": 35,
       "serves": 12,
-      "prepLabel": "–",
+      "prepLabel": "45 mins + about 2 hrs proving",
       "servesUnit": "buns",
-      "cookLabel": "About 2–3 hrs incl. proving (estimated)",
-      "totalLabel": "About 2–3 hrs incl. proving (estimated)",
+      "cookLabel": "30–35 mins",
+      "totalLabel": "About 3 hrs 20 mins",
       "facts": [
         [
           "Main ingredient",
@@ -1854,13 +1854,13 @@ window.ALC_DATA = {
       "intro": [
         "Christmas picky bits just keep getting BETTER! If you’re a mince pie lover, you are going to love these adorable little mince pie wreaths!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 15,
+      "cook": 20,
       "serves": 9,
-      "prepLabel": "–",
+      "prepLabel": "15 mins",
       "servesUnit": "wreaths",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "15–20 mins",
+      "totalLabel": "35 mins",
       "facts": [
         [
           "Main ingredient",
@@ -1955,13 +1955,13 @@ window.ALC_DATA = {
       "intro": [
         "I’ve shared plenty of savoury Christmas picky bits, but let’s be honest, it’s not Christmas without something sweet! And I think I’ve earned myself some serious mum points with these! If you make ONE sweet treat this festive season, please let it be these adorable Rudolph Chocolate Crispy Squares!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 140,
+      "cook": 5,
       "serves": 8,
-      "prepLabel": "–",
+      "prepLabel": "20 mins + 2 hrs chilling",
       "servesUnit": "squares",
-      "cookLabel": "About 30–45 mins + chilling/setting (estimated)",
-      "totalLabel": "About 30–45 mins + chilling/setting (estimated)",
+      "cookLabel": "5 mins",
+      "totalLabel": "About 2 hrs 25 mins",
       "facts": [
         [
           "Main ingredient",
@@ -2090,13 +2090,13 @@ window.ALC_DATA = {
       "intro": [
         "You really can’t go wrong with bacon, cheese and puff pastry, can you?! These are so easy to make, absolutely delicious and perfect for popping into lunchboxes or serving as an after school snack!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 15,
+      "cook": 25,
       "serves": 6,
-      "prepLabel": "–",
+      "prepLabel": "15 mins",
       "servesUnit": "pastries",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "25 mins",
+      "totalLabel": "40 mins",
       "facts": [
         [
           "Main ingredient",
@@ -2204,12 +2204,12 @@ window.ALC_DATA = {
       "intro": [
         "Pigs in blankets meets Camembert… the Christmas collaboration you never knew you needed! If you make ONE thing for your Christmas picky bits this year please let it be THIS!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 10,
+      "cook": 20,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "prepLabel": "10 mins",
+      "cookLabel": "20 mins",
+      "totalLabel": "30 mins",
       "facts": [
         [
           "Main ingredient",
@@ -2301,13 +2301,13 @@ window.ALC_DATA = {
       "intro": [
         "It’s time to STEP INTO CHRISTMAS! If you make ONE thing this festive season, please let it be these pigs in blankets swirls! I shared these last Christmas and you absolutely LOVED them so of course I had to bring them back!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 30,
+      "cook": 30,
       "serves": 10,
-      "prepLabel": "–",
+      "prepLabel": "15 mins + 15 mins chilling",
       "servesUnit": "swirls",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "25–30 mins",
+      "totalLabel": "About 1 hr",
       "facts": [
         [
           "Main ingredient",
@@ -2398,13 +2398,13 @@ window.ALC_DATA = {
       "intro": [
         "These Pizza Bombs have been so highly requested when I shared them on my story last week! They are so easy to make and such a fun alternative to your usual pizza! Little pockets of cheesy pizza goodness that are perfect for popping into lunchboxes You can switch up the fillings depending on what your little ones like, they’re delicious hot or cold AND they’re another brilliant one to batch make and keep in the freeze."
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 20,
+      "cook": 25,
       "serves": 10,
-      "prepLabel": "–",
+      "prepLabel": "20 mins",
       "servesUnit": "bombs",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "20–25 mins",
+      "totalLabel": "45 mins",
       "facts": [
         [
           "Main ingredient",
@@ -2522,13 +2522,13 @@ window.ALC_DATA = {
       "intro": [
         "These Rice Krispie Squares are SUCH a nostalgic treat and I could quite happily sit and eat the entire batch They’re ridiculously easy to make, you only need 4 ingredients and they’re perfect for popping into lunchboxes! Plus, they’re another brilliant one to batch make and keep in the freezer"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 70,
+      "cook": 5,
       "serves": 18,
-      "prepLabel": "–",
+      "prepLabel": "10 mins + 1 hr setting",
       "servesUnit": "squares",
-      "cookLabel": "About 30–45 mins + chilling/setting (estimated)",
-      "totalLabel": "About 30–45 mins + chilling/setting (estimated)",
+      "cookLabel": "5 mins",
+      "totalLabel": "About 1 hr 15 mins",
       "facts": [
         [
           "Main ingredient",
@@ -2631,13 +2631,13 @@ window.ALC_DATA = {
       "intro": [
         "And this week we’re taking on the iconic Greggs Chicken Bake! The Greggs version costs £2.20, whereas mine worked out at just £1 each! That’s a saving of £1.20 PER bake, and mine were actually bigger and packed with a lot more chicken."
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 50,
+      "cook": 40,
       "serves": 8,
-      "prepLabel": "–",
+      "prepLabel": "20 mins + 30 mins cooling",
       "servesUnit": "bakes",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "40 mins",
+      "totalLabel": "About 1 hr 30 mins",
       "facts": [
         [
           "Main ingredient",
@@ -2768,12 +2768,12 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 300,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "4–5 hrs on LOW (plus defrosting)",
-      "totalLabel": "4–5 hrs on LOW (plus defrosting)",
+      "prepLabel": "15 mins",
+      "cookLabel": "4–5 hrs on LOW",
+      "totalLabel": "About 4¼–5¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -2917,12 +2917,12 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with crusty rolls, mashed potatoes or vegetables."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 480,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "7–8 hrs on LOW (plus defrosting)",
-      "totalLabel": "7–8 hrs on LOW (plus defrosting)",
+      "prepLabel": "15 mins",
+      "cookLabel": "7–8 hrs on LOW",
+      "totalLabel": "About 7¼–8¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -3077,12 +3077,12 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve stirred through pasta with extra Parmesan if you like."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 300,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "4–5 hrs on LOW (plus defrosting)",
-      "totalLabel": "4–5 hrs on LOW (plus defrosting)",
+      "prepLabel": "15 mins",
+      "cookLabel": "4–5 hrs on LOW",
+      "totalLabel": "About 4¼–5¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -3209,13 +3209,13 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with mash and vegetables."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 420,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "15 mins",
       "servesLabel": "4–6",
-      "cookLabel": "6–7 hrs on LOW (plus defrosting)",
-      "totalLabel": "6–7 hrs on LOW (plus defrosting)",
+      "cookLabel": "6–7 hrs on LOW",
+      "totalLabel": "About 6¼–7¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -3388,12 +3388,12 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with pasta or mashed potatoes."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 300,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "4–5 hrs on LOW (plus defrosting)",
-      "totalLabel": "4–5 hrs on LOW (plus defrosting)",
+      "prepLabel": "15 mins",
+      "cookLabel": "4–5 hrs on LOW",
+      "totalLabel": "About 4¼–5¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -3548,12 +3548,12 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice, spring onions and sesame seeds."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 300,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "4–5 hrs on LOW (plus defrosting)",
-      "totalLabel": "4–5 hrs on LOW (plus defrosting)",
+      "prepLabel": "15 mins",
+      "cookLabel": "4–5 hrs on LOW",
+      "totalLabel": "About 4¼–5¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -3718,12 +3718,12 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve in tortilla wraps with coriander, sour cream and grated cheese."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 300,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "4–5 hrs on LOW (plus defrosting)",
-      "totalLabel": "4–5 hrs on LOW (plus defrosting)",
+      "prepLabel": "15 mins",
+      "cookLabel": "4–5 hrs on LOW",
+      "totalLabel": "About 4¼–5¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -3892,13 +3892,13 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve in brioche buns with chips and coleslaw."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 600,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "15 mins",
       "servesLabel": "4–6",
-      "cookLabel": "8–10 hrs on LOW (plus defrosting)",
-      "totalLabel": "8–10 hrs on LOW (plus defrosting)",
+      "cookLabel": "8–10 hrs on LOW",
+      "totalLabel": "About 8¼–10¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -4048,12 +4048,12 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice and naan bread, with coriander and lime if you like."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 300,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "4–5 hrs on LOW (plus defrosting)",
-      "totalLabel": "4–5 hrs on LOW (plus defrosting)",
+      "prepLabel": "15 mins",
+      "cookLabel": "4–5 hrs on LOW",
+      "totalLabel": "About 4¼–5¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -4248,12 +4248,12 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with pasta and grated Parmesan."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 480,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "7–8 hrs on LOW (plus defrosting)",
-      "totalLabel": "7–8 hrs on LOW (plus defrosting)",
+      "prepLabel": "15 mins",
+      "cookLabel": "7–8 hrs on LOW",
+      "totalLabel": "About 7¼–8¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -4397,12 +4397,12 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with pasta, rice or mashed potatoes and Parmesan."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 300,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "4–5 hrs on LOW (plus defrosting)",
-      "totalLabel": "4–5 hrs on LOW (plus defrosting)",
+      "prepLabel": "15 mins",
+      "cookLabel": "4–5 hrs on LOW",
+      "totalLabel": "About 4¼–5¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -4546,12 +4546,12 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice or noodles, sesame seeds and spring onions."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 300,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "4–5 hrs on LOW (plus defrosting)",
-      "totalLabel": "4–5 hrs on LOW (plus defrosting)",
+      "prepLabel": "15 mins",
+      "cookLabel": "4–5 hrs on LOW",
+      "totalLabel": "About 4¼–5¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -4700,12 +4700,12 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice or crusty bread and fresh parsley."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 420,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "6–7 hrs on LOW (plus defrosting)",
-      "totalLabel": "6–7 hrs on LOW (plus defrosting)",
+      "prepLabel": "15 mins",
+      "cookLabel": "6–7 hrs on LOW",
+      "totalLabel": "About 6¼–7¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -4859,12 +4859,12 @@ window.ALC_DATA = {
       "intro": [
         "I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with mashed potatoes, roast potatoes or crusty bread and parsley."
       ],
-      "prep": 0,
+      "prep": 15,
       "cook": 420,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "6–7 hrs on LOW (plus defrosting)",
-      "totalLabel": "6–7 hrs on LOW (plus defrosting)",
+      "prepLabel": "15 mins",
+      "cookLabel": "6–7 hrs on LOW",
+      "totalLabel": "About 6¼–7¼ hrs (plus defrosting)",
       "facts": [
         [
           "Main ingredient",
@@ -5007,13 +5007,13 @@ window.ALC_DATA = {
       "intro": [
         "These chicken poppers are so easy and you only need 4 ingredients! They’re perfect for popping into lunchboxes, and another really easy one to batch make and keep in the freezer"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 15,
+      "cook": 12,
       "serves": 17,
-      "prepLabel": "–",
+      "prepLabel": "15 mins",
       "servesUnit": "poppers",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "10–12 mins",
+      "totalLabel": "About 30 mins",
       "facts": [
         [
           "Main ingredient",
@@ -5104,13 +5104,13 @@ window.ALC_DATA = {
       "intro": [
         "Soup season is officially here and this one is up there with my absolute favourites! It’s ridiculously easy, full of flavour and just feels good for the soul!"
       ],
-      "prep": 0,
+      "prep": 10,
       "cook": 45,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "10 mins",
       "servesLabel": "4–6",
-      "cookLabel": "About 35–45 mins (estimated)",
-      "totalLabel": "About 35–45 mins (estimated)",
+      "cookLabel": "45 mins",
+      "totalLabel": "55 mins",
       "facts": [
         [
           "Main ingredient",
@@ -5247,13 +5247,13 @@ window.ALC_DATA = {
       "intro": [
         "When I say this takes about 5 minutes to throw together, I’m not exaggerating. I personally like to brown the beef first but you can skip that step and make it even easier! And here I am showing you 3 different ways to serve it - with mash & veg, as mini pot pies or piled into a warm ciabatta roll"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 15,
+      "cook": 480,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "15 mins",
       "servesLabel": "4–6",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "About 8 hrs on LOW (or 4–5 hrs on HIGH)",
+      "totalLabel": "About 8¼ hrs",
       "facts": [
         [
           "Main ingredient",
@@ -5371,13 +5371,13 @@ window.ALC_DATA = {
       "intro": [
         "Staying in is officially the new going out (especially when the food is this good hehe) I made this beef short rib ragu for our girls weekend away and it was UNREAL. The beef literally melts in your mouth!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 20,
+      "cook": 270,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "20 mins",
       "servesLabel": "4–6",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "About 4½ hrs",
+      "totalLabel": "About 4¾ hrs",
       "facts": [
         [
           "Main ingredient",
@@ -5524,13 +5524,13 @@ window.ALC_DATA = {
       "intro": [
         "These have to be one of the easiest recipes yet and the kids were BUZZING with them because they are bagel obsessed! They’re so simple to make and perfect for popping in the freezer ready for lunchboxes."
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 15,
+      "cook": 20,
       "serves": 8,
-      "prepLabel": "–",
+      "prepLabel": "15 mins",
       "servesUnit": "bagels",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "20 mins",
+      "totalLabel": "35 mins",
       "facts": [
         [
           "Main ingredient",
@@ -5631,13 +5631,13 @@ window.ALC_DATA = {
       "intro": [
         "I got my hands on the viral Custard Cream Spread and I have created something VERY special with it I’m absolutely LOVING getting more creative with my recipes at the minute. I definitely feel like I’m getting braver with what I make and these might just be one of my favourites yet!"
       ],
-      "prep": 0,
-      "cook": 180,
+      "prep": 150,
+      "cook": 35,
       "serves": 12,
-      "prepLabel": "–",
+      "prepLabel": "45 mins + about 1½–2 hrs rising",
       "servesUnit": "buns",
-      "cookLabel": "About 2–3 hrs incl. proving (estimated)",
-      "totalLabel": "About 2–3 hrs incl. proving (estimated)",
+      "cookLabel": "30–35 mins",
+      "totalLabel": "About 3 hrs",
       "facts": [
         [
           "Main ingredient",
@@ -5831,13 +5831,13 @@ window.ALC_DATA = {
       "intro": [
         "I can’t quite believe we’re already on EPISODE 10! These no-bake jammy oat bars are probably one of the easiest recipes we’ve made so far - just 5 ingredients, no baking and perfect for making ahead for lunchboxes!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 250,
+      "cook": 0,
       "serves": 8,
-      "prepLabel": "–",
+      "prepLabel": "10 mins + 4 hrs chilling",
       "servesUnit": "bars",
-      "cookLabel": "About 30–45 mins + chilling/setting (estimated)",
-      "totalLabel": "About 30–45 mins + chilling/setting (estimated)",
+      "cookLabel": "No bake",
+      "totalLabel": "About 4 hrs 10 mins",
       "facts": [
         [
           "Main ingredient",
@@ -5942,12 +5942,12 @@ window.ALC_DATA = {
       "intro": [
         "Cottage pie is definitely one of our family favourites but this time I turned it into crispy loaded potato boats to make it a bit more fun for the kids! I also had leftover meat so I’ve got a dinner in the freezer ready for a night when I cannot be bothered"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 15,
+      "cook": 80,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "prepLabel": "15 mins",
+      "cookLabel": "About 1 hr 20 mins (incl. baking the potatoes)",
+      "totalLabel": "1 hr 35 mins",
       "facts": [
         [
           "Main ingredient",
@@ -6094,13 +6094,13 @@ window.ALC_DATA = {
       "intro": [
         "Soup season is officially here and we’re starting with an absolute classic This is one of those recipes that makes you wonder why you ever bought tomato soup because it’s so easy to make, tastes absolutely delicious and paired with a crispy cheese toastie… perfection"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 10,
+      "cook": 35,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "10 mins",
       "servesLabel": "4–6",
-      "cookLabel": "About 35–45 mins (estimated)",
-      "totalLabel": "About 35–45 mins (estimated)",
+      "cookLabel": "35 mins",
+      "totalLabel": "45 mins",
       "facts": [
         [
           "Main ingredient",
@@ -6230,12 +6230,12 @@ window.ALC_DATA = {
       "intro": [
         "You know those recipes you make once and instantly know they’re going to become a family favourite? Well, this chicken & bacon gravy plait is definitely one of those! Crispy golden puff pastry filled with chicken, bacon, veggies and the most delicious thick gravy… to say this is to die for is an understatement"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 20,
+      "cook": 50,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "prepLabel": "20 mins",
+      "cookLabel": "50 mins (incl. 5 mins resting)",
+      "totalLabel": "1 hr 10 mins",
       "facts": [
         [
           "Main ingredient",
@@ -6360,13 +6360,13 @@ window.ALC_DATA = {
       "intro": [
         "You know those recipes you make on repeat, everyone enjoys and you KNOW you can rely on when you’re stuck on what to make for dinner? Well, this sausage casserole is definitely one of ours! It’s perfect now the weather’s getting a little colder & we’re heading into the autumn."
       ],
-      "prep": 0,
+      "prep": 10,
       "cook": 45,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "10 mins",
       "servesLabel": "4–6",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "45 mins",
+      "totalLabel": "55 mins",
       "facts": [
         [
           "Main ingredient",
@@ -6524,13 +6524,13 @@ window.ALC_DATA = {
       "intro": [
         "M&S Gingerbread & White Chocolate Cookies… but homemade If you love the M&S ones, you NEED to try making these at home. Soft and chewy in the middle, packed with white chocolate, little chunks of fudge and that perfect gingerbread flavour"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 80,
+      "cook": 12,
       "serves": 10,
-      "prepLabel": "–",
+      "prepLabel": "20 mins + 1 hr chilling",
       "servesUnit": "cookies",
-      "cookLabel": "About 30–45 mins + chilling/setting (estimated)",
-      "totalLabel": "About 30–45 mins + chilling/setting (estimated)",
+      "cookLabel": "10–12 mins",
+      "totalLabel": "About 1 hr 30 mins",
       "facts": [
         [
           "Main ingredient",
@@ -6666,12 +6666,12 @@ window.ALC_DATA = {
       "intro": [
         "This focaccia is one of the easiest breads to make. It’s delicious dipped in olive oil & balsamic vinegar, with soups, made into a sandwich or just eaten straight away (which is what mostly happens in our house )."
       ],
-      "prep": 0,
-      "cook": 180,
+      "prep": 195,
+      "cook": 25,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 2–3 hrs incl. proving (estimated)",
-      "totalLabel": "About 2–3 hrs incl. proving (estimated)",
+      "prepLabel": "15 mins + about 3 hrs resting & proving",
+      "cookLabel": "20–25 mins",
+      "totalLabel": "About 3 hrs 40 mins",
       "facts": [
         [
           "Main ingredient",
@@ -6798,13 +6798,13 @@ window.ALC_DATA = {
       "intro": [
         "Today we’re making homemade baked chicken nuggets and these are so simple but so good! Crispy on the outside, juicy in the middle and no frying needed Make a big batch and pop some in the freezer for another day!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 20,
+      "cook": 14,
       "serves": 18,
-      "prepLabel": "–",
+      "prepLabel": "20 mins",
       "servesUnit": "nuggets",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "12–14 mins",
+      "totalLabel": "About 35 mins",
       "facts": [
         [
           "Main ingredient",
@@ -6918,13 +6918,13 @@ window.ALC_DATA = {
       "intro": [
         "Today we’re making these easy lemon & blueberry mini muffins! They’re soft, fluffy, freezer-friendly and don’t contain any refined sugar!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 30,
+      "cook": 15,
       "serves": 24,
-      "prepLabel": "–",
+      "prepLabel": "15 mins + 15 mins resting",
       "servesUnit": "mini muffins",
-      "cookLabel": "About 30–45 mins + chilling/setting (estimated)",
-      "totalLabel": "About 30–45 mins + chilling/setting (estimated)",
+      "cookLabel": "15 mins",
+      "totalLabel": "45 mins",
       "facts": [
         [
           "Main ingredient",
@@ -7063,13 +7063,13 @@ window.ALC_DATA = {
       "intro": [
         "Today we’re making our own honey glazed ham and this one is SUCH a good little money-saving hack because have you SEEN the price of those little packets of ham lately?! It’s so easy to make, tastes delicious and you get loads from one joint! My kids love it in sandwiches or just sliced up on the side of their lunch to pick at"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 10,
+      "cook": 60,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "10 mins",
       "servesLabel": "4–6",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "About 1 hr (for a 1kg joint)",
+      "totalLabel": "About 1 hr 10 mins + cooling",
       "facts": [
         [
           "Main ingredient",
@@ -7204,13 +7204,13 @@ window.ALC_DATA = {
       "intro": [
         "Today we’re making these so easy 2 ingredient pretzel bites and I couldn’t decide between sweet or savoury… so ofc I made both The kids absolutely LOVED both!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 20,
+      "cook": 20,
       "serves": 40,
-      "prepLabel": "–",
+      "prepLabel": "20 mins",
       "servesUnit": "bites",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "15–20 mins",
+      "totalLabel": "40 mins",
       "facts": [
         [
           "Main ingredient",
@@ -7336,13 +7336,13 @@ window.ALC_DATA = {
       "intro": [
         "An easy, creamy, cheesy dinner all made in one pan This was our new dinner of the week and while it wasn’t a 10/10 all round Adalie absolutely loved it and Colby still ate some, so I’m taking that as a win!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 5,
+      "cook": 30,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "5 mins",
       "servesLabel": "4–6",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "30 mins",
+      "totalLabel": "35 mins",
       "facts": [
         [
           "Main ingredient",
@@ -7480,13 +7480,13 @@ window.ALC_DATA = {
       "intro": [
         "Next up are these easy homemade sausage rolls with some sneaky veggies thrown in They’ve got grated carrot and courgette mixed straight into the sausage meat and they’re perfect for lunchboxes, snacks and batch making for the freezer"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 20,
+      "cook": 20,
       "serves": 18,
-      "prepLabel": "–",
+      "prepLabel": "20 mins",
       "servesUnit": "rolls",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "20 mins",
+      "totalLabel": "40 mins",
       "facts": [
         [
           "Main ingredient",
@@ -7585,13 +7585,13 @@ window.ALC_DATA = {
       "intro": [
         "Next up are these 3 ingredient mini shortbread biscuits I added some hundreds & thousands to ours too because apparently sprinkles make everything better They’re completely optional though! Plus they freeze really well, so they’re perfect for making a batch and popping into lunchboxes whenever you need them"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 15,
+      "cook": 20,
       "serves": 24,
-      "prepLabel": "–",
+      "prepLabel": "15 mins",
       "servesUnit": "biscuits",
-      "cookLabel": "About 30–45 mins + chilling/setting (estimated)",
-      "totalLabel": "About 30–45 mins + chilling/setting (estimated)",
+      "cookLabel": "15–20 mins",
+      "totalLabel": "35 mins",
       "facts": [
         [
           "Main ingredient",
@@ -7691,13 +7691,13 @@ window.ALC_DATA = {
       "intro": [
         "Next up are our go-to soft & fluffy homemade lunchbox rolls I’ve been making these forever and they’re perfect for sandwiches, snacks and batch making for the freezer This recipe makes 8 larger rolls, but you can make 10 smaller ones if you prefer!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 80,
+      "cook": 18,
       "serves": 8,
-      "prepLabel": "–",
+      "prepLabel": "20 mins + 1 hr proving",
       "servesUnit": "rolls",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "15–18 mins",
+      "totalLabel": "About 1 hr 40 mins",
       "facts": [
         [
           "Main ingredient",
@@ -7818,13 +7818,13 @@ window.ALC_DATA = {
       "intro": [
         "Next up are these super cute Mini Pancake Bites They’re soft, fluffy, perfect for little lunchboxes and so easy to batch make for the freezer This recipe made me around 35 mini pancakes, so plenty to get ahead for those busy school mornings!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 10,
+      "cook": 20,
       "serves": 30,
-      "prepLabel": "–",
+      "prepLabel": "10 mins",
       "servesUnit": "bites",
-      "cookLabel": "About 30–45 mins + chilling/setting (estimated)",
-      "totalLabel": "About 30–45 mins + chilling/setting (estimated)",
+      "cookLabel": "20 mins (in batches)",
+      "totalLabel": "30 mins",
       "facts": [
         [
           "Main ingredient",
@@ -7933,13 +7933,13 @@ window.ALC_DATA = {
       "intro": [
         "First up are these Mini Pizza Croissants. They’re so easy to make, perfect for batch cooking and can be frozen once cooled, ready to grab out whenever you need something for the lunchboxes"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 15,
+      "cook": 20,
       "serves": 12,
-      "prepLabel": "–",
+      "prepLabel": "15 mins",
       "servesUnit": "croissants",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "18–20 mins",
+      "totalLabel": "35 mins",
       "facts": [
         [
           "Main ingredient",
@@ -8039,13 +8039,13 @@ window.ALC_DATA = {
       "intro": [
         "20 minutes, one pan, minimal mess & minimal clean up… exactly my kind of dinner Creamy, packed with flavour and on the table in 20 minutes!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 5,
+      "cook": 20,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "5 mins",
       "servesLabel": "4–6",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "20 mins",
+      "totalLabel": "25 mins",
       "facts": [
         [
           "Main ingredient",
@@ -8179,13 +8179,13 @@ window.ALC_DATA = {
       "intro": [
         "This tastes WAY too good for the little effort it took… It’s all made in one pan, on the table in less than 30 minutes and it goes without saying… it’s tasty!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 5,
+      "cook": 20,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "5 mins",
       "servesLabel": "4–6",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "20 mins",
+      "totalLabel": "25 mins",
       "facts": [
         [
           "Main ingredient",
@@ -8324,13 +8324,13 @@ window.ALC_DATA = {
       "intro": [
         "Homemade Biscoff Cinnamon Rolls Think pillowy-soft dough, a gooey Biscoff filling, creamy Biscoff frosting and plenty of crushed Lotus biscuits on top. Honestly, if you’re a Biscoff lover, you NEED to make these (and don’t be put off by the amount of ingredients)."
       ],
-      "prep": 0,
-      "cook": 180,
+      "prep": 150,
+      "cook": 35,
       "serves": 12,
-      "prepLabel": "–",
+      "prepLabel": "45 mins + about 1¾–2 hrs rising",
       "servesUnit": "rolls",
-      "cookLabel": "About 2–3 hrs incl. proving (estimated)",
-      "totalLabel": "About 2–3 hrs incl. proving (estimated)",
+      "cookLabel": "30–35 mins",
+      "totalLabel": "About 3 hrs",
       "facts": [
         [
           "Main ingredient",
@@ -8531,12 +8531,12 @@ window.ALC_DATA = {
       "intro": [
         "These homemade fish fingers are so crispy on the outside, flaky in the middle and so much tastier than shop bought. They’re surprisingly easy to make and are a great way to use up the ends of a loaf by turning them into homemade breadcrumbs (although shop bought breadcrumbs work just as well!). Perfect for an easy family dinner and freezer-friendly too!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 20,
+      "cook": 15,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "prepLabel": "20 mins",
+      "cookLabel": "12–15 mins",
+      "totalLabel": "35 mins",
       "facts": [
         [
           "Main ingredient",
@@ -8642,12 +8642,12 @@ window.ALC_DATA = {
       "intro": [
         "This Mango Chicken tastes like summer on a plate. It’s so simple to make, perfect for the whole family and served with the freshest mango salsa and fluffy bone broth rice."
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 45,
+      "cook": 15,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "prepLabel": "15 mins + 30 mins marinating",
+      "cookLabel": "12–15 mins",
+      "totalLabel": "About 1 hr",
       "facts": [
         [
           "Main ingredient",
@@ -8827,12 +8827,12 @@ window.ALC_DATA = {
       "intro": [
         "These Harissa Chicken Smashed Tacos are crispy, packed with flavour and so easy to make. They’re high in protein, full of fresh crunchy salad and finished with the most delicious lemon, garlic & mint yoghurt. Perfect for meal prep too! Make the chicken mixture ahead of time, then simply spread it onto your wraps and cook when you’re ready to eat."
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 10,
+      "cook": 15,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "prepLabel": "10 mins",
+      "cookLabel": "15 mins",
+      "totalLabel": "25 mins",
       "facts": [
         [
           "Main ingredient",
@@ -9023,13 +9023,13 @@ window.ALC_DATA = {
       "intro": [
         "Five easy homemade marinades to coat chicken before a barbecue, all freezer-friendly so you can make them ahead, freeze, then defrost in the fridge the night before. Each marinade is enough for approximately 1kg of chicken, or whatever meat you choose."
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 10,
+      "cook": 25,
       "serves": 5,
-      "prepLabel": "–",
+      "prepLabel": "10 mins + marinating",
       "servesUnit": "marinades",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "About 25 mins (depends on the cut)",
+      "totalLabel": "35 mins + marinating",
       "facts": [
         [
           "Main ingredient",
@@ -9321,13 +9321,13 @@ window.ALC_DATA = {
       "intro": [
         "I think these may have just become my new favourite lunchbox bake! They’re so soft, fluffy and squishy, made with simple ingredients and a little less sugar than a traditional sponge. I made half plain because my eldest prefers them that way, and added chocolate chips to the other half. They freeze really well too so they’re perfect for getting ahead!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 20,
+      "cook": 22,
       "serves": 14,
-      "prepLabel": "–",
+      "prepLabel": "20 mins",
       "servesUnit": "mini cakes",
-      "cookLabel": "About 30–45 mins + chilling/setting (estimated)",
-      "totalLabel": "About 30–45 mins + chilling/setting (estimated)",
+      "cookLabel": "18–22 mins",
+      "totalLabel": "About 45 mins",
       "facts": [
         [
           "Main ingredient",
@@ -9450,13 +9450,13 @@ window.ALC_DATA = {
       "intro": [
         "This is perfect for a quick, easy midweek dinner!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 5,
+      "cook": 25,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "5 mins",
       "servesLabel": "4–6",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "25 mins",
+      "totalLabel": "30 mins",
       "facts": [
         [
           "Main ingredient",
@@ -9619,12 +9619,12 @@ window.ALC_DATA = {
       "intro": [
         "I think dauphinoise potatoes are one of those dishes that people assume are really difficult to make… but honestly they’re so simple and make any meal feel that little bit more special. Creamy, cheesy, garlicky layers of potato with a golden bubbling topping Perfect alongside a roast dinner, steak or even just because you fancy it!"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 20,
+      "cook": 55,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "prepLabel": "20 mins",
+      "cookLabel": "45 mins + 10 mins standing",
+      "totalLabel": "About 1 hr 15 mins",
       "facts": [
         [
           "Main ingredient",
@@ -9757,13 +9757,13 @@ window.ALC_DATA = {
       "intro": [
         "Soft Cinnamon Rolls… wow! My hubbys FAVE!"
       ],
-      "prep": 0,
-      "cook": 180,
+      "prep": 150,
+      "cook": 35,
       "serves": 12,
-      "prepLabel": "–",
+      "prepLabel": "45 mins + about 1½–2 hrs rising",
       "servesUnit": "rolls",
-      "cookLabel": "About 2–3 hrs incl. proving (estimated)",
-      "totalLabel": "About 2–3 hrs incl. proving (estimated)",
+      "cookLabel": "30–35 mins",
+      "totalLabel": "About 3 hrs",
       "facts": [
         [
           "Main ingredient",
@@ -9955,13 +9955,13 @@ window.ALC_DATA = {
       "intro": [
         "Is there anything better than a one pan dinner?"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 5,
+      "cook": 30,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "5 mins",
       "servesLabel": "4–6",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "30 mins (incl. 5 mins resting)",
+      "totalLabel": "35 mins",
       "facts": [
         [
           "Main ingredient",
@@ -10100,12 +10100,12 @@ window.ALC_DATA = {
       "intro": [
         "One of those dinners that everyone gets excited about!"
       ],
-      "prep": 0,
-      "cook": 20,
+      "prep": 5,
+      "cook": 15,
       "serves": 4,
-      "prepLabel": "–",
-      "cookLabel": "About 20 mins (estimated)",
-      "totalLabel": "About 20 mins (estimated)",
+      "prepLabel": "5 mins",
+      "cookLabel": "15 mins",
+      "totalLabel": "20 mins",
       "facts": [
         [
           "Main ingredient",
@@ -10237,13 +10237,13 @@ window.ALC_DATA = {
       "intro": [
         "The fact Colby actually eats these when his list of approved sweet treats is VERY limited makes this feel like a huge parenting win ngl Perfect for making with the kids too because they’re so easy and no baking required"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 140,
+      "cook": 15,
       "serves": 12,
-      "prepLabel": "–",
+      "prepLabel": "20 mins + 2 hrs chilling",
       "servesUnit": "squares",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "15 mins",
+      "totalLabel": "About 2 hrs 35 mins",
       "facts": [
         [
           "Main ingredient",
@@ -10396,13 +10396,13 @@ window.ALC_DATA = {
       "intro": [
         "Healthy 2 Ingredient Mini Pizzas The snack I make when the kids are hungry again… 10 minutes after eating These mini pizzas are one of my favourite freezer staples because they’re so easy, actually filling and the kids love them. Perfect for lunchboxes, after school snacks or quick picky lunches during chaotic weeks"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 15,
+      "cook": 20,
       "serves": 12,
-      "prepLabel": "–",
+      "prepLabel": "15 mins",
       "servesUnit": "pizzas",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "20 mins",
+      "totalLabel": "35 mins",
       "facts": [
         [
           "Main ingredient",
@@ -10503,13 +10503,13 @@ window.ALC_DATA = {
       "intro": [
         "One of those dinners that looks like you’ve made loads of effort when actually it’s all done in one pan and takes hardly any effort"
       ],
-      "prep": 0,
+      "prep": 5,
       "cook": 20,
       "serves": 4,
-      "prepLabel": "–",
+      "prepLabel": "5 mins",
       "servesLabel": "4–6",
-      "cookLabel": "About 20 mins (estimated)",
-      "totalLabel": "About 20 mins (estimated)",
+      "cookLabel": "20 mins",
+      "totalLabel": "25 mins",
       "facts": [
         [
           "Main ingredient",
@@ -10628,13 +10628,13 @@ window.ALC_DATA = {
       "intro": [
         "(Better Than) Greggs Steak Bakes"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 25,
+      "cook": 160,
       "serves": 8,
-      "prepLabel": "–",
+      "prepLabel": "25 mins + cooling",
       "servesUnit": "bakes",
-      "cookLabel": "About 30–45 mins (estimated)",
-      "totalLabel": "About 30–45 mins (estimated)",
+      "cookLabel": "About 2 hrs 40 mins",
+      "totalLabel": "About 3 hrs + cooling",
       "facts": [
         [
           "Main ingredient",
@@ -10761,13 +10761,13 @@ window.ALC_DATA = {
       "intro": [
         "The only School Cake recipe you’ll ever need! The taste of pure nostalgia… if you know, you KNOW"
       ],
-      "prep": 0,
-      "cook": 45,
+      "prep": 20,
+      "cook": 40,
       "serves": 15,
-      "prepLabel": "–",
+      "prepLabel": "20 mins + icing once cool",
       "servesUnit": "slices",
-      "cookLabel": "About 30–45 mins + chilling/setting (estimated)",
-      "totalLabel": "About 30–45 mins + chilling/setting (estimated)",
+      "cookLabel": "35–40 mins",
+      "totalLabel": "About 1 hr + cooling",
       "facts": [
         [
           "Main ingredient",

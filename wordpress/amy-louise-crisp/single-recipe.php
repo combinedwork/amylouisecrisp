@@ -31,7 +31,7 @@ $intro = $r && $r['intro'] ? $r['intro'] : ( $r && $r['summary'] ? array( $r['su
         <h2>Recipe: <?php the_title(); ?></h2>
         <?php if ( $r['image'] ) : ?><img src="<?php echo esc_url( $r['image'] ); ?>" alt="<?php the_title_attribute(); ?>" style="max-width:520px;border-radius:10px"><?php endif; ?>
         <p><?php echo esc_html( $r['summary'] ); ?></p>
-        <p>Prep <?php echo esc_html( $r['prep'] . ' mins' ); ?> · Cook <?php echo esc_html( $r['cookLabel'] ? $r['cookLabel'] : $r['cook'] . ' mins' ); ?> · <?php echo esc_html( $r['servesUnit'] ? 'Makes ' . ( $r['servesLabel'] ? $r['servesLabel'] : $r['serves'] ) . ' ' . $r['servesUnit'] : 'Serves ' . ( $r['servesLabel'] ? $r['servesLabel'] : $r['serves'] ) ); ?></p>
+        <p>Prep <?php echo esc_html( $r['prepLabel'] ? $r['prepLabel'] : $r['prep'] . ' mins' ); ?> · Cook <?php echo esc_html( $r['cookLabel'] ? $r['cookLabel'] : $r['cook'] . ' mins' ); ?> · <?php echo esc_html( $r['servesUnit'] ? 'Makes ' . ( $r['servesLabel'] ? $r['servesLabel'] : $r['serves'] ) . ' ' . $r['servesUnit'] : 'Serves ' . ( $r['servesLabel'] ? $r['servesLabel'] : $r['serves'] ) ); ?></p>
         <h3>Ingredients</h3>
         <?php foreach ( $r['ingredients'] as $g ) : ?>
           <?php if ( $g['group'] ) : ?><h4><?php echo esc_html( $g['group'] ); ?></h4><?php endif; ?>

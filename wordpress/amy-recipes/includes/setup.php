@@ -207,3 +207,25 @@ add_action( 'init', function () {
 		}
 	}
 }, 25 );
+
+/**
+ * Dec 2026: realistic prep times for the handover recipes (they were added with prep "–").
+ * Updated once, and only on recipes whose prep time hasn't been changed in the dashboard since.
+ */
+add_action( 'init', function () {
+	if ( get_option( 'alc_times_r5' ) || ! get_option( 'alc_seeded' ) || ! function_exists( 'alc_starter_recipes' ) ) {
+		return;
+	}
+	update_option( 'alc_times_r5', 1, true );
+	foreach ( alc_starter_recipes() as $r ) {
+		$post = get_page_by_path( $r['slug'], OBJECT, 'recipe' );
+		if ( ! $post || '–' !== get_post_meta( $post->ID, 'alc_prep_label', true ) ) {
+			continue;
+		}
+		foreach ( array( 'alc_prep', 'alc_cook', 'alc_prep_label', 'alc_cook_label', 'alc_total_label' ) as $k ) {
+			if ( isset( $r['meta'][ $k ] ) ) {
+				update_post_meta( $post->ID, $k, $r['meta'][ $k ] );
+			}
+		}
+	}
+}, 26 );
