@@ -741,7 +741,7 @@ Tip: Spread in a single layer.',
 			'title' => 'Boursin, Leek & Cauliflower Cheese',
 			'collections' => array( 'festive-favourites' ),
 			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Vegetarian' ),
-			'image' => '',
+			'image' => 'amy-cauliflower-cheese.jpg',
 			'image_alt' => 'Boursin, Leek & Cauliflower Cheese',
 			'meta' => array(
 				'alc_summary' => 'Boursin, Leek & Cauliflower Cheese is a lovely way to make something delicious from everyday ingredients, without making things complicated.',
@@ -911,7 +911,7 @@ Allow the buns to cool slightly before spreading over the frosting.',
 			'title' => 'Mince Pie Wreaths',
 			'collections' => array( 'festive-favourites', 'baking' ),
 			'tags' => array( 'Make-ahead' ),
-			'image' => '',
+			'image' => 'amy-mince-pie-wreaths.jpg',
 			'image_alt' => 'Mince Pie Wreaths',
 			'meta' => array(
 				'alc_summary' => 'Christmas picky bits just keep getting BETTER! If you’re a mince pie lover, you are going to love these adorable little mince pie wreaths!',
@@ -982,7 +982,7 @@ Leave to cool slightly before decorating with a few pomegranate seeds and a dust
 			'title' => 'Rudolph Chocolate Crispy Squares',
 			'collections' => array( 'festive-favourites' ),
 			'tags' => array( 'Vegetarian' ),
-			'image' => '',
+			'image' => 'amy-rudolph-squares.jpg',
 			'image_alt' => 'Rudolph Chocolate Crispy Squares',
 			'meta' => array(
 				'alc_summary' => 'I’ve shared plenty of savoury Christmas picky bits, but let’s be honest, it’s not Christmas without something sweet! And I think I’ve earned myself some serious mum points with these! If you make ONE sweet treat this…',
@@ -1201,7 +1201,7 @@ Pop into the air fryer at 200°C for approximately 10 minutes until beautifully 
 			'title' => 'Pigs in Blankets Swirls',
 			'collections' => array( 'festive-favourites', 'baking' ),
 			'tags' => array( 'Freezer-friendly', 'Make-ahead' ),
-			'image' => '',
+			'image' => 'amy-pigs-in-blankets-swirls.jpg',
 			'image_alt' => 'Pigs in Blankets Swirls',
 			'meta' => array(
 				'alc_summary' => 'It’s time to STEP INTO CHRISTMAS! If you make ONE thing this festive season, please let it be these pigs in blankets swirls! I shared these last Christmas and you absolutely LOVED them so of course I had to bring them…',
@@ -1270,7 +1270,7 @@ Brush with egg wash and bake for around 25–30 minutes until golden and the sau
 			'title' => 'Pizza Bombs',
 			'collections' => array( 'lunchbox-line-up', 'baking' ),
 			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly' ),
-			'image' => '',
+			'image' => 'pizza-bombs.jpg',
 			'image_alt' => 'Pizza Bombs',
 			'meta' => array(
 				'alc_summary' => 'These Pizza Bombs have been so highly requested when I shared them on my story last week! They are so easy to make and such a fun alternative to your usual pizza! Little pockets of cheesy pizza goodness that are perfect…',
@@ -1345,7 +1345,7 @@ Bake at 180°C fan for approximately 20–25 minutes until lovely and golden and
 			'title' => 'Rice Krispie Squares',
 			'collections' => array( 'lunchbox-line-up' ),
 			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly' ),
-			'image' => '',
+			'image' => 'rice-krispie-squares.jpg',
 			'image_alt' => 'Rice Krispie Squares',
 			'meta' => array(
 				'alc_summary' => 'These Rice Krispie Squares are SUCH a nostalgic treat and I could quite happily sit and eat the entire batch They’re ridiculously easy to make, you only need 4 ingredients and they’re perfect for popping into…',
@@ -2960,7 +2960,7 @@ Add the shredded beef back into the sauce and stir everything together. I made t
 			'title' => 'Cheesy Bagels',
 			'collections' => array( 'lunchbox-line-up', 'baking' ),
 			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly' ),
-			'image' => '',
+			'image' => 'cheesy-bagels.jpg',
 			'image_alt' => 'Cheesy Bagels',
 			'meta' => array(
 				'alc_summary' => 'These have to be one of the easiest recipes yet and the kids were BUZZING with them because they are bagel obsessed! They’re so simple to make and perfect for popping in the freezer ready for lunchboxes.',
@@ -4422,7 +4422,7 @@ Once cooled, pop into lunchboxes or freeze for another day. FREEZER TIP: Once co
 			'title' => 'One Pan Chorizo Orzo',
 			'collections' => array( 'easy-family-dinners', 'one-pan-wonders', '30-minute-meals' ),
 			'tags' => array( 'Ready in 30 minutes' ),
-			'image' => '',
+			'image' => 'chorizo-orzo.jpg',
 			'image_alt' => 'One Pan Chorizo Orzo',
 			'meta' => array(
 				'alc_summary' => '20 minutes, one pan, minimal mess & minimal clean up… exactly my kind of dinner Creamy, packed with flavour and on the table in 20 minutes!',
