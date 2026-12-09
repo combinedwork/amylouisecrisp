@@ -7812,7 +7812,7 @@ window.ALC_DATA = {
         "baking"
       ],
       "isNew": false,
-      "image": null,
+      "image": "img/mini-pancake-bites.jpg",
       "imagePos": "50% 50%",
       "summary": "Next up are these super cute Mini Pancake Bites They’re soft, fluffy, perfect for little lunchboxes and so easy to batch make for the freezer This recipe made me around 35 mini pancakes, so plenty to get ahead for those…",
       "intro": [

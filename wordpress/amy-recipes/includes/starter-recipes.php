@@ -4279,7 +4279,7 @@ Leave to cool completely before slicing - painful when they smell this good but 
 			'title' => 'Mini Pancake Bites',
 			'collections' => array( 'lunchbox-line-up', 'baking' ),
 			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly', 'Vegetarian' ),
-			'image' => '',
+			'image' => 'mini-pancake-bites.jpg',
 			'image_alt' => 'Mini Pancake Bites',
 			'meta' => array(
 				'alc_summary' => 'Next up are these super cute Mini Pancake Bites They’re soft, fluffy, perfect for little lunchboxes and so easy to batch make for the freezer This recipe made me around 35 mini pancakes, so plenty to get ahead for those…',
