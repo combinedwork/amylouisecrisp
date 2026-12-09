@@ -31,22 +31,25 @@
   /* ---------- latest recipes grid (real recipes, then "coming soon" for empty main categories) ---------- */
   const mains = D.categories.filter(c => c.group === 'main');
   $('#filters').innerHTML = `<button class="on" data-filter="all">All</button>` + mains.map(c => `<button data-filter="${c.slug}">${esc(c.name)}</button>`).join('') + `<button data-filter="saved">♥ Saved</button>`;
-  const cards = shown.slice(0, 4).map(r => cardHTML(r, 'reveal')).join('') +
-    mains.filter(c => !inCat(c.slug).length).slice(0, Math.max(0, 4 - D.recipes.length)).map(c => soonCard(c, 'reveal')).join('');
-  $('#grid').innerHTML = cards + `<div class="empty" id="empty"><b class="serif" style="font-size:22px">Nothing here yet</b><p style="margin:6px 0 0"></p></div>`;
+  // Each button shows the four newest recipes in that collection (photos first), not just a filter of the four on screen
+  const emptyHTML = `<div class="empty" id="empty"><b class="serif" style="font-size:22px">Nothing here yet</b><p style="margin:6px 0 0"></p></div>`;
   let active = 'all';
   const applyFilter = f => {
-    active = f; let shown = 0;
+    active = f;
     $$('#filters button').forEach(b => b.classList.toggle('on', b.dataset.filter === f));
-    $$('#grid .card').forEach(c => { const ok = f === 'all' || (f === 'saved' ? favs.has(c.dataset.id) : c.dataset.cats.split(' ').includes(f));
-      c.classList.toggle('hide', !ok); if (ok) { shown++; c.classList.add('in'); } });
-    $('#empty').classList.toggle('show', !shown);
+    const list = f === 'all' ? shown : f === 'saved' ? shown.filter(r => favs.has(r.slug)) : shown.filter(r => r.categories.includes(f));
+    const soon = f === 'all' ? mains.filter(c => !inCat(c.slug).length).slice(0, Math.max(0, 4 - D.recipes.length)).map(c => soonCard(c, 'reveal')).join('') : '';
+    $('#grid').innerHTML = list.slice(0, f === 'saved' ? 8 : 4).map(r => cardHTML(r, 'reveal')).join('') + soon + emptyHTML;
     const fc = cat(f);
+    $('#empty').classList.toggle('show', !list.length && !soon);
     $('#empty p').innerHTML = f === 'saved' ? 'Tap the ♡ on any recipe to save it for later.' : fc ? `New ${esc(fc.name)} recipes are on their way. <a href="#newsletter">Sign up</a> to hear first!` : '';
+    $$('#grid [data-id] .heart').forEach(h => h.classList.toggle('on', favs.has(h.closest('[data-id]').dataset.id)));
+    reveal($('#grid'));
   };
+  applyFilter('all');
   $$('#filters button').forEach(b => b.onclick = () => applyFilter(b.dataset.filter));
   onFavs(() => { if (active === 'saved') applyFilter('saved'); });
-  syncFavs(); reveal();
+  reveal();
 
   /* ---------- "What are you in the mood for?" (suggests a real recipe when there is one) ---------- */
   $('#moodPills').innerHTML = D.moods.map((m, i) => `<button class="pill" data-i="${i}">${esc(m.label)}</button>`).join('');
