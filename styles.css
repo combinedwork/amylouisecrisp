@@ -80,7 +80,15 @@
   .pill{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 16px;font-size:15px;cursor:pointer;transition:background .2s,color .2s}
   .pill:hover,.pill.on{background:#fff;color:var(--sage-dd)}
   .picker-out{width:100%;text-align:center;font-size:15px;min-height:0;max-height:0;overflow:hidden;transition:max-height .4s,margin .4s;opacity:.95}
-  .picker-out.show{max-height:60px;margin-top:-4px}
+  .picker-out.show{max-height:640px;margin-top:-4px}
+  .mood-recs{display:flex;justify-content:center;gap:14px;max-width:960px;margin:6px auto 12px;text-align:left}
+  .picker-out a.mood-rec{flex:0 1 310px;min-width:0;display:flex;align-items:center;gap:14px;padding:10px;border-radius:14px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;font-weight:400;transition:background .2s}
+  .picker-out a.mood-rec:hover,.picker-out a.mood-rec:focus-visible{background:rgba(255,255,255,.2)}
+  .mood-rec img,.mood-noimg{width:76px;height:76px;flex-shrink:0;border-radius:10px;object-fit:cover;background:rgba(255,255,255,.15);display:grid;place-items:center;font-size:26px}
+  .mood-rec b{display:block;font-family:"Playfair Display",serif;font-size:16px;line-height:1.25}
+  .mood-rec small{display:block;margin-top:4px;font-size:13px;opacity:.85}
+  .mood-all{display:inline-block;margin-bottom:4px}
+  @media (max-width:760px){.mood-recs{flex-direction:column;gap:10px}.picker-out a.mood-rec{flex:none}.mood-rec img,.mood-noimg{width:64px;height:64px}}
   .picker-out a{text-decoration:underline;font-weight:700}
 
   section{padding:72px 0}
@@ -465,7 +473,7 @@
     .picker .wrap{flex-direction:column;align-items:stretch;gap:10px}
     .picker .q{text-align:left;font-size:19px}
     .picker-out{text-align:left}
-    .picker-out.show{max-height:120px}
+    .picker-out.show{max-height:640px}
 
     /* hero */
     .hero{padding:24px 0 48px}

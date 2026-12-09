@@ -58,10 +58,16 @@
     const c = cat(m.match[0]) || { slug: '', name: m.label };
     let html;
     if (pool.length) {
-      let r = pool[Math.floor(Math.random() * pool.length)];
-      if (pool.length > 1 && r === lastPick[m.label]) r = pool[(pool.indexOf(r) + 1) % pool.length];
-      lastPick[m.label] = r;
-      html = `How about my <a href="${recipeUrl(r)}">${esc(r.title)}</a>? Ready in ${time(r.prep + r.cook)}. Or browse all <a href="${catUrl(c.slug)}">${esc(c.name)}</a>.`;
+      // Up to three suggestions with a photo (any recipe if none has one yet), shuffled so each tap shows something new
+      const withImg = pool.filter(r => r.image);
+      const from = (withImg.length ? withImg : pool).slice().sort(() => Math.random() - .5);
+      const prev = lastPick[m.label] || [];
+      const picks = from.filter(r => !prev.includes(r)).concat(from.filter(r => prev.includes(r))).slice(0, 3);
+      lastPick[m.label] = picks;
+      html = `<div class="mood-recs">` + picks.map(r => `<a class="mood-rec" href="${recipeUrl(r)}">` +
+        (r.image ? `<img src="${esc(r.image)}" alt="" loading="lazy" style="object-position:${esc(r.imagePos || '50% 50%')}">` : `<span class="mood-noimg" aria-hidden="true">🍽</span>`) +
+        `<span><b>${esc(r.title)}</b><small>Ready in ${time(r.prep + r.cook)}</small></span></a>`).join('') +
+        `</div><a class="mood-all" href="${catUrl(c.slug)}">See all ${esc(c.name)} →</a>`;
     } else {
       html = `${esc(c.seasonal ? D.season.name : c.name)} recipes are on their way! <a href="#newsletter">Sign up</a> to be the first to know.`;
     }
