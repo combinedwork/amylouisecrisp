@@ -10094,8 +10094,8 @@ window.ALC_DATA = {
         "fakeaways"
       ],
       "isNew": false,
-      "image": null,
-      "imagePos": "50% 50%",
+      "image": "img/bbq-beef-sliders.jpg",
+      "imagePos": "50% 35%",
       "summary": "One of those dinners that everyone gets excited about!",
       "intro": [
         "One of those dinners that everyone gets excited about!"

@@ -5440,7 +5440,7 @@ Fluff with a fork and serve. It’s quick, easy and packed with flavour - perfec
 			'title' => '20 Minute BBQ Beef Sliders',
 			'collections' => array( 'easy-family-dinners', '30-minute-meals', 'fakeaways' ),
 			'tags' => array( 'Ready in 30 minutes' ),
-			'image' => '',
+			'image' => 'bbq-beef-sliders.jpg',
 			'image_alt' => '20 Minute BBQ Beef Sliders',
 			'meta' => array(
 				'alc_summary' => 'One of those dinners that everyone gets excited about!',
