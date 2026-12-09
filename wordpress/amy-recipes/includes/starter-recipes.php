@@ -10,10 +10,5900 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /** Bump when recipes are added below, so existing sites receive the new ones. */
-define( 'ALC_STARTER_VERSION', 2 );
+define( 'ALC_STARTER_VERSION', 3 );
 
 function alc_starter_recipes() {
 	return array(
+		array(
+			'slug' => 'creamy-chorizo-mac-cheese',
+			'title' => 'Creamy Chorizo Mac & Cheese',
+			'collections' => array( 'easy-family-dinners', '30-minute-meals' ),
+			'tags' => array( 'Ready in 30 minutes', 'Freezer-friendly', 'Make-ahead' ),
+			'image' => '',
+			'image_alt' => 'Creamy Chorizo Mac & Cheese',
+			'meta' => array(
+				'alc_summary' => 'A rich, creamy three-cheese sauce with crispy chorizo and a lovely smoky flavour running throughout. The ultimate comfort food for a busy midweek evening!',
+				'alc_intro' => 'A rich, creamy three-cheese sauce with crispy chorizo and a lovely smoky flavour running throughout. The ultimate comfort food for a busy midweek evening!',
+				'alc_prep' => 0,
+				'alc_cook' => 25,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 25 mins',
+				'alc_total_label' => 'About 25 mins',
+				'alc_main_ingredient' => 'Pork',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Saucepan, frying pan, colander, whisk',
+				'alc_dietary' => '',
+				'alc_ingredients' => '400g pasta
+1 chorizo ring
+1 onion, finely diced
+A little olive oil
+50g butter
+50g plain flour
+500ml milk
+1 tsp garlic granules
+1 tsp paprika
+Mozzarella, to taste
+Extra mature cheddar, to taste
+Parmesan, to taste
+Salt & pepper, to taste',
+				'alc_method' => 'Cook the pasta according to the packet instructions.
+Peel and chop the chorizo into small pieces and fry in a little oil until crispy and its oils are released.
+Remove the chorizo, leaving the oils in the pan. Cook the diced onion for a couple of minutes until softened.
+Add the butter, garlic granules and paprika.
+Once the butter melts, stir in the flour and cook for a minute.
+Gradually add the milk, stirring continuously until smooth and thickened.
+Add the cheeses and stir until melted. Season to taste.
+Drain the pasta and mix into the cheese sauce.
+Stir through the crispy chorizo or scatter it over the top.',
+				'alc_tips' => 'Tip: Keep the chorizo oils for extra flavour.
+Tip: Add milk gradually to avoid lumps.',
+				'alc_video' => 'https://youtu.be/iusCv-ZUtAk',
+				'alc_video_title' => 'Creamy Chorizo Mac & Cheese – 30 Minute Thursday',
+				'alc_keywords' => 'creamy chorizo mac cheese pork',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Swap the cheeses for your favourites or use a mild chorizo.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with a green salad or steamed broccoli.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the chorizo and onion in advance.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze portions if needed; the cheese sauce may change texture. Cool promptly, freeze in airtight portions, defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I skip the chorizo?</summary><!-- wp:paragraph --><p>Yes, for a simple three-cheese mac and cheese; use vegetarian cheeses if required.</p><!-- /wp:paragraph --></details><!-- /wp:details -->',
+		),
+		array(
+			'slug' => '20-minute-chilli-con-carne',
+			'title' => '20 Minute Chilli Con Carne',
+			'collections' => array( 'easy-family-dinners', '30-minute-meals' ),
+			'tags' => array( 'Ready in 30 minutes', 'Freezer-friendly', 'Make-ahead' ),
+			'image' => '',
+			'image_alt' => '20 Minute Chilli Con Carne',
+			'meta' => array(
+				'alc_summary' => 'A rich, mild beef chilli with fluffy rice, smashed avocado and crunchy tortilla chips. A quick family favourite made with everyday ingredients.',
+				'alc_intro' => 'A rich, mild beef chilli with fluffy rice, smashed avocado and crunchy tortilla chips. A quick family favourite made with everyday ingredients.',
+				'alc_prep' => 0,
+				'alc_cook' => 20,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 20 mins',
+				'alc_total_label' => 'About 20 mins',
+				'alc_main_ingredient' => 'Beef',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Tex-Mex-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large frying pan, saucepan, colander',
+				'alc_dietary' => '',
+				'alc_ingredients' => '500g beef mince (5% fat)
+300g uncooked rice
+1 red onion
+1 pepper
+2 large garlic cloves
+1 tsp paprika
+1 tsp ground cumin
+1 tsp mild chilli powder (more to taste)
+1 tbsp tomato purée (plus extra if needed)
+400g passata
+Approx. 100ml water
+1 beef stock cube
+1 x 400g tin kidney beans, drained
+A little oil
+Optional chilli flakes or jalapeños
+For the avocado (serves 2): 1 ripe avocado, juice of 1 lime, chilli flakes to taste
+To serve: Doritos or tortilla chips, optional sour cream',
+				'alc_method' => 'Cook the rice according to the packet instructions.
+Finely chop the onion, pepper and garlic.
+Heat oil in a large frying pan and soften the onion and pepper over medium heat.
+Add paprika, cumin and mild chilli powder and stir.
+Add crushed garlic and cook for another minute.
+Add mince, break it up and fry until browned.
+Stir through tomato purée and passata.
+Swill the jar with water and add with the stock cube.
+Simmer until reduced and thickened and the mince is fully cooked; add extra purée if needed.
+Add drained kidney beans and heat through.
+Mash avocado with lime juice and chilli flakes.
+Serve chilli over rice with avocado, chips and optional sour cream.',
+				'alc_tips' => 'Tip: Keep the chilli mild and add heat to individual portions.',
+				'alc_video' => 'https://youtu.be/nld7F1OhksI',
+				'alc_video_title' => '20 Minute Chilli Con Carne – 30 Minute Thursday',
+				'alc_keywords' => '20 minute chilli con carne beef',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use turkey mince or swap kidney beans for another tinned bean.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with rice, avocado, tortilla chips and sour cream.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make the chilli ahead; prepare avocado just before serving.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked rice within one hour, refrigerate and eat within 24 hours. Reheat only once until steaming hot throughout. Refrigerate other cooked components for up to 48 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the chilli separately from rice and toppings. Cool promptly, freeze in airtight portions, defrost in the fridge and reheat until steaming hot. For rice, cool and freeze within one hour; reheat only once.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make it spicier?</summary><!-- wp:paragraph --><p>Add chilli flakes or jalapeños to individual portions.</p><!-- /wp:paragraph --></details><!-- /wp:details -->',
+		),
+		array(
+			'slug' => 'chicken-bacon-pasta',
+			'title' => 'Chicken & Bacon Pasta',
+			'collections' => array( 'easy-family-dinners', '30-minute-meals' ),
+			'tags' => array( 'Ready in 30 minutes', 'Freezer-friendly', 'Make-ahead' ),
+			'image' => '',
+			'image_alt' => 'Chicken & Bacon Pasta',
+			'meta' => array(
+				'alc_summary' => 'Juicy chicken, smoky bacon and pasta in a rich tomato sauce, finished with golden melted mozzarella. A simple family dinner with plenty of chicken for potential leftovers.',
+				'alc_intro' => 'Juicy chicken, smoky bacon and pasta in a rich tomato sauce, finished with golden melted mozzarella. A simple family dinner with plenty of chicken for potential leftovers.',
+				'alc_prep' => 0,
+				'alc_cook' => 29,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 29 mins',
+				'alc_total_label' => 'About 29 mins',
+				'alc_main_ingredient' => 'Chicken & bacon',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob & grill',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Saucepan, frying pan, colander, ovenproof dish',
+				'alc_dietary' => '',
+				'alc_ingredients' => '650g chicken mini fillets (use less if you do not want leftovers)
+3 rashers smoked bacon, fat removed
+Pasta (however much you need for your family)
+1 onion
+1 pepper
+3 garlic cloves (or 2 large cloves)
+½–1 tsp paprika
+1 tsp dried basil
+1 tsp mixed herbs
+1 tsp dried oregano
+1 tbsp tomato purée
+400g passata
+1 chicken stock pot
+Mozzarella
+A little oil
+Reserved pasta water, as needed',
+				'alc_method' => 'Cook pasta in salted water according to packet instructions.
+Finely chop onion, pepper and garlic; chop bacon and chicken into bite-sized pieces.
+Heat oil and cook onion and pepper with paprika, basil, mixed herbs, oregano and garlic until starting to soften.
+Add bacon and fry until cooked.
+Add chicken and cook until white all over; it will finish in the sauce.
+Stir through tomato purée and passata.
+Swill the jar with a splash of water and add with the stock pot.
+Simmer until chicken is fully cooked and sauce thickens slightly.
+Reserve some pasta water before draining.
+Mix pasta into sauce, loosening with reserved water if needed.
+Top with mozzarella and grill until golden and bubbling, using an ovenproof pan or dish.',
+				'alc_tips' => 'Tip: Reserve pasta water and use an ovenproof dish under the grill.',
+				'alc_video' => 'https://youtu.be/L5ziRSmloRI',
+				'alc_video_title' => 'Chicken & Bacon Pasta – 30 Minute Thursday',
+				'alc_keywords' => 'chicken bacon pasta',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Swap bacon for turkey bacon or omit it; use cheddar instead of mozzarella.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with salad or garlic bread.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare vegetables in advance; cook the sauce ahead if needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the cooked sauce separately for best texture. Cool promptly, freeze in airtight portions, defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I skip the grill?</summary><!-- wp:paragraph --><p>Yes, stir the mozzarella through the hot pasta instead.</p><!-- /wp:paragraph --></details><!-- /wp:details -->',
+		),
+		array(
+			'slug' => 'crispy-sweet-sour-chicken-with-egg-fried-rice',
+			'title' => 'Crispy Sweet & Sour Chicken with Egg Fried Rice',
+			'collections' => array( 'easy-family-dinners', 'fakeaways' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead' ),
+			'image' => '',
+			'image_alt' => 'Crispy Sweet & Sour Chicken with Egg Fried Rice',
+			'meta' => array(
+				'alc_summary' => 'Golden crispy chicken coated in a sticky, sweet and tangy sauce, served with homemade egg fried rice. A delicious family fakeaway.',
+				'alc_intro' => 'Golden crispy chicken coated in a sticky, sweet and tangy sauce, served with homemade egg fried rice. A delicious family fakeaway.',
+				'alc_prep' => 0,
+				'alc_cook' => 34,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 34 mins',
+				'alc_total_label' => 'About 34 mins',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Chinese-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Saucepan, frying pans, mixing bowls',
+				'alc_dietary' => '',
+				'alc_ingredients' => 'For the chicken:
+650g mini chicken fillets
+2 eggs
+Approx. 100g cornflour
+2 tsp Chinese five spice
+Pinch of salt
+Oil for frying
+For the sauce:
+1 onion
+2 peppers
+Pineapple chunks (optional)
+6 tbsp tomato ketchup
+6 tbsp sweet chilli sauce
+6 tbsp dark soy sauce
+150ml rice wine vinegar
+60g caster sugar
+150ml pineapple juice
+For the rice:
+250g rice (uncooked)
+2 tsp sesame oil
+1 tbsp soy sauce
+2 eggs
+Spring onions (optional)',
+				'alc_method' => 'Cook rice according to packet instructions.
+Cut chicken into bite-sized chunks. Dip in beaten eggs, then cornflour mixed with five spice and salt.
+Fry in oil in batches until golden, crispy and fully cooked; set aside.
+In a separate pan add chopped onion and peppers, ketchup, sweet chilli sauce, dark soy sauce, vinegar, sugar and pineapple juice. Add pineapple chunks if using.
+Bubble until reduced to a sticky, glossy sauce and vegetables are tender.
+Toss crispy chicken in the sauce.
+Heat sesame oil in a frying pan and stir in cooked rice.
+Add soy sauce and stir.
+Push rice aside, scramble the eggs in the empty side until fully cooked, then mix through.
+Serve chicken with egg fried rice and optional spring onions.',
+				'alc_tips' => 'Tip: Fry in batches and coat chicken just before serving to retain crispness.',
+				'alc_video' => 'https://youtu.be/BaFDaGzl1_s',
+				'alc_video_title' => 'Crispy Sweet & Sour Chicken with Egg Fried Rice – 30 Minute Thursday',
+				'alc_keywords' => 'crispy sweet sour chicken with egg fried rice',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Leave out pineapple chunks if preferred; use any colour peppers.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with egg fried rice and optional spring onions.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Chop vegetables and mix sauce ingredients ahead; fry chicken fresh.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked rice within one hour, refrigerate and eat within 24 hours. Reheat only once until steaming hot throughout. Refrigerate other cooked components for up to 48 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze sauce separately; crispy chicken will soften after freezing. Cool promptly, freeze in airtight portions, defrost in the fridge and reheat until steaming hot. For rice, cool and freeze within one hour; reheat only once.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I leave some chicken plain for the kids?</summary><!-- wp:paragraph --><p>Yes, set aside fully cooked crispy pieces before adding sauce.</p><!-- /wp:paragraph --></details><!-- /wp:details -->',
+		),
+		array(
+			'slug' => 'chicken-fajitas-with-smashed-avocado',
+			'title' => 'Chicken Fajitas with Smashed Avocado',
+			'collections' => array( 'easy-family-dinners', '30-minute-meals', 'fakeaways' ),
+			'tags' => array( 'Ready in 30 minutes', 'Freezer-friendly', 'Make-ahead' ),
+			'image' => '',
+			'image_alt' => 'Chicken Fajitas with Smashed Avocado',
+			'meta' => array(
+				'alc_summary' => 'Juicy seasoned chicken, softened peppers and onions, homemade smashed avocado and plenty of cheese, all wrapped up in a soft tortilla. Let everyone build their own!',
+				'alc_intro' => 'Juicy seasoned chicken, softened peppers and onions, homemade smashed avocado and plenty of cheese, all wrapped up in a soft tortilla. Let everyone build their own!',
+				'alc_prep' => 0,
+				'alc_cook' => 19,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 19 mins',
+				'alc_total_label' => 'About 19 mins',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Tex-Mex-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large frying pan, chopping board, bowl, fork',
+				'alc_dietary' => '',
+				'alc_ingredients' => '650g chicken mini fillets (or breast)
+1 red onion
+1 red pepper
+2 tsp garlic granules (or 2 garlic cloves)
+1 tsp paprika
+1 tsp cumin
+Oil for frying
+Salt & pepper
+Soft cheese (optional)
+Tortilla wraps
+Grated cheese
+Cucumber and additional salad
+For the avocado: 1 avocado, juice of ½ lime, chilli flakes to taste',
+				'alc_method' => 'Slice onion and pepper into thin strips and chicken into bite-sized pieces.
+Heat oil over medium-high heat and cook onions and peppers until starting to soften.
+Add chicken and cook, stirring occasionally, until starting to turn golden.
+Add garlic, paprika, cumin, salt and pepper and mix well.
+Continue cooking until chicken is fully cooked and vegetables are soft.
+For creamy fajitas, stir through optional soft cheese until melted.
+Mash avocado with lime juice and chilli flakes, leaving some texture if preferred.
+Prepare salad, grate cheese and warm wraps if desired.
+Serve chicken in the middle of the table with avocado, cheese, wraps and salad.
+Let everyone build their own fajitas.',
+				'alc_tips' => 'Tip: Keep toppings separate so everyone can choose their own.',
+				'alc_video' => 'https://youtu.be/LFH3JSG5dFo',
+				'alc_video_title' => 'Chicken Fajitas with Smashed Avocado – 30 Minute Thursday',
+				'alc_keywords' => 'chicken fajitas with smashed avocado',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use chicken breast or add extra peppers; omit soft cheese for the original version.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with wraps, grated cheese, cucumber and smashed avocado.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Slice vegetables ahead and prepare avocado just before serving.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze cooked chicken and pepper filling separately; add fresh toppings after reheating. Cool promptly, freeze in airtight portions, defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make these creamy?</summary><!-- wp:paragraph --><p>Yes, stir in a little soft cheese at the end.</p><!-- /wp:paragraph --></details><!-- /wp:details -->',
+		),
+		array(
+			'slug' => 'smash-burgers-crispy-potatoes',
+			'title' => 'Smash Burgers & Crispy Potatoes',
+			'collections' => array( 'easy-family-dinners', '30-minute-meals', 'fakeaways' ),
+			'tags' => array( 'Ready in 30 minutes', 'Freezer-friendly', 'Make-ahead' ),
+			'image' => '',
+			'image_alt' => 'Smash Burgers & Crispy Potatoes',
+			'meta' => array(
+				'alc_summary' => 'Juicy homemade smash burgers, melted cheese, caramelised onions, toasted brioche buns and crispy seasoned potatoes. A proper family fakeaway.',
+				'alc_intro' => 'Juicy homemade smash burgers, melted cheese, caramelised onions, toasted brioche buns and crispy seasoned potatoes. A proper family fakeaway.',
+				'alc_prep' => 0,
+				'alc_cook' => 28,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 28 mins',
+				'alc_total_label' => 'About 28 mins',
+				'alc_main_ingredient' => 'Beef',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob & air fryer',
+				'alc_cuisine' => 'American-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Air fryer, frying pan, burger press or spatula',
+				'alc_dietary' => '',
+				'alc_ingredients' => 'For the burgers:
+500g 5% fat beef mince
+Brioche burger buns
+Cheese slices
+Onions, sliced
+Oil for frying
+Salt & pepper
+Lettuce and additional fillings
+Tesco Comeback Sauce
+For the potatoes:
+Maris Piper potatoes (however many you need)
+1 tsp paprika
+1 tsp oregano
+Salt to season',
+				'alc_method' => 'Cube potatoes and add to salted water. Drain and pat dry thoroughly.
+Toss with paprika, oregano and salt.
+Spread across two air fryer trays if possible. Air fry at 200°C for 20–25 minutes, shaking halfway, until golden and crispy.
+Meanwhile fry sliced onions in a little oil over low heat with salt and pepper until soft and caramelised.
+Roll mince into tightly packed balls, sized to preference.
+Heat oil in a frying pan over high heat and firmly smash each ball into a thin patty with a burger press or sturdy spatula.
+Cook for a couple of minutes each side until browned and fully cooked. Keep warm in a low oven while cooking remaining patties.
+Prepare salad and fillings.
+Top cooked burgers with cheese and allow to melt.
+Slice and lightly toast brioche buns.
+Assemble with Comeback Sauce, burgers, cheese, onions and fillings.
+Serve with crispy potatoes.',
+				'alc_tips' => 'Tip: Dry potatoes thoroughly and avoid crowding the air fryer.',
+				'alc_video' => 'https://youtu.be/oC6IdthTmdo',
+				'alc_video_title' => 'Smash Burgers & Crispy Potatoes – 30 Minute Thursday',
+				'alc_keywords' => 'smash burgers crispy potatoes beef',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use your favourite burger sauce or cheese; swap brioche for ordinary buns.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with crispy potatoes and salad.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Shape mince balls ahead and refrigerate until cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze cooked patties separately; make potatoes and assemble buns fresh. Cool promptly, freeze in airtight portions, defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Do I need a burger press?</summary><!-- wp:paragraph --><p>No, a sturdy spatula or the base of a saucepan works too.</p><!-- /wp:paragraph --></details><!-- /wp:details -->',
+		),
+		array(
+			'slug' => 'one-pan-pepperoni-pizza-rice',
+			'title' => 'One Pan Pepperoni Pizza Rice',
+			'collections' => array( 'easy-family-dinners', '30-minute-meals', 'one-pan-wonders' ),
+			'tags' => array( 'Ready in 30 minutes', 'Freezer-friendly', 'Make-ahead' ),
+			'image' => '',
+			'image_alt' => 'One Pan Pepperoni Pizza Rice',
+			'meta' => array(
+				'alc_summary' => 'All the delicious flavours of pepperoni pizza in a cheesy, easy one-pan rice dish. Perfect for busy midweek dinners.',
+				'alc_intro' => 'All the delicious flavours of pepperoni pizza in a cheesy, easy one-pan rice dish. Perfect for busy midweek dinners.',
+				'alc_prep' => 0,
+				'alc_cook' => 28,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 28 mins',
+				'alc_total_label' => 'About 28 mins',
+				'alc_main_ingredient' => 'Pepperoni & rice',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob & grill',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large ovenproof frying pan, sieve',
+				'alc_dietary' => '',
+				'alc_ingredients' => '300g rice
+1 red onion, diced
+1 red pepper, diced
+Olive oil
+Salt & pepper
+2 garlic cloves, crushed (or garlic purée)
+1½ tsp dried basil
+1½ tsp dried oregano
+2 tbsp tomato purée
+400g passata
+400ml water
+1 chicken stock cube or bone broth cube
+Grated mozzarella or favourite cheese
+Pepperoni slices
+If using 500g passata, reduce water to approx. 300ml.',
+				'alc_method' => 'Heat oil in a large ovenproof pan over medium heat. Fry onion and pepper with salt and pepper until starting to soften.
+Weigh and rinse rice.
+Stir garlic, basil and oregano into vegetables.
+Stir in tomato purée.
+Add rinsed rice and mix well.
+Add passata, water and stock cube. Bring to boil then simmer gently for approximately 15 minutes or until rice is tender. Stir occasionally and add water if needed.
+Top cooked rice with grated cheese and pepperoni.
+Grill for a few minutes until golden and bubbling.
+Serve straight from the pan.',
+				'alc_tips' => 'Tip: Adjust water to the passata quantity and check rice texture before grilling.',
+				'alc_video' => 'https://youtu.be/_2ZnWyjc0Q0',
+				'alc_video_title' => 'One Pan Pepperoni Pizza Rice – 30 Minute Thursday',
+				'alc_keywords' => 'one pan pepperoni pizza rice',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try different pizza toppings or use cheddar instead of mozzarella.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with a simple green salad.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Chop vegetables ahead; cook rice fresh where possible.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked rice within one hour, refrigerate and eat within 24 hours. Reheat only once until steaming hot throughout. Refrigerate other cooked components for up to 48 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze cooled portions promptly following the rice guidance below. Cool promptly, freeze in airtight portions, defrost in the fridge and reheat until steaming hot. For rice, cool and freeze within one hour; reheat only once.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I use a 500g carton of passata?</summary><!-- wp:paragraph --><p>Yes, reduce water to around 300ml.</p><!-- /wp:paragraph --></details><!-- /wp:details -->',
+		),
+		array(
+			'slug' => 'creamy-sausage-pasta',
+			'title' => 'Creamy Sausage Pasta',
+			'collections' => array( 'easy-family-dinners', '30-minute-meals' ),
+			'tags' => array( 'Ready in 30 minutes', 'Freezer-friendly', 'Make-ahead' ),
+			'image' => '',
+			'image_alt' => 'Creamy Sausage Pasta',
+			'meta' => array(
+				'alc_summary' => 'Creamy sausage pasta packed with herbs, Parmesan and a squeeze of lemon. Ridiculously easy and perfect for a busy midweek dinner.',
+				'alc_intro' => 'Creamy sausage pasta packed with herbs, Parmesan and a squeeze of lemon. Ridiculously easy and perfect for a busy midweek dinner.',
+				'alc_prep' => 0,
+				'alc_cook' => 20,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 20 mins',
+				'alc_total_label' => 'About 20 mins',
+				'alc_main_ingredient' => 'Pork',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Saucepan, frying pan, colander',
+				'alc_dietary' => '',
+				'alc_ingredients' => 'Pasta (however much you normally use)
+6 sausages (4 would work too)
+1 white onion, diced
+1 tbsp butter
+1 tsp paprika
+1 tsp oregano
+1 tsp basil
+1 tsp thyme
+½ tsp rosemary
+3 garlic cloves, crushed
+Salt & pepper
+½ cup chicken stock
+Approx. 1 tbsp plain flour
+1 cup double cream
+Juice of ½ lemon
+½ cup Parmesan',
+				'alc_method' => 'Cook pasta according to packet instructions.
+Melt butter, add onion and sausage meat (remove skins), breaking it up as it cooks. Cook around 5 minutes until browned and onion soft.
+Add garlic and herbs and spices; cook another couple of minutes.
+Stir in flour, then gradually add chicken stock and double cream. Simmer until thickened and sausage meat fully cooked.
+Stir in lemon juice and Parmesan until melted; season to taste.
+Drain pasta and mix into sauce.
+Finish with black pepper and serve.',
+				'alc_tips' => 'Tip: Break sausage meat into small pieces and stir flour through before adding liquid to avoid lumps.',
+				'alc_video' => 'https://youtu.be/RfTGztqOT0s',
+				'alc_video_title' => 'Creamy Sausage Pasta – 30 Minute Thursday',
+				'alc_keywords' => 'creamy sausage pasta pork',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use four sausages to reduce cost or choose your favourite sausage flavour.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with steamed greens or salad.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Dice onion and remove sausage skins ahead of time.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze sauce separately if needed; cream may separate slightly. Cool promptly, freeze in airtight portions, defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I use fewer sausages?</summary><!-- wp:paragraph --><p>Yes, four will work too.</p><!-- /wp:paragraph --></details><!-- /wp:details -->',
+		),
+		array(
+			'slug' => 'honey-herb-roasted-carrots-and-parsnips',
+			'title' => 'Honey & Herb Roasted Carrots and Parsnips',
+			'collections' => array( 'festive-favourites' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Vegetarian' ),
+			'image' => '',
+			'image_alt' => 'Honey & Herb Roasted Carrots and Parsnips',
+			'meta' => array(
+				'alc_summary' => 'These might just be the nicest carrots and parsnips I’ve ever made! I’ve well and truly perfected my recipe! Beautifully golden, sticky and caramelised, with no peeling or chopping to worry about on Christmas morning!',
+				'alc_intro' => 'These might just be the nicest carrots and parsnips I’ve ever made! I’ve well and truly perfected my recipe! Beautifully golden, sticky and caramelised, with no peeling or chopping to worry about on Christmas morning!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Carrots & parsnips',
+				'alc_meal_type' => 'Side / Sharing',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Baking tray, Freezer bags',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => '500g carrots
+500g parsnips
+2–3 tbsp olive oil
+Salt & pepper
+Honey & herb glaze:
+50g salted butter
+3 tbsp honey
+½ tsp dried sage
+½ tsp dried thyme',
+				'alc_method' => 'Peel and chop your carrots and parsnips into evenly sized, chunky pieces (bigger than you want them to end up as they shrink a little).
+Parboil for just 3–4 minutes. You don’t want to overcook them at this stage as they’ll become too soft when roasted.
+Drain well, allow to steam dry and leave to cool completely.
+Spread out in a single layer on a lined baking tray and pop into the freezer until frozen solid.
+Transfer into a freezer bag and freeze until needed. FREEZING & COOKING INSTRUCTIONS Freeze for up to 3 months. From frozen: Spread your carrots and parsnips onto a roasting tray, drizzle with olive oil, season and roast at 200°C fan for 20–25 minutes, turning halfway through. Melt your butter and stir through the honey, sage and thyme before drizzling over the vegetables and tossing to coat. Increase the oven temperature to 220°C fan and roast for a further 10 minutes, turning halfway through, until beautifully golden, sticky and piping hot throughout. Keep an eye on them as the honey can catch quickly! There’s no need to defrost these before cooking! TOP TIP: Don’t throw away your carrot and parsnip peelings!',
+				'alc_tips' => 'Tip: Drain well before freezing.
+Tip: Spread in a single layer.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'honey herb roasted carrots and parsnips',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try rosemary instead of thyme.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve alongside Christmas dinner.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Parboil and freeze flat as described in the method.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Refrigerate cooked leftovers for up to 48 hours; reheat once until piping hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the parboiled vegetables for up to 3 months and roast directly from frozen as described in the method.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Drain well before freezing; spread in a single layer.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DgqFqLnISNm/" target="_blank" rel="noopener">Honey & Herb Roasted Carrots and Parsnips on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'boursin-leek-cauliflower-cheese',
+			'title' => 'Boursin, Leek & Cauliflower Cheese',
+			'collections' => array( 'festive-favourites' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Vegetarian' ),
+			'image' => '',
+			'image_alt' => 'Boursin, Leek & Cauliflower Cheese',
+			'meta' => array(
+				'alc_summary' => 'Boursin, Leek & Cauliflower Cheese is a lovely way to make something delicious from everyday ingredients, without making things complicated.',
+				'alc_intro' => 'Boursin, Leek & Cauliflower Cheese is a lovely way to make something delicious from everyday ingredients, without making things complicated.',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Cheese',
+				'alc_meal_type' => 'Side / Sharing',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Ovenproof dish',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => '1 large cauliflower
+2 leeks, finely sliced
+Olive oil
+50g butter
+65g plain flour
+500ml milk
+75g garlic & herb Boursin (½ a pack)
+200g mature cheddar, grated
+Salt & pepper',
+				'alc_method' => 'Cut your cauliflower into florets, drizzle with olive oil, season and roast at 200°C fan for 15 minutes. Roasting rather than boiling helps prevent it from going soggy!
+Melt your butter in a pan and gently cook the finely sliced leeks until softened.
+Stir through the flour (I started with 50g) and cook for 1–2 minutes before gradually adding the milk, stirring until you have a thick, creamy sauce.
+Stir through the Boursin and 150g of cheddar, then season to taste. Add more flour if needed (I added approx 15g more).
+Allow the cauliflower to cool before transferring to a freezer-safe ovenproof dish and pouring over the cheese sauce.
+Allow to cool completely, sprinkle over the remaining cheddar, cover and freeze within two hours. FREEZING & COOKING INSTRUCTIONS Freeze for up to 3 months. From defrosted: Defrost in the fridge the day before and bake at 180°C fan for 30–40 minutes. From frozen: Bake at 180°C fan, covered with foil, for 45 minutes before removing the foil and cooking for a further 20–25 minutes. Ensure it’s golden, bubbling and piping hot throughout. Cooking times may vary depending on the size and depth of your dish. I personally prefer the texture when it’s defrosted before cooking! TOP TIP: Don’t throw away your cauliflower leaves and vegetable scraps!',
+				'alc_tips' => 'Tip: Roast the cauliflower first to avoid a watery sauce.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'boursin leek cauliflower cheese',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use another garlic and herb soft cheese.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with roast meat or as a vegetarian side.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble and cool before freezing.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Refrigerate cooked leftovers for up to 48 hours; reheat once until piping hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze assembled for up to 3 months. Follow the defrosted or frozen baking instructions in the method.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Roast the cauliflower first to avoid a watery sauce.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DgpjS7LiuTm/" target="_blank" rel="noopener">Boursin, Leek & Cauliflower Cheese on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'festive-cinnamon-buns',
+			'title' => 'Festive Cinnamon Buns',
+			'collections' => array( 'festive-favourites', 'baking' ),
+			'tags' => array( 'Vegetarian' ),
+			'image' => '',
+			'image_alt' => 'Festive Cinnamon Buns',
+			'meta' => array(
+				'alc_summary' => 'Soft, fluffy buns filled with orange, cinnamon and ginger butter and topped with orange cream cheese frosting These were an 11/10 and it took every ounce of self-control not to eat all 12!',
+				'alc_intro' => 'Soft, fluffy buns filled with orange, cinnamon and ginger butter and topped with orange cream cheese frosting These were an 11/10 and it took every ounce of self-control not to eat all 12!',
+				'alc_prep' => 0,
+				'alc_cook' => 180,
+				'alc_serves' => 12,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'buns',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 2–3 hrs incl. proving (estimated)',
+				'alc_total_label' => 'About 2–3 hrs incl. proving (estimated)',
+				'alc_main_ingredient' => 'Cinnamon',
+				'alc_meal_type' => 'Dessert & Snack',
+				'alc_cook_method' => 'Oven & Hob',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Saucepan',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => 'Flour paste:
+30g strong white bread flour
+180ml water
+Dough:
+500g strong white bread flour
+65g caster sugar
+7g fast-action dried yeast
+¾ tsp salt
+80ml warm milk
+80ml double cream
+1 egg
+1 tsp vanilla extract
+100g softened butter
+Festive filling:
+150g softened butter
+130g light brown sugar
+1½ tbsp ground cinnamon
+1½ tsp ground ginger
+40g finely chopped mixed peel
+Orange cream cheese frosting:
+60g softened butter
+180g full-fat cream cheese
+250g icing sugar
+1 tsp vanilla extract
+Zest of 1 orange
+1–2 tbsp orange juice',
+				'alc_method' => 'Whisk the flour and water in a saucepan over a medium-low heat until a thick paste forms. Set aside to cool.
+Mix the flour, sugar and yeast before adding the milk, cream, egg, vanilla and cooled flour paste.
+Once combined, add the salt and gradually add the softened butter. Knead for 8–12 minutes until smooth and elastic.
+Cover and leave to prove until doubled in size.
+Combine all the filling ingredients.
+Roll the dough into a large rectangle and spread evenly with the festive butter.
+Roll up tightly, slice into 12 buns and place in a greased baking dish.
+Cover and prove for another 45–60 minutes.
+Bake at 160°C fan for 30–35 minutes until golden.
+Beat together the butter and icing sugar before adding the cream cheese, vanilla and orange zest. Add orange juice until you reach your desired consistency.
+Allow the buns to cool slightly before spreading over the frosting.',
+				'alc_tips' => 'Tip: Allow the dough to double in size rather than relying on the clock.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'festive cinnamon buns',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Leave out the mixed peel if preferred.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve slightly warm with a cup of tea.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in the fridge. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Allow the dough to double in size rather than relying on the clock.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DgPBx7HizeJ/" target="_blank" rel="noopener">Festive Cinnamon Buns on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'mince-pie-wreaths',
+			'title' => 'Mince Pie Wreaths',
+			'collections' => array( 'festive-favourites', 'baking' ),
+			'tags' => array( 'Make-ahead' ),
+			'image' => '',
+			'image_alt' => 'Mince Pie Wreaths',
+			'meta' => array(
+				'alc_summary' => 'Christmas picky bits just keep getting BETTER! If you’re a mince pie lover, you are going to love these adorable little mince pie wreaths!',
+				'alc_intro' => 'Christmas picky bits just keep getting BETTER! If you’re a mince pie lover, you are going to love these adorable little mince pie wreaths!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 9,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'wreaths',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Dessert & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Baking tray',
+				'alc_dietary' => '',
+				'alc_ingredients' => '1 sheet of ready-rolled puff pastry
+1 jar of mincemeat (you won’t need it all!)
+1 egg for brushing (or milk)
+Pomegranate seeds to decorate (optional)
+Icing sugar for dusting (optional)',
+				'alc_method' => 'Preheat your oven to 200°C (180°C fan) and line a baking tray with baking paper.
+Unroll your puff pastry and spread a thin, even layer of mincemeat over one half, leaving a small border around the edges.
+Fold the other half of the pastry over the top and gently press down. Seal the edges with a fork.
+Cut into strips, then carefully twist each strip and bring the ends together to form little wreaths, pinching the ends to secure.
+Place onto your prepared baking tray and brush with beaten egg.
+Bake for approximately 15–20 minutes until beautifully golden and puffed up!
+Leave to cool slightly before decorating with a few pomegranate seeds and a dusting of icing sugar for that extra festive touch! And there you have it! The CUTEST little mince pie wreaths that are almost TOO pretty to eat!',
+				'alc_tips' => 'Tip: Keep the filling thin so the twists hold their shape.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'mince pie wreaths store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try another mincemeat or omit the pomegranate.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Dust with icing sugar just before serving.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Keep the filling thin so the twists hold their shape.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/Df9Vs9RiGu3/" target="_blank" rel="noopener">Mince Pie Wreaths on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'rudolph-chocolate-crispy-squares',
+			'title' => 'Rudolph Chocolate Crispy Squares',
+			'collections' => array( 'festive-favourites' ),
+			'tags' => array( 'Vegetarian' ),
+			'image' => '',
+			'image_alt' => 'Rudolph Chocolate Crispy Squares',
+			'meta' => array(
+				'alc_summary' => 'I’ve shared plenty of savoury Christmas picky bits, but let’s be honest, it’s not Christmas without something sweet! And I think I’ve earned myself some serious mum points with these! If you make ONE sweet treat this…',
+				'alc_intro' => 'I’ve shared plenty of savoury Christmas picky bits, but let’s be honest, it’s not Christmas without something sweet! And I think I’ve earned myself some serious mum points with these! If you make ONE sweet treat this festive season, please let it be these adorable Rudolph Chocolate Crispy Squares!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 8,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'squares',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_total_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_main_ingredient' => 'Chocolate',
+				'alc_meal_type' => 'Dessert & Snack',
+				'alc_cook_method' => 'Hob & No-bake',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Baking tin, Saucepan',
+				'alc_dietary' => 'Vegetarian only if using vegetarian marshmallows',
+				'alc_ingredients' => '100g Rice Krispies
+200g milk chocolate
+50g salted butter
+160g mini marshmallows
+20g extra mini marshmallows
+To decorate:
+150g milk chocolate
+1 tsp oil
+Salted pretzels
+Red Smarties or Skittles
+Edible eyes',
+				'alc_method' => 'Add the butter, 200g milk chocolate and 160g mini marshmallows to a saucepan and melt everything together over a low heat, stirring until smooth. Be careful not to let the chocolate burn!
+Pour the melted mixture over your Rice Krispies and give everything a really good mix.
+Allow to cool slightly before stirring through the remaining 20g of mini marshmallows.
+Transfer the mixture into a lined baking tin and press down firmly with the back of a spoon until nice and even.
+Melt the remaining 150g milk chocolate with 1 tsp oil and pour over the top, spreading evenly.
+Now for the fun part! Decorate with salted pretzels for antlers, edible eyes and red Smarties or Skittles for Rudolph’s nose!
+Pop into the fridge for at least 2 hours (or overnight) until completely set, then slice into squares. These are perfect for making ahead of your Christmas celebrations too! Just keep them in an airtight container in the fridge until you’re ready to serve.',
+				'alc_tips' => 'Tip: Let the chocolate set fully before slicing.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'rudolph chocolate crispy squares',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use red chocolate sweets and vegetarian marshmallows if needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve on a festive sweet platter.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in the fridge. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Let the chocolate set fully before slicing.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DfkLaUMiifl/" target="_blank" rel="noopener">Rudolph Chocolate Crispy Squares on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'cheesy-bacon-puff-pastries',
+			'title' => 'Cheesy Bacon Puff Pastries',
+			'collections' => array( 'lunchbox-line-up' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly' ),
+			'image' => '',
+			'image_alt' => 'Cheesy Bacon Puff Pastries',
+			'meta' => array(
+				'alc_summary' => 'You really can’t go wrong with bacon, cheese and puff pastry, can you?! These are so easy to make, absolutely delicious and perfect for popping into lunchboxes or serving as an after school snack!',
+				'alc_intro' => 'You really can’t go wrong with bacon, cheese and puff pastry, can you?! These are so easy to make, absolutely delicious and perfect for popping into lunchboxes or serving as an after school snack!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 6,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'pastries',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Pork',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '1 sheet of ready-rolled puff pastry
+3 rashers of bacon
+60g Philadelphia cream cheese
+60g grated cheddar
+50g grated mozzarella
+1 tsp garlic granules
+1 egg (for brushing)',
+				'alc_method' => 'Preheat your oven to 180°C fan.
+Cook your bacon for a few minutes until crispy, then leave to cool slightly and chop into small pieces.
+Mix together with the Philadelphia, cheddar and mozzarella.
+Unroll your puff pastry and cut into 6 equal rectangles.
+Spread the cheese mixture over one half of each rectangle, leaving a little border around the edges.
+Fold the pastry over and press the edges together with a fork to seal.
+Brush with beaten egg and bake for around 20–25 minutes until beautifully golden and puffed up! FREEZER TIP: Once completely cooled, pop into an airtight container or freezer bag and freeze for up to 3 months. Defrost thoroughly before serving OR freeze before cooking!',
+				'alc_tips' => 'Tip: Cool the bacon before mixing it with the cheese.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'cheesy bacon puff pastries pork',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Swap cheddar for another melting cheese.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Pack cold in a lunchbox with an ice pack.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Cool the bacon before mixing it with the cheese.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DffO_1uigYK/" target="_blank" rel="noopener">Cheesy Bacon Puff Pastries on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'festive-camembert',
+			'title' => 'Festive Camembert',
+			'collections' => array( 'festive-favourites' ),
+			'tags' => array(  ),
+			'image' => 'festive-camembert.jpg',
+			'image_alt' => 'Festive Camembert',
+			'meta' => array(
+				'alc_summary' => 'Pigs in blankets meets Camembert… the Christmas collaboration you never knew you needed! If you make ONE thing for your Christmas picky bits this year please let it be THIS!',
+				'alc_intro' => 'Pigs in blankets meets Camembert… the Christmas collaboration you never knew you needed! If you make ONE thing for your Christmas picky bits this year please let it be THIS!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Cheese',
+				'alc_meal_type' => 'Side / Sharing',
+				'alc_cook_method' => 'Air fryer & Oven & Hob',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Air fryer, Ovenproof dish',
+				'alc_dietary' => '',
+				'alc_ingredients' => '1 whole Camembert
+2 sausages skins removed (although 1 would have been plenty!)
+6 rashers of streaky bacon (I go for smoked)
+Cranberry sauce
+Fresh rosemary',
+				'alc_method' => 'Start by crisping up your streaky bacon in the air fryer.
+Remove the skins from your sausages, break up the sausage meat and fry until browned and cooked through.
+Cut your Camembert into chunks and pop into a small ovenproof dish.
+Add your crispy bacon and sausage meat, followed by a few dollops of cranberry sauce and some fresh rosemary.
+Pop into the air fryer at 200°C for approximately 10 minutes until beautifully melted and gooey! You can also use the oven, just adjust the cooking time accordingly. Serve with some crackers, crusty bread or whatever you fancy for dipping and ENJOY!',
+				'alc_tips' => 'Tip: Use an ovenproof dish that fits your air fryer.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'festive camembert cheese',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try cooked pancetta instead of bacon.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve warm with crackers or crusty bread.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Use an ovenproof dish that fits your air fryer.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DfeT4wICtF9/" target="_blank" rel="noopener">Festive Camembert on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'pigs-in-blankets-swirls',
+			'title' => 'Pigs in Blankets Swirls',
+			'collections' => array( 'festive-favourites', 'baking' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead' ),
+			'image' => '',
+			'image_alt' => 'Pigs in Blankets Swirls',
+			'meta' => array(
+				'alc_summary' => 'It’s time to STEP INTO CHRISTMAS! If you make ONE thing this festive season, please let it be these pigs in blankets swirls! I shared these last Christmas and you absolutely LOVED them so of course I had to bring them…',
+				'alc_intro' => 'It’s time to STEP INTO CHRISTMAS! If you make ONE thing this festive season, please let it be these pigs in blankets swirls! I shared these last Christmas and you absolutely LOVED them so of course I had to bring them back!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 10,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'swirls',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Pork',
+				'alc_meal_type' => 'Side / Sharing',
+				'alc_cook_method' => 'Air fryer & Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Air fryer, Rolling pin',
+				'alc_dietary' => '',
+				'alc_ingredients' => '1 roll of puff pastry
+6 sausages skins removed (or a packet of sausage meat)
+1 pack of smoked bacon
+1 egg for brushing (or milk)',
+				'alc_method' => 'Preheat your oven to 200°C fan.
+Place your sausage meat between two sheets of baking paper and roll it out until it’s roughly the same size as your puff pastry.
+Peel off the top sheet of baking paper and flip the sausage meat onto your pastry, pressing down gently (you can use a rolling pin if you like).
+Add a layer of bacon, then roll everything up nice and tightly.
+Pop into the freezer for 15 minutes to make slicing easier, then cut into swirls.
+Brush with egg wash and bake for around 25–30 minutes until golden and the sausage meat is cooked through. These are of course freezer friendly! You can freeze these once cooked, then defrost fully before reheating in the oven or air fryer until piping hot or you can freeze before cooking!',
+				'alc_tips' => 'Tip: Chill the roll before slicing for neater swirls.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'pigs in blankets swirls pork',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use unsmoked bacon if preferred.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve warm on a Christmas buffet.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Chill the roll before slicing for neater swirls.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DfPb3tHiA4O/" target="_blank" rel="noopener">Pigs in Blankets Swirls on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'pizza-bombs',
+			'title' => 'Pizza Bombs',
+			'collections' => array( 'lunchbox-line-up', 'baking' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly' ),
+			'image' => '',
+			'image_alt' => 'Pizza Bombs',
+			'meta' => array(
+				'alc_summary' => 'These Pizza Bombs have been so highly requested when I shared them on my story last week! They are so easy to make and such a fun alternative to your usual pizza! Little pockets of cheesy pizza goodness that are perfect…',
+				'alc_intro' => 'These Pizza Bombs have been so highly requested when I shared them on my story last week! They are so easy to make and such a fun alternative to your usual pizza! Little pockets of cheesy pizza goodness that are perfect for popping into lunchboxes You can switch up the fillings depending on what your little ones like, they’re delicious hot or cold AND they’re another brilliant one to batch make and keep in the freeze.',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 10,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'bombs',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Baking tray',
+				'alc_dietary' => '',
+				'alc_ingredients' => '450g Greek yoghurt
+450g self-raising flour
+1 tsp garlic granules
+1 tsp dried oregano
+Pizza sauce
+Grated mozzarella
+Crispy bacon
+Sweetcorn
+Spray oil',
+				'alc_method' => 'Mix together the Greek yoghurt, self-raising flour, garlic granules and oregano until you’ve got a shaggy dough.
+Get stuck in with your hands and bring everything together until you’ve got a smooth dough.
+Divide into approximately 10 even-ish balls and roll each one out until fairly flat.
+Add a little pizza sauce, mozzarella and your chosen toppings into the centre. I went for crispy bacon and sweetcorn!
+Pull the edges together, pinching to seal everything inside, then shape back into a ball.
+Pop onto a lined baking tray, seam-side down, and give them a quick spray with oil.
+Bake at 180°C fan for approximately 20–25 minutes until lovely and golden and cooked through! QUICKER OPTION: If you’re short on time, you can use ready-rolled puff pastry sheets instead of making the dough! Just cut into squares, add your fillings, seal and bake according to the packet instructions until golden and cooked through. FREEZER TIP: Once completely cooled, pop into a freezer-safe container or bag and freeze for up to 3 months. Defrost thoroughly in the fridge before popping into lunchboxes!',
+				'alc_tips' => 'Tip: Pinch the seams firmly to keep the filling inside.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'pizza bombs store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try ham, sweetcorn or peppers.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve cold in lunchboxes or warm with salad.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Pinch the seams firmly to keep the filling inside.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DfNTpw7im7y/" target="_blank" rel="noopener">Pizza Bombs on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'rice-krispie-squares',
+			'title' => 'Rice Krispie Squares',
+			'collections' => array( 'lunchbox-line-up' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly' ),
+			'image' => '',
+			'image_alt' => 'Rice Krispie Squares',
+			'meta' => array(
+				'alc_summary' => 'These Rice Krispie Squares are SUCH a nostalgic treat and I could quite happily sit and eat the entire batch They’re ridiculously easy to make, you only need 4 ingredients and they’re perfect for popping into…',
+				'alc_intro' => 'These Rice Krispie Squares are SUCH a nostalgic treat and I could quite happily sit and eat the entire batch They’re ridiculously easy to make, you only need 4 ingredients and they’re perfect for popping into lunchboxes! Plus, they’re another brilliant one to batch make and keep in the freezer',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 18,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'squares',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_total_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Baking tin, Saucepan',
+				'alc_dietary' => 'Vegetarian only if using vegetarian marshmallows',
+				'alc_ingredients' => '125g butter
+250g mini marshmallows
+165g Rice Krispies
+1¼ tsp vanilla extract
+Colourful sprinkles (optional)',
+				'alc_method' => 'Add the butter and mini marshmallows to a large saucepan and melt together over a low heat, stirring until lovely and smooth.
+Remove from the heat and stir through the vanilla extract.
+Add the Rice Krispies and give everything a really good mix until completely coated in the marshmallow mixture.
+Transfer into a lined baking tin and gently press down using a spatula to create an even layer.
+Scatter over some colourful sprinkles and leave to set at room temperature.
+Once set, cut into squares and enjoy! FREEZER TIP: Once set, cut into individual squares and wrap or separate with baking parchment before popping into a freezer-safe container or bag. Freeze for up to 3 months and simply defrost at room temperature when needed!',
+				'alc_tips' => 'Tip: Press gently rather than compacting the cereal too firmly.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'rice krispie squares store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Leave out the sprinkles or use different colours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Pack individual squares for a sweet treat.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in a cool, dry place; refrigerate if topped with perishable frosting. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Press gently rather than compacting the cereal too firmly.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/Dewa6G4Cgth/" target="_blank" rel="noopener">Rice Krispie Squares on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'greggs-style-chicken-bakes',
+			'title' => 'Greggs-Style Chicken Bakes',
+			'collections' => array( 'fakeaways', 'baking', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Budget-friendly', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Greggs-Style Chicken Bakes',
+			'meta' => array(
+				'alc_summary' => 'And this week we’re taking on the iconic Greggs Chicken Bake! The Greggs version costs £2.20, whereas mine worked out at just £1 each! That’s a saving of £1.20 PER bake, and mine were actually bigger and packed with a…',
+				'alc_intro' => 'And this week we’re taking on the iconic Greggs Chicken Bake! The Greggs version costs £2.20, whereas mine worked out at just £1 each! That’s a saving of £1.20 PER bake, and mine were actually bigger and packed with a lot more chicken.',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 8,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'bakes',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '300g chicken breast
+1 onion
+1 garlic clove
+½ tsp mixed herbs
+Knorr chicken stock pot
+300ml water
+2 tbsp cornflour
+75ml double cream
+2 ready-rolled puff pastry sheets
+1 egg
+10g butter',
+				'alc_method' => 'Start by melting the butter in a pan and softening the diced onion.
+Add the garlic and mixed herbs, followed by the diced chicken, and cook until the chicken is cooked through.
+Dissolve the chicken stock pot in 300ml hot water and add to the pan, followed by the cornflour mixed with a little cold water. Stir until the sauce starts to thicken.
+Stir through the double cream until you’ve got a lovely thick, creamy filling. Leave to cool.
+Cut the puff pastry into 8 bases and 8 tops, dividing the chicken filling evenly between them.
+Seal the edges using a fork and brush the tops with beaten egg.
+Bake at 180°C fan for 20 minutes or until golden and cooked through.
+You can freeze these before baking! Assemble the chicken bakes, then freeze until solid before transferring to a freezer bag or airtight container. Defrost fully in the fridge before baking.
+Alternatively, bake them first, leave to cool completely and freeze in individual portions. Defrost in the fridge and reheat in the oven until piping hot throughout.',
+				'alc_tips' => 'Tip: Cool the filling before assembling to keep the pastry crisp.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'greggs style chicken bakes',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try cooked turkey instead of chicken.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with salad or baked beans.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Cool the filling before assembling to keep the pastry crisp.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DerQJxhClzq/" target="_blank" rel="noopener">Greggs-Style Chicken Bakes on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-bbq-chicken',
+			'title' => 'Slow Cooker BBQ Chicken',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker BBQ Chicken',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice.',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice.',
+				'alc_prep' => 0,
+				'alc_cook' => 300,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '650g chicken mini fillets
+1 red onion
+5 tbsp Worcestershire sauce
+1 tsp lemon juice
+1 tsp mustard
+4 tbsp dark brown sugar
+1 whole tube tomato purée
+1 beef stock cube
+½ tsp salt
+¼ tsp black pepper
+To add on cooking day:
+300ml water
+Cornflour, if needed to thicken
+Rice, to serve',
+				'alc_method' => 'Add all the ingredients to a freezer bag.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Tip everything into the slow cooker and add 300ml water.
+Cook on LOW for 4–5 hours or HIGH for 2–3 hours, until the chicken is thoroughly cooked.
+Shred the chicken if you prefer and thicken the sauce with a little cornflour mixed with cold water if needed.
+Serve with rice.
+Freezer bag label: BBQ Chicken — Date: ____ LOW 4–5 hrs / HIGH 2–3 hrs. Add: 300ml water. Finish: cornflour if needed. Serve: rice. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker bbq chicken',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Chicken breast or thigh can be used instead of mini fillets; adjust cooking time until thoroughly cooked. Swap vegetables for whatever needs using up.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with rice.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DeSFuZPiqR2/" target="_blank" rel="noopener">Slow Cooker BBQ Chicken on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-beef-casserole',
+			'title' => 'Slow Cooker Beef Casserole',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker Beef Casserole',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with crusty rolls, mashed potatoes or vegetables.',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with crusty rolls, mashed potatoes or vegetables.',
+				'alc_prep' => 0,
+				'alc_cook' => 480,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '7–8 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '7–8 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Beef',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '650g diced casserole beef
+1 onion
+1 pepper
+3 carrots
+2 celery sticks
+3 garlic cloves
+2 tbsp tomato purée
+1 beef stock cube
+3–4 sprigs fresh thyme
+1 tsp dried thyme
+Salt and pepper
+To add on cooking day:
+300–350ml water
+Gravy granules, if needed
+Crusty rolls, to serve',
+				'alc_method' => 'Add all the ingredients to a freezer bag.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Tip everything into the slow cooker and add 300–350ml water.
+Cook on LOW for 7–8 hours or HIGH for 4–5 hours, until the beef is thoroughly cooked and tender.
+Add gravy granules towards the end if you would like a thicker gravy.
+Serve with crusty rolls.
+Freezer bag label: Beef Casserole — Date: ____ LOW 7–8 hrs / HIGH 4–5 hrs. Add: 300–350ml water. Finish: gravy granules if needed. Serve: crusty rolls. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker beef casserole',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use a different cut of beef suitable for slow cooking or mince where appropriate, adjusting cooking time until tender and thoroughly cooked.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with crusty rolls.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DeSFuZPiqR2/" target="_blank" rel="noopener">Slow Cooker Beef Casserole on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-creamy-cajun-chicken-pasta',
+			'title' => 'Slow Cooker Creamy Cajun Chicken Pasta',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker Creamy Cajun Chicken Pasta',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve stirred through pasta with extra Parmesan if you like.',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve stirred through pasta with extra Parmesan if you like.',
+				'alc_prep' => 0,
+				'alc_cook' => 300,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'Cajun-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '650g chicken mini fillets
+1 onion
+3 garlic cloves
+2 tbsp Cajun seasoning
+1 chicken stock cube
+To add on cooking day:
+150ml water
+250ml double cream
+60g grated Parmesan
+300–350g pasta',
+				'alc_method' => 'Add the chicken, onion, garlic, Cajun seasoning and crumbled stock cube to a freezer bag.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Tip everything into the slow cooker and add 150ml water.
+Cook on LOW for 4–5 hours or HIGH for 2–3 hours, until the chicken is thoroughly cooked.
+Stir in the double cream and Parmesan for the final 15–20 minutes, until heated through.
+Cook the pasta separately according to the packet instructions, then stir it through the sauce.
+Freezer bag label: Creamy Cajun Chicken Pasta — Date: ____ LOW 4–5 hrs / HIGH 2–3 hrs. Add: 150ml water. Finish: 250ml double cream and 60g Parmesan (final 15–20 minutes). Serve: 300–350g cooked pasta. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker creamy cajun chicken pasta',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Chicken breast or thigh can be used instead of mini fillets; adjust cooking time until thoroughly cooked. Swap vegetables for whatever needs using up.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve stirred through pasta with extra Parmesan if you like.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DeSFuZPiqR2/" target="_blank" rel="noopener">Slow Cooker Creamy Cajun Chicken Pasta on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-sausage-casserole',
+			'title' => 'Slow Cooker Sausage Casserole',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker Sausage Casserole',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with mash and vegetables.',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with mash and vegetables.',
+				'alc_prep' => 0,
+				'alc_cook' => 420,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '6–7 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '6–7 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Pork',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '10 sausages (or as many as you need)
+6 smoked bacon rashers
+1 onion
+1 pepper
+2–3 garlic cloves
+1 tsp smoked paprika
+1 tsp mixed herbs
+1 tsp dried thyme
+2 tbsp tomato purée
+2 chicken stock cubes
+400g passata
+1 tbsp Worcestershire sauce
+1 tbsp dark brown sugar
+2 bay leaves
+To add on cooking day:
+150ml water
+1 jar butter beans, drained
+Gravy granules, if needed
+Mash and vegetables, to serve',
+				'alc_method' => 'Add all the freezer-bag ingredients together.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Tip everything into the slow cooker and add 150ml water.
+Cook on LOW for 6–7 hours or HIGH for 3–4 hours, until the sausages are thoroughly cooked.
+Stir in the drained butter beans for the final 30 minutes.
+Add gravy granules if you would like a thicker sauce, and remove the bay leaves before serving.
+Serve with mash and vegetables.
+Freezer bag label: Sausage Casserole — Date: ____ LOW 6–7 hrs / HIGH 3–4 hrs. Add: 150ml water. Finish: 1 jar drained butter beans (final 30 minutes), gravy granules optional. Serve: mash and vegetables. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker sausage casserole pork',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Swap vegetables, cheese or herbs for whatever you have in the fridge. Check individual ingredient labels for dietary requirements.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with mash and vegetables.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DeSFuZPiqR2/" target="_blank" rel="noopener">Slow Cooker Sausage Casserole on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-creamy-garlic-parmesan-chicken',
+			'title' => 'Slow Cooker Creamy Garlic Parmesan Chicken',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker Creamy Garlic Parmesan Chicken',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with pasta or mashed potatoes.',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with pasta or mashed potatoes.',
+				'alc_prep' => 0,
+				'alc_cook' => 300,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '650g chicken mini fillets
+1 onion, diced
+4 cloves garlic, minced
+1 chicken stock cube
+1 tsp Italian herbs
+1 tsp garlic granules
+1 tsp Dijon mustard
+½ tsp salt
+¼ tsp black pepper
+To add on cooking day:
+150ml water
+200ml double cream
+60g grated Parmesan
+2 handfuls of spinach (optional)
+Cornflour, if needed to thicken the sauce
+Pasta or mashed potatoes, to serve',
+				'alc_method' => 'Add all the ingredients to a freezer bag.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Tip everything into the slow cooker and add 150ml water.
+Cook on LOW for 4–5 hours or HIGH for 2–3 hours, until the chicken is thoroughly cooked.
+Stir through the double cream and Parmesan for the final 20–30 minutes, along with the spinach if using.
+Thicken with a little cornflour mixed with cold water if needed.
+Serve with pasta or mashed potatoes.
+Freezer bag label: Creamy Garlic Parmesan Chicken — Date: ____ LOW 4–5 hrs / HIGH 2–3 hrs. Add: 150ml water. Finish: 200ml double cream, 60g Parmesan and spinach (optional). Serve: pasta or mash. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker creamy garlic parmesan chicken',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Chicken breast or thigh can be used instead of mini fillets; adjust cooking time until thoroughly cooked. Swap vegetables for whatever needs using up.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with pasta or mashed potatoes.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/De14RfoiLrE/" target="_blank" rel="noopener">Slow Cooker Creamy Garlic Parmesan Chicken on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-sticky-honey-garlic-beef',
+			'title' => 'Slow Cooker Sticky Honey Garlic Beef',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker Sticky Honey Garlic Beef',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice, spring onions and sesame seeds.',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice, spring onions and sesame seeds.',
+				'alc_prep' => 0,
+				'alc_cook' => 300,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Beef',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'Asian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '500g beef mince
+1 red onion, diced
+1 red pepper, sliced
+1 yellow pepper, sliced
+4 cloves garlic, minced
+1 tbsp lazy ginger
+5 tbsp runny honey
+5 tbsp dark soy sauce
+2 tbsp rice wine vinegar
+1 tbsp tomato purée
+1 beef stock cube
+¼ tsp black pepper
+To add on cooking day:
+100ml water
+Cornflour, if needed to thicken the sauce
+Spring onions (optional, to serve)
+Sesame seeds (optional, to serve)
+Rice, to serve',
+				'alc_method' => 'Add all the ingredients to a freezer bag, breaking up the mince and mixing everything together.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Brown the mince in a frying pan, then tip everything into the slow cooker and add 100ml water.
+Cook on LOW for 4–5 hours or HIGH for 2–3 hours, until the beef is thoroughly cooked.
+Stir through and thicken with a little cornflour mixed with cold water if needed.
+Serve with rice and top with spring onions and sesame seeds if you like.
+Freezer bag label: Sticky Honey Garlic Beef — Date: ____ LOW 4–5 hrs / HIGH 2–3 hrs. Add: 100ml water. Finish: cornflour if needed. Serve: rice. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker sticky honey garlic beef',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use a different cut of beef suitable for slow cooking or mince where appropriate, adjusting cooking time until tender and thoroughly cooked.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with rice and top with spring onions and sesame seeds if you like.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/De14RfoiLrE/" target="_blank" rel="noopener">Slow Cooker Sticky Honey Garlic Beef on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-chicken-fajitas',
+			'title' => 'Slow Cooker Chicken Fajitas',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners', 'fakeaways' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker Chicken Fajitas',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve in tortilla wraps with coriander, sour cream and grated cheese.',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve in tortilla wraps with coriander, sour cream and grated cheese.',
+				'alc_prep' => 0,
+				'alc_cook' => 300,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'Mexican-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '650g chicken mini fillets
+1 red onion, sliced
+1 red pepper, sliced
+1 yellow pepper, sliced
+3 cloves garlic, minced
+2 tbsp tomato purée
+2 tsp smoked paprika
+2 tsp ground cumin
+1 tsp chilli powder (mild)
+1 tsp garlic granules
+1 tsp dried oregano
+Juice of 1 lime
+Salt & black pepper
+To add on cooking day:
+Splash of water, if needed
+Fresh coriander (optional)
+Sour cream (optional)
+Grated cheese (optional)
+Tortilla wraps, to serve',
+				'alc_method' => 'Add all the ingredients to a freezer bag.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Tip everything into the slow cooker. The chicken and peppers will release liquid, so only add a splash of water if needed.
+Cook on LOW for 4–5 hours or HIGH for 2–3 hours, until the chicken is thoroughly cooked.
+Shred the chicken using two forks and stir back through the peppers and sauce.
+Serve in tortilla wraps with your favourite toppings.
+Freezer bag label: Chicken Fajitas — Date: ____ LOW 4–5 hrs / HIGH 2–3 hrs. Add: splash of water if needed. Finish: shred chicken. Serve: tortilla wraps and toppings. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker chicken fajitas',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Chicken breast or thigh can be used instead of mini fillets; adjust cooking time until thoroughly cooked. Swap vegetables for whatever needs using up.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve in tortilla wraps with your favourite toppings.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/De14RfoiLrE/" target="_blank" rel="noopener">Slow Cooker Chicken Fajitas on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-bbq-pulled-pork',
+			'title' => 'Slow Cooker BBQ Pulled Pork',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker BBQ Pulled Pork',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve in brioche buns with chips and coleslaw.',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve in brioche buns with chips and coleslaw.',
+				'alc_prep' => 0,
+				'alc_cook' => 600,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '8–10 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '8–10 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Pork',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'American-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '1kg pork shoulder (trim as much visible fat as possible)
+1 red onion, sliced
+3 cloves garlic, minced
+150g BBQ sauce
+2 tbsp dark brown sugar
+2 tbsp apple cider vinegar
+1 tbsp Worcestershire sauce
+2 tsp smoked paprika
+1 tsp garlic granules
+1 tsp mustard
+½ tsp salt
+½ tsp black pepper
+To add on cooking day:
+Up to 100ml water, if needed
+Brioche buns, chips and coleslaw, to serve',
+				'alc_method' => 'Trim off as much of the visible fat from the pork shoulder as possible and cut into 3–4 large pieces.
+Add all the ingredients to a freezer bag.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Tip everything into the slow cooker and add up to 100ml water if needed.
+Cook on LOW for 8–10 hours or HIGH for 5–6 hours, until the pork is tender and easily shreds.
+Remove the pork and shred using two forks, discarding any remaining pieces of fat, then stir back into the sauce.
+Serve in brioche buns with chips and coleslaw.
+Freezer bag label: BBQ Pulled Pork — Date: ____ LOW 8–10 hrs / HIGH 5–6 hrs. Add: up to 100ml water if needed. Finish: shred pork and remove any remaining fat. Serve: brioche buns, chips and coleslaw. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker bbq pulled pork',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Swap vegetables, cheese or herbs for whatever you have in the fridge. Check individual ingredient labels for dietary requirements.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve in brioche buns with chips and coleslaw.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/De14RfoiLrE/" target="_blank" rel="noopener">Slow Cooker BBQ Pulled Pork on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-mild-peanut-butter-chicken-curry',
+			'title' => 'Slow Cooker Mild Peanut Butter Chicken Curry',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker Mild Peanut Butter Chicken Curry',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice and naan bread, with coriander and lime if you like.',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice and naan bread, with coriander and lime if you like.',
+				'alc_prep' => 0,
+				'alc_cook' => 300,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'Indian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '650g chicken mini fillets
+1 onion, diced
+1 red pepper, sliced
+3 cloves garlic, minced
+1 tbsp lazy ginger
+4 tbsp smooth peanut butter
+1 tin (400ml) coconut milk
+1 tbsp tomato purée
+1 tbsp curry powder (mild)
+1 tsp turmeric
+1 tsp ground cumin
+1 tsp garlic granules
+1 chicken stock cube
+1 tbsp soy sauce
+1 tbsp honey
+Salt & black pepper
+To add on cooking day:
+200ml water
+400ml coconut milk (if not using in freezer bag)
+Cornflour, if needed to thicken the sauce
+Extra vegetables (optional)
+Fresh coriander (optional)
+Lime juice, to taste (optional)
+Rice and naan bread, to serve',
+				'alc_method' => 'Add all the ingredients (except the water and extra coconut milk) to a freezer bag.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Tip everything into the slow cooker and add 200ml water and 400ml coconut milk. Stir well.
+Cook on LOW for 4–5 hours or HIGH for 2–3 hours, until the chicken is thoroughly cooked.
+Stir through and shred or slice the chicken.
+If the sauce is too thick, add a little extra water. If it is too thin, thicken with a little cornflour mixed with cold water.
+Serve with rice and naan bread.
+Freezer bag label: Mild Peanut Butter Chicken Curry — Date: ____ LOW 4–5 hrs / HIGH 2–3 hrs. Add: 200ml water and 400ml coconut milk. Finish: shred chicken and thicken sauce if needed. Serve: rice and naan bread. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker mild peanut butter chicken curry',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Chicken breast or thigh can be used instead of mini fillets; adjust cooking time until thoroughly cooked. Swap vegetables for whatever needs using up.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with rice and naan bread.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/De14RfoiLrE/" target="_blank" rel="noopener">Slow Cooker Mild Peanut Butter Chicken Curry on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-italian-beef-ragu',
+			'title' => 'Slow Cooker Italian Beef Ragu',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker Italian Beef Ragu',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with pasta and grated Parmesan.',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with pasta and grated Parmesan.',
+				'alc_prep' => 0,
+				'alc_cook' => 480,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '7–8 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '7–8 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Beef',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '800g diced beef (or 600g to reduce the cost)
+1 onion, diced
+1 red pepper, diced
+3 cloves garlic, minced
+700g passata
+2 tbsp tomato purée
+1 beef stock cube
+2 tsp Italian mixed herbs
+Salt & black pepper
+To add on cooking day:
+A little water, if needed
+Cornflour, if needed to thicken the sauce
+Grated Parmesan, to serve
+Pasta, to serve',
+				'alc_method' => 'Add all the ingredients to a freezer bag. Swill the passata jar with a little water and add this too.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Tip everything into the slow cooker.
+Cook on LOW for 7–8 hours or HIGH for 4–5 hours, until the beef is beautifully tender.
+Shred the beef with two forks and stir it through the rich tomato sauce.
+Serve with pasta and a generous sprinkle of Parmesan.
+Freezer bag label: Italian Beef Ragu — Date: ____ LOW 7–8 hrs / HIGH 4–5 hrs. Add: a little water if needed. Finish: shred beef, thicken if needed. Serve: pasta and Parmesan. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker italian beef ragu',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use a different cut of beef suitable for slow cooking or mince where appropriate, adjusting cooking time until tender and thoroughly cooked.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with pasta and a generous sprinkle of Parmesan.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DfkCxtoCVjI/" target="_blank" rel="noopener">Slow Cooker Italian Beef Ragu on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-creamy-tuscan-chicken',
+			'title' => 'Slow Cooker Creamy Tuscan Chicken',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker Creamy Tuscan Chicken',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with pasta, rice or mashed potatoes and Parmesan.',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with pasta, rice or mashed potatoes and Parmesan.',
+				'alc_prep' => 0,
+				'alc_cook' => 300,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '650g chicken mini fillets
+1 onion, diced
+3 cloves garlic, minced
+200g sun-dried tomatoes (in oil), drained and chopped
+1 tsp Italian mixed herbs
+1 tsp garlic granules
+500ml chicken stock (1 stock cube)
+100g cream cheese
+Salt & black pepper
+To add on cooking day:
+150ml double cream
+A handful of fresh spinach (optional)
+Grated Parmesan, to serve
+Pasta, rice or mashed potatoes, to serve',
+				'alc_method' => 'Add all the ingredients (except the cream and spinach) to a freezer bag.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Tip everything into the slow cooker.
+Cook on LOW for 4–5 hours or HIGH for 2–3 hours, until the chicken is tender.
+Shred the chicken using two forks and stir through the cream and spinach (if using).
+Serve with pasta, rice or mashed potatoes and a sprinkle of Parmesan.
+Freezer bag label: Creamy Tuscan Chicken — Date: ____ LOW 4–5 hrs / HIGH 2–3 hrs. Add: 150ml double cream and spinach (optional). Finish: shred chicken and stir through. Serve: pasta, rice or mash and Parmesan. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker creamy tuscan chicken',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Chicken breast or thigh can be used instead of mini fillets; adjust cooking time until thoroughly cooked. Swap vegetables for whatever needs using up.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with pasta, rice or mashed potatoes and a sprinkle of Parmesan.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DfkCxtoCVjI/" target="_blank" rel="noopener">Slow Cooker Creamy Tuscan Chicken on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-sticky-teriyaki-chicken',
+			'title' => 'Slow Cooker Sticky Teriyaki Chicken',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker Sticky Teriyaki Chicken',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice or noodles, sesame seeds and spring onions.',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice or noodles, sesame seeds and spring onions.',
+				'alc_prep' => 0,
+				'alc_cook' => 300,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '4–5 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'Asian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '650g chicken mini fillets
+1 onion, diced
+1 red pepper, sliced
+3 cloves garlic, minced
+120ml soy sauce
+4 tbsp honey
+2 tbsp light brown sugar
+1 tbsp ginger paste (or 2 tsp ground ginger)
+1 tbsp rice vinegar
+1 tbsp sesame oil (optional)
+To add on cooking day:
+Cornflour, to thicken the sauce if needed
+Sesame seeds, to serve
+Spring onions, to serve
+Rice or noodles, to serve',
+				'alc_method' => 'Add all the ingredients to a freezer bag.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Tip everything into the slow cooker.
+Cook on LOW for 4–5 hours or HIGH for 2–3 hours, until the chicken is tender.
+Shred the chicken using two forks and stir through the sticky teriyaki sauce.
+Serve with rice or noodles, then top with sesame seeds and spring onions.
+Freezer bag label: Sticky Teriyaki Chicken — Date: ____ LOW 4–5 hrs / HIGH 2–3 hrs. Add: cornflour if needed to thicken. Finish: shred chicken and stir through. Serve: rice or noodles, sesame seeds and spring onions. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker sticky teriyaki chicken',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Chicken breast or thigh can be used instead of mini fillets; adjust cooking time until thoroughly cooked. Swap vegetables for whatever needs using up.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with rice or noodles, then top with sesame seeds and spring onions.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DfkCxtoCVjI/" target="_blank" rel="noopener">Slow Cooker Sticky Teriyaki Chicken on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-spanish-chicken-chorizo',
+			'title' => 'Slow Cooker Spanish Chicken & Chorizo',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker Spanish Chicken & Chorizo',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice or crusty bread and fresh parsley.',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with rice or crusty bread and fresh parsley.',
+				'alc_prep' => 0,
+				'alc_cook' => 420,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '6–7 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '6–7 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Chicken & chorizo',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'Spanish-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '650g chicken mini fillets
+225g chorizo, sliced
+1 onion, diced
+1 red pepper, diced
+1 yellow pepper, diced
+3 cloves garlic, minced
+700g passata
+1 tbsp tomato purée
+1 chicken stock cube
+1 tsp smoked paprika
+1 tsp dried oregano
+Salt & black pepper
+To add on cooking day:
+150g baby potatoes, halved or quartered (optional)
+A handful of fresh parsley, to serve
+Rice or crusty bread, to serve',
+				'alc_method' => 'Add all the ingredients (except the potatoes) to a freezer bag. Swill the passata jar with a little water and add this too.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Tip everything into the slow cooker. Add the potatoes (if using) and give it a good mix.
+Cook on LOW for 6–7 hours or HIGH for 3–4 hours, until the chicken is tender.
+Shred the chicken using two forks and stir it through the sauce.
+Serve with rice or crusty bread and a sprinkle of fresh parsley.
+Freezer bag label: Spanish Chicken & Chorizo — Date: ____ LOW 6–7 hrs / HIGH 3–4 hrs. Add: baby potatoes (optional). Finish: shred chicken and stir through. Serve: rice or crusty bread and parsley. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker spanish chicken chorizo',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Chicken breast or thigh can be used instead of mini fillets; adjust cooking time until thoroughly cooked. Swap vegetables for whatever needs using up.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with rice or crusty bread and a sprinkle of fresh parsley.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DfkCxtoCVjI/" target="_blank" rel="noopener">Slow Cooker Spanish Chicken & Chorizo on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'slow-cooker-sausages-in-a-rich-onion-gravy',
+			'title' => 'Slow Cooker Sausages in a Rich Onion Gravy',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Slow Cooker Sausages in a Rich Onion Gravy',
+			'meta' => array(
+				'alc_summary' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with mashed potatoes, roast potatoes or crusty bread and…',
+				'alc_intro' => 'I love having a dinner like this ready in the freezer for busy days. Prep it ahead, freeze flat and pop it into the slow cooker once fully defrosted. Serve with mashed potatoes, roast potatoes or crusty bread and parsley.',
+				'alc_prep' => 0,
+				'alc_cook' => 420,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => '6–7 hrs on LOW (plus defrosting)',
+				'alc_total_label' => '6–7 hrs on LOW (plus defrosting)',
+				'alc_main_ingredient' => 'Pork',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker, freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '8 sausages
+2 large onions, sliced
+3 cloves garlic, minced
+2 tbsp tomato purée
+2 tbsp Worcestershire sauce
+1 beef stock cube
+300ml boiling water
+1 tsp dried thyme
+1 tsp dried rosemary
+Salt & black pepper
+To add on cooking day:
+Cornflour, to thicken the gravy if needed
+Fresh parsley, to serve
+Mashed potatoes, roast potatoes or crusty bread, to serve',
+				'alc_method' => 'Add all the ingredients to a freezer bag.
+Seal, label and freeze flat.
+Defrost fully in the fridge before cooking.
+Tip everything into the slow cooker.
+Cook on LOW for 6–7 hours or HIGH for 3–4 hours, until the sausages are cooked through and the onions are soft and jammy.
+If you would like a thicker gravy, mix 1–2 tbsp cornflour with a splash of cold water, stir into the slow cooker and cook for a further 10–15 minutes.
+Serve with mashed potatoes, roast potatoes or crusty bread and a sprinkle of fresh parsley.
+Freezer bag label: Sausages in a Rich Onion Gravy — Date: ____ LOW 6–7 hrs / HIGH 3–4 hrs. Add: cornflour if needed to thicken. Finish: thicken gravy if needed. Serve: mashed potatoes, roast potatoes or crusty bread and parsley. Defrost fully in the fridge before cooking.',
+				'alc_tips' => 'Tip: Prep all your vegetables first, label every bag with the cooking instructions and anything that needs adding, and freeze flat to save space.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'slow cooker sausages in a rich onion gravy pork',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Swap vegetables, cheese or herbs for whatever you have in the fridge. Check individual ingredient labels for dietary requirements.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with mashed potatoes, roast potatoes or crusty bread and a sprinkle of fresh parsley.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Assemble the freezer-bag ingredients, label and freeze flat. Keep cooking-day ingredients separate. Defrost fully in the fridge before cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly and refrigerate for up to 48 hours. Reheat only once until steaming hot. If serving with rice, cool rice within one hour and refrigerate for up to 24 hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze the uncooked prepared bag for up to 3 months. Defrost fully in the fridge before slow cooking. Cool cooked leftovers promptly before freezing separately.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>Can I make this ahead?</summary><!-- wp:paragraph --><p>Yes — see Make Ahead and Freezing above. Always defrost thoroughly in the fridge and make sure food is piping hot throughout before serving.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DfkCxtoCVjI/" target="_blank" rel="noopener">Slow Cooker Sausages in a Rich Onion Gravy on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'chicken-poppers',
+			'title' => 'Chicken Poppers',
+			'collections' => array( 'lunchbox-line-up' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly' ),
+			'image' => '',
+			'image_alt' => 'Chicken Poppers',
+			'meta' => array(
+				'alc_summary' => 'These chicken poppers are so easy and you only need 4 ingredients! They’re perfect for popping into lunchboxes, and another really easy one to batch make and keep in the freezer',
+				'alc_intro' => 'These chicken poppers are so easy and you only need 4 ingredients! They’re perfect for popping into lunchboxes, and another really easy one to batch make and keep in the freezer',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 17,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'poppers',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Air fryer',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Air fryer',
+				'alc_dietary' => '',
+				'alc_ingredients' => '400g chicken sausages
+40g breadcrumbs
+1 carrot (or you can use courgette)
+40g cheddar',
+				'alc_method' => 'Remove the chicken sausage meat from the skins and add to a bowl.
+Add the breadcrumbs, grated carrot and cheddar and mix everything together really well.
+Roll the mixture into little bite-sized balls.
+Pop into the air fryer at 180°C for around 10–12 minutes, turning halfway, until golden and cooked all the way through.
+Leave to cool completely before adding to lunchboxes. FREEZER TIP: Once cooled, pop them into a freezer-safe bag or container and freeze. Take out what you need and defrost ready for lunchboxes!',
+				'alc_tips' => 'Tip: Keep the pieces similar in size for even cooking.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'chicken poppers',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Adjust the seasoning to taste.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with a dip or pack cold with an ice pack.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Keep the pieces similar in size for even cooking.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DeEbSi0iTi9/" target="_blank" rel="noopener">Chicken Poppers on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'butternut-squash-soup',
+			'title' => 'Butternut Squash Soup',
+			'collections' => array( 'easy-family-dinners' ),
+			'tags' => array(  ),
+			'image' => '',
+			'image_alt' => 'Butternut Squash Soup',
+			'meta' => array(
+				'alc_summary' => 'Soup season is officially here and this one is up there with my absolute favourites! It’s ridiculously easy, full of flavour and just feels good for the soul!',
+				'alc_intro' => 'Soup season is officially here and this one is up there with my absolute favourites! It’s ridiculously easy, full of flavour and just feels good for the soul!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 35–45 mins (estimated)',
+				'alc_total_label' => 'About 35–45 mins (estimated)',
+				'alc_main_ingredient' => 'Butternut squash',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => '',
+				'alc_ingredients' => '1 butternut squash
+1 red onion
+1 red pepper
+4 garlic cloves
+1 thumb-sized piece of fresh ginger (don’t use as much as I did as it may blow your head off)
+Chilli flakes, to taste
+Olive oil
+1 tin coconut milk
+1 chicken or vegetable stock cube
+Juice of half a lime
+Water, as needed
+Salt & pepper
+Roasted squash seeds, to serve
+Extra virgin olive oil, to serve',
+				'alc_method' => 'Cut the butternut squash into chunks (no need to peel) and add to a roasting tray with the onion, pepper, garlic and ginger.
+Sprinkle over some chilli flakes, season with salt and pepper and drizzle generously with olive oil. Roast at 200°C fan for 20–25 minutes.
+Pour in the coconut milk and add the stock cube, lime & then return to the oven for another 20 minutes.
+Blend everything until completely smooth. Add a little water until you reach your preferred consistency - I personally LOVE a thick soup!
+Pour into bowls, sprinkle over some roasted squash seeds and finish with a drizzle of olive oil. Serve with toasted sourdough and plenty of butter',
+				'alc_tips' => 'Tip: Blend carefully in batches if using a jug blender.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'butternut squash soup',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try vegetable stock instead of chicken stock where applicable.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with crusty bread.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Blend carefully in batches if using a jug blender.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/Dd1_ouBi_jY/" target="_blank" rel="noopener">Butternut Squash Soup on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'beef-brisket-3-ways',
+			'title' => 'Beef Brisket 3 Ways',
+			'collections' => array( 'slow-cooker-stash', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Batch cooking' ),
+			'image' => '',
+			'image_alt' => 'Beef Brisket 3 Ways',
+			'meta' => array(
+				'alc_summary' => 'When I say this takes about 5 minutes to throw together, I’m not exaggerating. I personally like to brown the beef first but you can skip that step and make it even easier! And here I am showing you 3 different ways to…',
+				'alc_intro' => 'When I say this takes about 5 minutes to throw together, I’m not exaggerating. I personally like to brown the beef first but you can skip that step and make it even easier! And here I am showing you 3 different ways to serve it - with mash & veg, as mini pot pies or piled into a warm ciabatta roll',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Beef',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Slow cooker',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Slow cooker',
+				'alc_dietary' => '',
+				'alc_ingredients' => '1 beef brisket joint
+2 onions (I used 1 white & 1 red)
+1 red pepper
+3 garlic cloves or a good squeeze of garlic purée
+1 tsp dried thyme
+1 tsp dried oregano
+1 tbsp Worcestershire sauce
+1 tbsp brown sugar
+2 bay leaves
+Salt & pepper',
+				'alc_method' => 'Pat the brisket dry, season generously with salt and pepper and brown really well on all sides in a hot pan. You can skip the browning if you’re short on time!
+Roughly chop the onions and pepper and add them to the slow cooker with the garlic, thyme, oregano, Worcestershire sauce, brown sugar and bay leaves.
+Add the brisket, pop the lid on and cook low and slow until the beef is super tender and falling apart.
+Remove the bay leaves, shred the beef (thicken the gravy if needed) and mix it back through all those lovely juices. TO SERVE 3 WAYS: - Mash & veg: Serve the shredded brisket over creamy mashed potato with your favourite veggies. - Mini pot pies: Spoon the brisket into individual pie dishes, top with puff pastry lids and brush with beaten egg or milk. Cook at 180°C fan for around 20 minutes until puffed and golden. - Ciabatta rolls: Load the brisket into warm ciabatta rolls with plenty of those lovely juices. I think mash is the winner for me but those ciabatta rolls are PERFECT for when you simply CBA Which way are you choosing?!',
+				'alc_tips' => 'Tip: Slice or shred the brisket once tender.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'beef brisket 3 ways',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use the serving variations in the method.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve using any of the three ideas below.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Slice or shred the brisket once tender.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DdtE_ioCNep/" target="_blank" rel="noopener">Beef Brisket 3 Ways on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'beef-short-rib-ragu',
+			'title' => 'Beef Short Rib Ragu',
+			'collections' => array( 'easy-family-dinners' ),
+			'tags' => array( 'Make-ahead', 'Batch cooking' ),
+			'image' => 'short-rib-ragu.jpg',
+			'image_alt' => 'Beef Short Rib Ragu',
+			'meta' => array(
+				'alc_summary' => 'Staying in is officially the new going out (especially when the food is this good hehe) I made this beef short rib ragu for our girls weekend away and it was UNREAL. The beef literally melts in your mouth!',
+				'alc_intro' => 'Staying in is officially the new going out (especially when the food is this good hehe) I made this beef short rib ragu for our girls weekend away and it was UNREAL. The beef literally melts in your mouth!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Beef',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => '',
+				'alc_ingredients' => '3 large beef short ribs (mine were from Costco and were pretty big!)
+1 large carrot
+1 large stick of celery
+1 white onion
+4 large garlic cloves
+2 tbsp tomato purée
+1 x 185ml bottle red wine
+400–500g passata
+500ml beef stock or beef bone broth
+A handful of fresh basil
+2 bay leaves
+Salt & pepper
+Olive oil
+Fresh pasta, to serve',
+				'alc_method' => 'Season the short ribs generously with salt and pepper and rub with a little olive oil. Add to a hot pan in batches and brown really well on all sides, then remove and set aside.
+Roughly chop the carrot, celery and onion and add them to the same pan. Cook until they begin to soften.
+Add the garlic and tomato purée and cook for another minute or two.
+Pour in the red wine, scraping all those lovely bits from the bottom of the pan, and allow it to reduce down.
+Add the passata and beef stock/bone broth, then return the short ribs to the pan. Add the fresh basil and bay leaves.
+Pop the lid on and cook low and slow for around 4 hours, until the beef is incredibly tender and falling away from the bone.
+Remove the short ribs and pull all the meat from the bones, discarding any excess fat.
+Remove the bay leaves, then blitz the sauce until smooth. I like to keep a little sauce to one side to stir through the pasta before serving.
+Add the shredded beef back into the sauce and stir everything together. I made this the day before we travelled, kept it in the fridge and reheated it with some fresh pasta when we were ready to eat - perfect for our weekend away!',
+				'alc_tips' => 'Tip: Cook until the beef pulls away easily from the bone.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'beef short rib ragu',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use another slow-cooking cut of beef.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with pasta and grated cheese.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Cook until the beef pulls away easily from the bone.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DdrZlapqB1l/" target="_blank" rel="noopener">Beef Short Rib Ragu on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'cheesy-bagels',
+			'title' => 'Cheesy Bagels',
+			'collections' => array( 'lunchbox-line-up', 'baking' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly' ),
+			'image' => '',
+			'image_alt' => 'Cheesy Bagels',
+			'meta' => array(
+				'alc_summary' => 'These have to be one of the easiest recipes yet and the kids were BUZZING with them because they are bagel obsessed! They’re so simple to make and perfect for popping in the freezer ready for lunchboxes.',
+				'alc_intro' => 'These have to be one of the easiest recipes yet and the kids were BUZZING with them because they are bagel obsessed! They’re so simple to make and perfect for popping in the freezer ready for lunchboxes.',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 8,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'bagels',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Cheese',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Baking tray',
+				'alc_dietary' => '',
+				'alc_ingredients' => '400g self-raising flour
+400g full-fat Greek yoghurt
+1 tsp garlic granules
+Handful of cheddar
+Handful of mozzarella
+1 egg (or milk) for brushing',
+				'alc_method' => 'Add the flour, Greek yoghurt, garlic granules, cheddar and mozzarella to a bowl and mix until a dough forms.
+Split the dough into 8 equal pieces. Roll each piece into a sausage shape, then bring the ends together and press to form a bagel.
+Place onto a lined baking tray and brush with beaten egg. You can sprinkle with extra cheese here if you fancy!
+Bake at 180°C fan for approximately 20 minutes until golden.
+Allow to cool slightly before cutting in half. If you’re freezing them, I’d definitely recommend cutting them in half first - it makes them SO much easier to grab straight from the freezer',
+				'alc_tips' => 'Tip: Keep the dough lightly floured when shaping.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'cheesy bagels cheese',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try a different grated cheese.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with lunchbox fillings or soup.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in a cool, dry place; refrigerate if topped with perishable frosting. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Keep the dough lightly floured when shaping.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DdmFA2viwhP/" target="_blank" rel="noopener">Cheesy Bagels on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'custard-cream-buns',
+			'title' => 'Custard Cream Buns',
+			'collections' => array( 'baking' ),
+			'tags' => array( 'Vegetarian' ),
+			'image' => 'custard-cream-buns.jpg',
+			'image_alt' => 'Custard Cream Buns',
+			'meta' => array(
+				'alc_summary' => 'I got my hands on the viral Custard Cream Spread and I have created something VERY special with it I’m absolutely LOVING getting more creative with my recipes at the minute. I definitely feel like I’m getting braver…',
+				'alc_intro' => 'I got my hands on the viral Custard Cream Spread and I have created something VERY special with it I’m absolutely LOVING getting more creative with my recipes at the minute. I definitely feel like I’m getting braver with what I make and these might just be one of my favourites yet!',
+				'alc_prep' => 0,
+				'alc_cook' => 180,
+				'alc_serves' => 12,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'buns',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 2–3 hrs incl. proving (estimated)',
+				'alc_total_label' => 'About 2–3 hrs incl. proving (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Dessert & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Mixing bowl, Baking tray',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => 'For the flour paste
+30g bread flour
+180ml water
+For the dough
+500g bread flour
+65g caster sugar
+7g fast-action yeast
+¾ tsp salt
+80ml warm milk
+80ml double cream
+1 egg
+1 tsp vanilla paste or vanilla essence
+100g unsalted soft butter
+For the filling
+120g salted butter, softened
+200g M&S Custard Cream Spread
+25g light brown sugar
+For the frosting
+140g soft cheese
+60g unsalted butter, softened
+60g icing sugar
+100g M&S Custard Cream Spread
+Custard Cream biscuits, to finish',
+				'alc_method' => 'Add the flour and water for the flour paste to a small pan and cook over a medium heat, stirring until it becomes a thick paste. Leave to cool.
+In a large bowl, mix together the bread flour, sugar and yeast. Add the warm milk, double cream, egg, vanilla and cooled flour paste then mix until a dough forms.
+Knead for a few minutes, then add the salt and softened butter a little at a time until combined and the dough is soft. Cover and leave to rise for around 1 hour, or until lovely and puffy.
+Mix together the softened salted butter, Custard Cream Spread and light brown sugar until you have a spreadable filling.
+Roll the dough into a rectangle (around 45cm in length), spread the filling evenly over the top, then roll it up tightly and cut into 12 buns.
+Place the buns into a lined baking dish, cover and leave to rise for another hour until nice and puffy.
+Drizzle over some cream (optional) and bake at 160°C fan for 30–35 minutes until risen and golden.
+Mix together the soft cheese, butter, icing sugar and Custard Cream Spread until smooth, then spread over the buns while they’re still slightly warm.
+Finish each bun with a whole Custard Cream biscuit.
+And there you have it… CUSTARD CREAM BUNS You saw them here first!
+#',
+				'alc_tips' => 'Tip: Allow the buns to cool before adding any topping.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'custard cream buns store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try vanilla or a little lemon zest.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve as a sweet snack.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in the fridge. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Allow the buns to cool before adding any topping.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DdbS71eKULT/" target="_blank" rel="noopener">Custard Cream Buns on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'no-bake-jammy-oat-bars',
+			'title' => 'No-Bake Jammy Oat Bars',
+			'collections' => array( 'lunchbox-line-up', 'baking' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly', 'Vegetarian' ),
+			'image' => '',
+			'image_alt' => 'No-Bake Jammy Oat Bars',
+			'meta' => array(
+				'alc_summary' => 'I can’t quite believe we’re already on EPISODE 10! These no-bake jammy oat bars are probably one of the easiest recipes we’ve made so far - just 5 ingredients, no baking and perfect for making ahead for lunchboxes!',
+				'alc_intro' => 'I can’t quite believe we’re already on EPISODE 10! These no-bake jammy oat bars are probably one of the easiest recipes we’ve made so far - just 5 ingredients, no baking and perfect for making ahead for lunchboxes!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 8,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'bars',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_total_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'No-bake',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => '200g rolled oats
+70g unsalted butter, melted
+70g maple syrup
+½ tsp vanilla extract
+100-120g raspberry jam',
+				'alc_method' => 'Add the oats, melted butter, maple syrup and vanilla to a bowl and mix until everything is really well combined and all the oats are coated.
+Add half of the oat mixture to a lined loaf tin and press down really firmly into an even layer.
+Spread over the raspberry jam, leaving a small gap around the edges.
+Add the remaining oat mixture on top and press down firmly again so the jam is completely covered.
+Pop into the fridge for at least 4 hours, or ideally overnight, until nice and firm.
+Remove from the tin, slice into bars and enjoy! You can obviously switch up the jam for whatever flavour you fancy too!',
+				'alc_tips' => 'Tip: Press the oat mixture firmly so the bars hold together.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'no bake jammy oat bars store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try a different jam.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Pack chilled with an ice pack if needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in the fridge. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Press the oat mixture firmly so the bars hold together.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DdY58-6CWDd/" target="_blank" rel="noopener">No-Bake Jammy Oat Bars on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'cottage-pie-boats',
+			'title' => 'Cottage Pie Boats',
+			'collections' => array( 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead' ),
+			'image' => 'cottage-pie-boats.jpg',
+			'image_alt' => 'Cottage Pie Boats',
+			'meta' => array(
+				'alc_summary' => 'Cottage pie is definitely one of our family favourites but this time I turned it into crispy loaded potato boats to make it a bit more fun for the kids! I also had leftover meat so I’ve got a dinner in the freezer ready…',
+				'alc_intro' => 'Cottage pie is definitely one of our family favourites but this time I turned it into crispy loaded potato boats to make it a bit more fun for the kids! I also had leftover meat so I’ve got a dinner in the freezer ready for a night when I cannot be bothered',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Dessert & Snack',
+				'alc_cook_method' => 'Oven & Hob',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => '',
+				'alc_ingredients' => '4 baking potatoes
+750g beef mince
+1 onion
+1 pepper
+1 carrot
+2–3 garlic cloves (or garlic purée)
+1 tsp dried thyme
+2 tbsp plain flour
+2 tbsp tomato purée
+700ml beef stock or broth
+1 tbsp Worcestershire sauce
+Gravy granules (if you need to speed it up)
+Butter
+Grated cheese',
+				'alc_method' => 'Spray the potatoes with a little oil and bake until cooked through (timing depends on potato size) with lovely crispy skins. If you’re also making a bigger cottage pie also get your potatoes boiling for some mash!
+Meanwhile soften the onion, pepper and carrot in a little oil.
+Add the mince and brown, then add the garlic and thyme.
+Stir through the flour and tomato purée and cook for a minute.
+Gradually add the beef stock or broth, followed by a generous splash (or multiple ) of Worcestershire sauce.
+Leave to simmer until thick and rich. If you’re short on time add some gravy granules to help thicken it.
+Cut the baked potatoes in half and scoop out most of the middle.
+Fill each potato skin with the cottage pie mixture.
+Mash the potato you’ve scooped out with a little butter and grated cheese, then spoon it back on top.
+Pop back into the oven at 180°C fan for 10 minutes or until the cheese is golden and melted, then serve! Family dinner SORTED',
+				'alc_tips' => 'Tip: Choose similarly sized potatoes so they cook evenly.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'cottage pie boats store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use a different melting cheese.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with peas or greens.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Choose similarly sized potatoes so they cook evenly.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DdYj7w_igvX/" target="_blank" rel="noopener">Cottage Pie Boats on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'roasted-tomato-soup',
+			'title' => 'Roasted Tomato Soup',
+			'collections' => array( 'easy-family-dinners' ),
+			'tags' => array( 'Vegetarian' ),
+			'image' => '',
+			'image_alt' => 'Roasted Tomato Soup',
+			'meta' => array(
+				'alc_summary' => 'Soup season is officially here and we’re starting with an absolute classic This is one of those recipes that makes you wonder why you ever bought tomato soup because it’s so easy to make, tastes absolutely delicious and…',
+				'alc_intro' => 'Soup season is officially here and we’re starting with an absolute classic This is one of those recipes that makes you wonder why you ever bought tomato soup because it’s so easy to make, tastes absolutely delicious and paired with a crispy cheese toastie… perfection',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 35–45 mins (estimated)',
+				'alc_total_label' => 'About 35–45 mins (estimated)',
+				'alc_main_ingredient' => 'Tomato',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Blender',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => 'A mix of tomatoes & baby tomatoes
+1 red onion
+1 white onion
+2 red peppers
+1 whole bulb of garlic
+1 tsp mixed herbs
+A good glug of olive oil
+Approx 150ml vegetable stock/broth
+A handful of fresh basil
+Approx 100ml double cream
+Black pepper, to serve',
+				'alc_method' => 'Add the tomatoes, onions and peppers to a large roasting tin. Add the whole bulb of garlic, sprinkle over the mixed herbs and drizzle everything generously with olive oil.
+Roast at 180°C fan for around 30 minutes, until everything is lovely and soft and starting to caramelise.
+Squeeze the roasted garlic from the bulb and add it to a blender along with all of the roasted vegetables and a handful of fresh basil.
+Blend until smooth, gradually adding the vegetable stock/broth until the soup reaches your preferred consistency. I used around 150ml but add more or less depending on how thick you like it.
+Pour into a pan and stir through around 100ml double cream. Warm gently if needed.
+Serve with an extra drizzle of cream and plenty of black pepper. And I’m sorry but it’s criminal to have tomato soup without a cheese toastie on the side',
+				'alc_tips' => 'Tip: Roast the vegetables until soft before blending.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'roasted tomato soup',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Add extra stock for a thinner soup.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with a cheese toastie.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Roast the vegetables until soft before blending.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DdWWP2vi-BH/" target="_blank" rel="noopener">Roasted Tomato Soup on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'chicken-bacon-gravy-plait',
+			'title' => 'Chicken & Bacon Gravy Plait',
+			'collections' => array( 'easy-family-dinners' ),
+			'tags' => array(  ),
+			'image' => 'chicken-bacon-plait.jpg',
+			'image_alt' => 'Chicken & Bacon Gravy Plait',
+			'meta' => array(
+				'alc_summary' => 'You know those recipes you make once and instantly know they’re going to become a family favourite? Well, this chicken & bacon gravy plait is definitely one of those! Crispy golden puff pastry filled with chicken…',
+				'alc_intro' => 'You know those recipes you make once and instantly know they’re going to become a family favourite? Well, this chicken & bacon gravy plait is definitely one of those! Crispy golden puff pastry filled with chicken, bacon, veggies and the most delicious thick gravy… to say this is to die for is an understatement',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Chicken & bacon',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => '',
+				'alc_ingredients' => '1 roll ready-rolled puff pastry
+2 large chicken breasts
+3 smoked back bacon rashers, fat trimmed
+1 white onion
+1 carrot
+Garlic (cloves or purée)
+1 tsp thyme
+1 tbsp lain flour
+Chicken broth/stock
+A little thick gravy
+1 egg, for brushing',
+				'alc_method' => 'Finely dice the onion and carrot and add to a pan with a little oil. Cook for around 5–6 minutes until they start to soften.
+Add the bacon and cook until it starts to colour.
+Add the garlic and thyme, followed by the chicken, which I chopped into really small pieces so you get a bit of everything in every slice.
+Once the chicken is cooked sprinkle over the plain flour and stir everything together for 1–2 minutes.
+Gradually pour in the chicken broth, stirring as you go, and let it bubble away until you have a really thick gravy.
+Add a little dribble of thick gravy into the pie mixture, give it a stir and then leave the filling to cool completely.
+Unroll the puff pastry and spoon the filling in a line down the middle. Cut diagonal strips down either side and alternate folding them over the filling to create the plait.
+Brush with beaten egg and bake at 200°C fan for around 25 minutes, or until puffed and beautifully golden.
+Leave to rest for 5 minutes before slicing. Proper comfort food and one I already know we’ll be making on repeat',
+				'alc_tips' => 'Tip: Cool the filling before adding it to the pastry.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'chicken bacon gravy plait',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try leftover cooked chicken where suitable.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with mash and vegetables.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Cool the filling before adding it to the pastry.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DdUzbDjC63g/" target="_blank" rel="noopener">Chicken & Bacon Gravy Plait on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'sausage-casserole',
+			'title' => 'Sausage Casserole',
+			'collections' => array( 'easy-family-dinners' ),
+			'tags' => array(  ),
+			'image' => '',
+			'image_alt' => 'Sausage Casserole',
+			'meta' => array(
+				'alc_summary' => 'You know those recipes you make on repeat, everyone enjoys and you KNOW you can rely on when you’re stuck on what to make for dinner? Well, this sausage casserole is definitely one of ours! It’s perfect now the…',
+				'alc_intro' => 'You know those recipes you make on repeat, everyone enjoys and you KNOW you can rely on when you’re stuck on what to make for dinner? Well, this sausage casserole is definitely one of ours! It’s perfect now the weather’s getting a little colder & we’re heading into the autumn.',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Pork',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Air fryer & Hob',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Air fryer',
+				'alc_dietary' => '',
+				'alc_ingredients' => '8 sausages
+6 smoked bacon rashers or pancetta
+1 onion
+1 pepper
+2–3 garlic cloves (or garlic purée)
+1 tsp smoked paprika
+1 tsp mixed herbs
+1 tsp dried thyme (or a few fresh thyme sprigs)
+2 tbsp tomato purée
+Chicken stock (I used 2 bone broth cubes just because I like to be extra)
+400g passata
+Approx. 300ml water
+1 tbsp Worcestershire sauce
+1 tbsp dark brown sugar
+2 bay leaves
+1 jar/can butter beans
+Gravy granules (optional, to thicken)',
+				'alc_method' => 'Cook the sausages in the air fryer until nicely browned.
+Meanwhile, add the onion and pepper to a large pan and cook until they start to soften, then add the bacon and cook through.
+Add the garlic, smoked paprika, mixed herbs and thyme, followed by the tomato purée, and give everything a good stir.
+Pour in the chicken stock and passata. Fill the empty passata jar with approx. 300ml water, give it a good shake to get every last bit out and add that too.
+Add the Worcestershire sauce, brown sugar and bay leaves, then add the cooked sausages and drained butter beans.
+Pop the lid on and simmer for around 20 minutes, giving it a stir every now and then. You can leave it longer if you have the time!
+Remove the lid and cook for another 5–10 minutes to let the sauce reduce and thicken. If you’re short on time, a little sprinkle of gravy granules will do the job. We LOVE ours with creamy mash and veggies but it also works really well with rice or some crusty bread',
+				'alc_tips' => 'Tip: Simmer until the sauce is rich and the sausages are cooked through.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'sausage casserole pork',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use your favourite sausages.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with mash or crusty bread.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Simmer until the sauce is rich and the sausages are cooked through.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DdQlUOMqeEd/" target="_blank" rel="noopener">Sausage Casserole on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'gingerbread-white-chocolate-cookies',
+			'title' => 'Gingerbread & White Chocolate Cookies (M&S-Inspired)',
+			'collections' => array( 'festive-favourites', 'baking' ),
+			'tags' => array( 'Vegetarian' ),
+			'image' => '',
+			'image_alt' => 'Gingerbread & White Chocolate Cookies (M&S-Inspired)',
+			'meta' => array(
+				'alc_summary' => 'M&S Gingerbread & White Chocolate Cookies… but homemade If you love the M&S ones, you NEED to try making these at home. Soft and chewy in the middle, packed with white chocolate, little chunks of fudge and that perfect…',
+				'alc_intro' => 'M&S Gingerbread & White Chocolate Cookies… but homemade If you love the M&S ones, you NEED to try making these at home. Soft and chewy in the middle, packed with white chocolate, little chunks of fudge and that perfect gingerbread flavour',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 10,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'cookies',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_total_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_main_ingredient' => 'Chocolate',
+				'alc_meal_type' => 'Dessert & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Mixing bowl, Baking tray',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => '125g salted butter
+100g dark brown sugar
+75g caster sugar
+1 tbsp black treacle
+2 egg yolks
+230g plain flour
+20g cornflour
+½ tsp baking powder
+½ tsp bicarbonate of soda
+2 tsp ground ginger
+150g white chocolate
+75g soft salted caramel fudge',
+				'alc_method' => 'Cream together the butter, dark brown sugar and caster sugar until combined.
+Add the egg yolks and black treacle and beat again.
+Add the plain flour, cornflour, baking powder, bicarbonate of soda and ground ginger and mix until a cookie dough forms.
+Fold through around 125g of the white chocolate and 60g of the fudge, keeping the rest back for the tops.
+Divide into 10 cookie dough balls, keeping them nice and tall rather than flattening them, then chill for at least 1 hour.
+Bake at 170°C fan for 10–12 minutes. They’ll still look soft when they come out — that’s exactly what you want!
+Give the tray a little tap/drop on the worktop, then press the remaining white chocolate and fudge into the tops while they’re still warm.
+Leave them on the tray for around 10 minutes to firm up before moving them.',
+				'alc_tips' => 'Tip: Leave space between cookies on the tray.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'gingerbread white chocolate cookies m s inspired',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try dark chocolate instead of white chocolate.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with a cup of tea.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in a cool, dry place; refrigerate if topped with perishable frosting. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Leave space between cookies on the tray.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DdLWaMBCKbG/" target="_blank" rel="noopener">Gingerbread & White Chocolate Cookies (M&S-Inspired) on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'easy-homemade-focaccia',
+			'title' => 'Easy Homemade Focaccia',
+			'collections' => array( 'baking', 'easy-family-dinners' ),
+			'tags' => array( 'Vegetarian' ),
+			'image' => 'focaccia.jpg',
+			'image_alt' => 'Easy Homemade Focaccia',
+			'meta' => array(
+				'alc_summary' => 'This focaccia is one of the easiest breads to make. It’s delicious dipped in olive oil & balsamic vinegar, with soups, made into a sandwich or just eaten straight away (which is what mostly happens in our house ).',
+				'alc_intro' => 'This focaccia is one of the easiest breads to make. It’s delicious dipped in olive oil & balsamic vinegar, with soups, made into a sandwich or just eaten straight away (which is what mostly happens in our house ).',
+				'alc_prep' => 0,
+				'alc_cook' => 180,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 2–3 hrs incl. proving (estimated)',
+				'alc_total_label' => 'About 2–3 hrs incl. proving (estimated)',
+				'alc_main_ingredient' => 'Flour',
+				'alc_meal_type' => 'Dessert & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Baking tray',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => '500g white bread flour
+400ml warm water
+1 tbsp olive oil
+7g instant yeast
+1 tsp sugar
+2 tsp salt
+Extra olive oil (for the tray & drizzling)
+Your choice of toppings…
+I did one with sea salt & rosemary and another with jalapeños, cheddar and mozzarella
+Other toppings you can use: olives, peppers, onions, pizza sauce, garlic butter etc',
+				'alc_method' => 'In a bowl whisk together the warm water, olive oil, sugar and yeast. Add the flour and salt and mix until a sticky dough forms. Cover and rest for 15 minutes.
+Do your first stretch and fold (like I show in the video) about around the bowl about 8-10 times. Cover and rest again for 15 minutes.
+Repeat the stretch and folds and then cover and this time leave to prove for 1–1.5 hours.
+Line a baking tray with parchment paper and drizzle over a generous amount of olive oil.
+Tip the dough into the tray and gently fold it like in the video (fold the ends into the middle and then flip over). Cover and leave to prove again for 1–1.5 hours.
+Preheat your oven to 220°C fan and place the rack in the lowest position.
+Spread the dough to the edges, dimple with your fingers, drizzle over more olive oil and add your toppings. Finish with sea salt.
+Bake for 20-25 minutes on the lowest rack until golden with a crispy base.
+Leave to cool for about 15 minutes & then slice and enjoy.',
+				'alc_tips' => 'Tip: Allow the dough to rise until visibly puffy.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'easy homemade focaccia flour',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try rosemary or other toppings.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with soup or use for sandwiches.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in a cool, dry place; refrigerate if topped with perishable frosting. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Allow the dough to rise until visibly puffy.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DdKTTTciV14/" target="_blank" rel="noopener">Easy Homemade Focaccia on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'homemade-baked-chicken-nuggets',
+			'title' => 'Homemade Baked Chicken Nuggets',
+			'collections' => array( 'lunchbox-line-up', 'baking' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly' ),
+			'image' => 'amy-chicken-nuggets.jpg',
+			'image_alt' => 'Homemade Baked Chicken Nuggets',
+			'meta' => array(
+				'alc_summary' => 'Today we’re making homemade baked chicken nuggets and these are so simple but so good! Crispy on the outside, juicy in the middle and no frying needed Make a big batch and pop some in the freezer for another day!',
+				'alc_intro' => 'Today we’re making homemade baked chicken nuggets and these are so simple but so good! Crispy on the outside, juicy in the middle and no frying needed Make a big batch and pop some in the freezer for another day!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 18,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'nuggets',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Oven & Hob',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Baking tray, Frying pan',
+				'alc_dietary' => '',
+				'alc_ingredients' => '2 chicken breasts
+1 egg
+Panko breadcrumbs
+1 tsp paprika
+1 tsp garlic granules
+A little oil for toasting
+Spray oil
+Salt & pepper',
+				'alc_method' => 'Take your chicken out of the fridge around 15 minutes before you start to take the chill off (this helps to make them nice and juicy when you cook them).
+Add the panko breadcrumbs to a frying pan with a little oil and toast until lovely and golden.
+Season the breadcrumbs with paprika, garlic granules, salt and pepper.
+Cut the chicken into strips or nugget-sized pieces.
+Dip each piece into beaten egg, then into the seasoned panko, pressing the breadcrumbs on so they’re well coated.
+Place onto a baking tray or rack and lightly spray with oil.
+Bake at 200°C fan for 12–14 minutes, turning halfway, until golden and the chicken is cooked through. Perfect for lunchboxes, easy dinners or straight into the freezer for another day',
+				'alc_tips' => 'Tip: Make the nuggets a similar size for even cooking.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'homemade baked chicken nuggets',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try a different mild seasoning.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with a dip and vegetables.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Make the nuggets a similar size for even cooking.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DdJjwWUiRgr/" target="_blank" rel="noopener">Homemade Baked Chicken Nuggets on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'lemon-blueberry-mini-muffins',
+			'title' => 'Lemon & Blueberry Mini Muffins',
+			'collections' => array( 'lunchbox-line-up', 'baking' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly', 'Vegetarian' ),
+			'image' => 'blueberry-muffins.jpg',
+			'image_alt' => 'Lemon & Blueberry Mini Muffins',
+			'meta' => array(
+				'alc_summary' => 'Today we’re making these easy lemon & blueberry mini muffins! They’re soft, fluffy, freezer-friendly and don’t contain any refined sugar!',
+				'alc_intro' => 'Today we’re making these easy lemon & blueberry mini muffins! They’re soft, fluffy, freezer-friendly and don’t contain any refined sugar!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 24,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'mini muffins',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_total_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_main_ingredient' => 'Lemon & blueberry',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Muffin tin',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => '2 ripe bananas
+2 eggs
+60ml maple syrup
+120g Greek yoghurt
+20ml olive oil
+1 tsp vanilla extract
+Zest of 1 lemon
+100g oats
+120g plain flour
+1 tsp baking powder
+½ tsp bicarbonate of soda
+120g blueberries',
+				'alc_method' => 'Preheat the oven to 200°C fan and line a mini muffin tin with mini muffin cases.
+Mash the bananas in a large bowl, then add the eggs, maple syrup, Greek yoghurt, olive oil and vanilla and mix until combined.
+Add the oats, flour, baking powder and bicarbonate of soda and fold everything together until just combined (don’t over mix)
+Add the lemon zest, then gently fold through most of the blueberries, saving enough to top each muffin.
+Leave the batter to rest for around 15 minutes.
+Spoon the mixture into your mini muffin cases and pop a blueberry on top of each.
+Bake at 200°C fan for 5 minutes then without opening the oven, reduce the temperature to 180°C fan and bake for another 7-10 minutes, until risen and lightly golden.
+Leave to cool for a few minutes before transferring to a wire rack to cool completely. Perfect for popping into lunchboxes and they’re freezer-friendly too Just freeze once completely cool and take them out as and when you need them!',
+				'alc_tips' => 'Tip: Avoid overmixing the muffin batter.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'lemon blueberry mini muffins',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try raspberries instead of blueberries.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Pack in lunchboxes or serve as a snack.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in a cool, dry place; refrigerate if topped with perishable frosting. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Avoid overmixing the muffin batter.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/Dc8DaXvKDon/" target="_blank" rel="noopener">Lemon & Blueberry Mini Muffins on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'honey-glazed-ham',
+			'title' => 'Honey Glazed Ham',
+			'collections' => array( 'lunchbox-line-up' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Budget-friendly', 'Batch cooking', 'Lunchbox-friendly' ),
+			'image' => 'honey-glazed-ham.jpg',
+			'image_alt' => 'Honey Glazed Ham',
+			'meta' => array(
+				'alc_summary' => 'Today we’re making our own honey glazed ham and this one is SUCH a good little money-saving hack because have you SEEN the price of those little packets of ham lately?! It’s so easy to make, tastes delicious and you get…',
+				'alc_intro' => 'Today we’re making our own honey glazed ham and this one is SUCH a good little money-saving hack because have you SEEN the price of those little packets of ham lately?! It’s so easy to make, tastes delicious and you get loads from one joint! My kids love it in sandwiches or just sliced up on the side of their lunch to pick at',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Pork',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Air fryer & Hob',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Air fryer, Saucepan',
+				'alc_dietary' => '',
+				'alc_ingredients' => 'For the ham:
+1 unsmoked gammon joint
+1 onion
+2 carrots
+1 celery stick
+2 bay leaves
+Handful of peppercorns
+For the honey glaze:
+4 tbsp runny honey
+1 tbsp soy sauce
+1½ tbsp brown sugar
+1 tsp white wine vinegar
+Squeeze of garlic purée or garlic granules',
+				'alc_method' => 'Add the gammon joint to a large saucepan with the onion, carrots, celery, bay leaves and peppercorns.
+Cover with water, bring to the boil, then reduce to a simmer and cook for around 20 minutes per 500g.
+Meanwhile, mix together the honey, soy sauce, brown sugar, white wine vinegar and garlic to make the glaze.
+Once the gammon is cooked, remove it from the pan and brush generously all over with the glaze.
+Pop into the air fryer at 180°C for 10-15 minutes until sticky and caramelised, brushing with another layer of glaze halfway through.
+Leave to cool completely before slicing nice and thin (or butcher it pretty terribly like me lol).
+Store in the fridge ready for sandwiches, toasties or to add straight into lunchboxes. Such an easy swap if you’re making packed lunches every week and those little savings soon add up!',
+				'alc_tips' => 'Tip: Keep an eye on the glaze so it does not burn.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'honey glazed ham pork',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Adjust the glaze sweetness to taste.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with roast vegetables or in sandwiches.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Keep an eye on the glaze so it does not burn.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/Dc0QMBgi9AB/" target="_blank" rel="noopener">Honey Glazed Ham on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'two-ingredient-pretzel-bites-two-ways',
+			'title' => 'Two-Ingredient Pretzel Bites Two Ways',
+			'collections' => array( 'lunchbox-line-up', 'baking' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly' ),
+			'image' => '',
+			'image_alt' => 'Two-Ingredient Pretzel Bites Two Ways',
+			'meta' => array(
+				'alc_summary' => 'Today we’re making these so easy 2 ingredient pretzel bites and I couldn’t decide between sweet or savoury… so ofc I made both The kids absolutely LOVED both!',
+				'alc_intro' => 'Today we’re making these so easy 2 ingredient pretzel bites and I couldn’t decide between sweet or savoury… so ofc I made both The kids absolutely LOVED both!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 40,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'bites',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Baking tray',
+				'alc_dietary' => '',
+				'alc_ingredients' => 'For the dough:
+180g Greek yoghurt
+150g self-raising flour
+1 egg to brush before baking
+For the bicarbonate of soda bath:
+Approx 300 ml boiling water
+1 tbsp Bicarbonate of soda
+For the cinnamon-sugar bites:
+30g melted butter
+50g granulated sugar
+1 tsp ground cinnamon',
+				'alc_method' => 'Preheat the oven to 180°C fan and line a large baking tray with baking paper.
+Mix the Greek yoghurt and self-raising flour together until a dough forms.
+Knead the dough for a few minutes until smooth, then roll it into long sausage shapes and cut into bite-sized pieces.
+Mix the boiling water and bicarbonate of soda together in a bowl, then carefully dip each piece of dough into the mixture for 20-30 seconds.
+Transfer the bites to your lined baking tray.
+For the savoury ones, brush with beaten egg and sprinkle generously with grated cheese.
+Bake until puffed up and golden approx 15-20 mins.
+For the sweet ones, leave them plain before baking. As soon as they come out of the oven, dip them in melted butter before tossing them in cinnamon sugar. Two completely different lunchbox snacks from one ridiculously easy dough',
+				'alc_tips' => 'Tip: Cut the dough into evenly sized bites.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'two ingredient pretzel bites ways store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try either of the toppings in the recipe.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve as a snack or lunchbox filler.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in a cool, dry place; refrigerate if topped with perishable frosting. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Cut the dough into evenly sized bites.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DcttYIrCJNR/" target="_blank" rel="noopener">Two-Ingredient Pretzel Bites Two Ways on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'one-pan-cheesy-beef-pasta',
+			'title' => 'One Pan Cheesy Beef Pasta',
+			'collections' => array( 'easy-family-dinners', 'one-pan-wonders' ),
+			'tags' => array(  ),
+			'image' => '',
+			'image_alt' => 'One Pan Cheesy Beef Pasta',
+			'meta' => array(
+				'alc_summary' => 'An easy, creamy, cheesy dinner all made in one pan This was our new dinner of the week and while it wasn’t a 10/10 all round Adalie absolutely loved it and Colby still ate some, so I’m taking that as a win!',
+				'alc_intro' => 'An easy, creamy, cheesy dinner all made in one pan This was our new dinner of the week and while it wasn’t a 10/10 all round Adalie absolutely loved it and Colby still ate some, so I’m taking that as a win!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Beef',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Frying pan',
+				'alc_dietary' => '',
+				'alc_ingredients' => '500g 5% beef mince
+1 onion
+1 red pepper
+3 garlic cloves
+3 tbsp tomato purée
+1½ tsp paprika
+1 tsp dried oregano
+1 tsp dried basil
+½ tsp dried thyme
+500ml beef stock (I tipped my bone broth up with a water)
+200ml double cream
+250g pasta
+50g extra mature cheddar
+50g Red Leicester',
+				'alc_method' => 'Heat the spray oil in a large, deep frying pan over a medium heat. Add the onion and red pepper and cook for 5–6 minutes until softened.
+Add the beef mince, turn the heat up slightly and cook for another 5–7 minutes, breaking it up as it cooks, until nicely browned.
+Add the garlic and tomato purée and cook for another 2 minutes.
+Add the oregano, basil, thyme, paprika, salt and black pepper and stir everything together.
+Pour in the beef stock and double cream, stir well and bring to a gentle simmer.
+Add the dried farfalle straight into the pan. Reduce the heat and simmer for around 15 minutes, stirring regularly, until the pasta is cooked. If the sauce becomes too thick before the pasta is tender, add more water as needed.
+Once the pasta is cooked and the sauce is lovely and creamy, scatter over the cheddar and Red Leicester. Allow it to start melting, then stir it all through until cheesy and delicious. Who else has kids who ate EVERYTHING as babies and then gradually became little fuss pots?!',
+				'alc_tips' => 'Tip: Stir regularly so the pasta does not catch.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'one pan cheesy beef pasta',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try another short pasta shape.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with a green salad.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Stir regularly so the pasta does not catch.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DctsfYCqn8a/" target="_blank" rel="noopener">One Pan Cheesy Beef Pasta on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'sneaky-veggie-sausage-rolls',
+			'title' => 'Sneaky Veggie Sausage Rolls',
+			'collections' => array( 'lunchbox-line-up' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly' ),
+			'image' => '',
+			'image_alt' => 'Sneaky Veggie Sausage Rolls',
+			'meta' => array(
+				'alc_summary' => 'Next up are these easy homemade sausage rolls with some sneaky veggies thrown in They’ve got grated carrot and courgette mixed straight into the sausage meat and they’re perfect for lunchboxes, snacks and batch making…',
+				'alc_intro' => 'Next up are these easy homemade sausage rolls with some sneaky veggies thrown in They’ve got grated carrot and courgette mixed straight into the sausage meat and they’re perfect for lunchboxes, snacks and batch making for the freezer',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 18,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'rolls',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Pork',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '400g sausage meat (or sausages with the skins removed)
+1 small carrot
+1 small courgette (or half a big one, take your pick)
+1 sheet ready-rolled puff pastry
+1 egg',
+				'alc_method' => 'Grate the carrot and courgette, then squeeze out as much excess moisture as you can. You can pop it in some kitchen towel and squeeze (this is what I did).
+Add the grated veggies to a bowl with the sausage meat and mix everything together.
+Cut the pastry in half lengthways and divide the sausage mixture between the two pieces, running it down the middle.
+Fold the pastry over the filling and squeeze the edges together covering the sausage mixture.
+You can pop the rolls into the fridge or blast freeze them for a little while at this point to make them easier to cut... although we all know I’m far too impatient for that
+Cut into individual sausage rolls and make a small slit in the top of each one with a knife.
+Brush with beaten egg and bake at 180°C fan for about 20 minutes until golden and cooked through. FREEZER TIP: Once completely cooled, freeze in an airtight container or freezer bag. Get one out of the freezer in the morning and they’ll be perfect by lunchtime',
+				'alc_tips' => 'Tip: Squeeze excess moisture from the grated vegetables.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'sneaky veggie sausage rolls pork',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try another mild sausage meat.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Pack cold with an ice pack or serve warm.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Squeeze excess moisture from the grated vegetables.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DcqHhw9CWm0/" target="_blank" rel="noopener">Sneaky Veggie Sausage Rolls on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'mini-shortbread-biscuits',
+			'title' => 'Mini Shortbread Biscuits',
+			'collections' => array( 'lunchbox-line-up', 'baking' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly', 'Vegetarian' ),
+			'image' => 'mini-shortbread.jpg',
+			'image_alt' => 'Mini Shortbread Biscuits',
+			'meta' => array(
+				'alc_summary' => 'Next up are these 3 ingredient mini shortbread biscuits I added some hundreds & thousands to ours too because apparently sprinkles make everything better They’re completely optional though! Plus they freeze really well…',
+				'alc_intro' => 'Next up are these 3 ingredient mini shortbread biscuits I added some hundreds & thousands to ours too because apparently sprinkles make everything better They’re completely optional though! Plus they freeze really well, so they’re perfect for making a batch and popping into lunchboxes whenever you need them',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 24,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'biscuits',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_total_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Baking tray, Freezer bags',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => '125g unsalted butter, softened
+55g caster sugar, plus extra for sprinkling
+180g plain flour
+Hundreds & thousands (optional)',
+				'alc_method' => 'Preheat the oven to 170°C fan and line a large baking tray with baking paper.
+Beat the butter and caster sugar together until smooth.
+Add the flour and mix until everything comes together into a dough. Be careful not to overmix as this can make the biscuits tough.
+If using, add in your hundreds & thousands and gently mix through the dough.
+Lightly flour your worktop and gently roll out the dough.
+Cut into mini biscuits using your chosen cutter and place onto the lined baking tray.
+Sprinkle with a little extra caster sugar and bake for 15–20 minutes until lightly golden around the edges.
+Leave to cool on the tray before transferring to a wire rack. FREEZER TIP: Once completely cooled, pop the shortbread into an airtight container or freezer bag and freeze. You can take one out in the morning, pop it straight into the lunchbox and it’ll be defrosted by the time they’re ready to eat it You can also freeze the unbaked shortbread dough, so you’ve always got some ready to bake when you need them!',
+				'alc_tips' => 'Tip: Avoid overworking the dough for tender biscuits.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'mini shortbread biscuits store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Leave out the sprinkles if preferred.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with a cup of tea or pack in lunchboxes.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in a cool, dry place; refrigerate if topped with perishable frosting. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Avoid overworking the dough for tender biscuits.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DclXYj8iB3s/" target="_blank" rel="noopener">Mini Shortbread Biscuits on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'easy-lunchbox-rolls',
+			'title' => 'Easy Lunchbox Rolls',
+			'collections' => array( 'lunchbox-line-up', 'baking' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly', 'Vegetarian' ),
+			'image' => '',
+			'image_alt' => 'Easy Lunchbox Rolls',
+			'meta' => array(
+				'alc_summary' => 'Next up are our go-to soft & fluffy homemade lunchbox rolls I’ve been making these forever and they’re perfect for sandwiches, snacks and batch making for the freezer This recipe makes 8 larger rolls, but you can make…',
+				'alc_intro' => 'Next up are our go-to soft & fluffy homemade lunchbox rolls I’ve been making these forever and they’re perfect for sandwiches, snacks and batch making for the freezer This recipe makes 8 larger rolls, but you can make 10 smaller ones if you prefer!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 8,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'rolls',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Baking tray',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => '500g strong white bread flour
+1 sachet fast action yeast (7g)
+1 tbsp sugar
+1 tsp salt
+300ml warm milk
+3 tbsp olive oil
+Milk, for brushing
+Melted butter, for brushing after baking',
+				'alc_method' => 'Add the flour, yeast, sugar and salt to a large bowl and mix.
+Pour in the warm milk and olive oil and mix until you have a soft dough.
+Knead until smooth and stretchy - around 5–6 minutes in a mixer or 8–10 minutes by hand.
+Place in a bowl, cover and leave somewhere warm for around 30 minutes until slightly puffed.
+Gently knock the air out, divide into 8 pieces and roll into smooth balls. Place on a lined baking tray.
+Cover loosely and leave to prove again for around 30 minutes until lovely and puffy - they’ll probably be touching by this point!
+Brush with milk and bake at 170°C fan for 15–18 minutes until lightly golden.
+As soon as they come out of the oven, brush with melted butter and cover loosely with a clean tea towel for 10 minutes. This is my little trick for keeping them extra soft
+Leave to cool completely before slicing - painful when they smell this good but definitely worth waiting FREEZER TIP: Freeze them as soon as they’ve completely cooled and once defrosted they’ll be fresh as ever! Perfect for getting out in the morning ready for lunchboxes Also, apparently they’re so good that when I went back to finish filming, my husband had already pinched one… if you remember my annoyance on Stories, you’ll know',
+				'alc_tips' => 'Tip: Let the rolls cool before slicing or packing.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'easy lunchbox rolls store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try different sandwich fillings.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve in lunchboxes with fruit and vegetables.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in a cool, dry place; refrigerate if topped with perishable frosting. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Let the rolls cool before slicing or packing.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DcdViqlCAK2/" target="_blank" rel="noopener">Easy Lunchbox Rolls on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'mini-pancake-bites',
+			'title' => 'Mini Pancake Bites',
+			'collections' => array( 'lunchbox-line-up', 'baking' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly', 'Vegetarian' ),
+			'image' => '',
+			'image_alt' => 'Mini Pancake Bites',
+			'meta' => array(
+				'alc_summary' => 'Next up are these super cute Mini Pancake Bites They’re soft, fluffy, perfect for little lunchboxes and so easy to batch make for the freezer This recipe made me around 35 mini pancakes, so plenty to get ahead for those…',
+				'alc_intro' => 'Next up are these super cute Mini Pancake Bites They’re soft, fluffy, perfect for little lunchboxes and so easy to batch make for the freezer This recipe made me around 35 mini pancakes, so plenty to get ahead for those busy school mornings!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 30,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'bites',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_total_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Frying pan, Freezer bags',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => '210g self-raising flour
+1 tbsp caster sugar
+1½ tsp baking powder
+3 large eggs
+25g salted butter (or add a pinch of salt if using unsalted)
+170ml milk',
+				'alc_method' => 'Add the self-raising flour, caster sugar and baking powder to a bowl and mix together.
+Add the eggs, melted butter and milk, then whisk until you have a smooth batter.
+Pour the pancake batter into a zip-lock bag and snip a small corner off - this makes it SO much easier to pipe little circles rather than ending up with random pancake blobs
+Heat a non-stick frying pan over a low-medium heat, then pipe small circles of batter into the pan.
+Cook for around 1 minute, or until little bubbles start to appear on the surface.
+Flip and cook for around another minute on the other side until lightly golden and cooked through.
+Leave to cool completely before popping into lunchboxes or freezing for another day. FREEZER TIP: Once completely cooled, freeze in an airtight container or freezer bag. You can get them out as and when you need them and let them defrost ready for lunch',
+				'alc_tips' => 'Tip: Keep the bites small and evenly sized.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'mini pancake bites store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try different fruit or toppings.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve for breakfast or in lunchboxes.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Keep the bites small and evenly sized.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DcbLLqoCwKc/" target="_blank" rel="noopener">Mini Pancake Bites on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'mini-pizza-croissants',
+			'title' => 'Mini Pizza Croissants',
+			'collections' => array( 'lunchbox-line-up', 'baking' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly' ),
+			'image' => '',
+			'image_alt' => 'Mini Pizza Croissants',
+			'meta' => array(
+				'alc_summary' => 'First up are these Mini Pizza Croissants. They’re so easy to make, perfect for batch cooking and can be frozen once cooled, ready to grab out whenever you need something for the lunchboxes',
+				'alc_intro' => 'First up are these Mini Pizza Croissants. They’re so easy to make, perfect for batch cooking and can be frozen once cooled, ready to grab out whenever you need something for the lunchboxes',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 12,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'croissants',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Baking tray, Freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '2 sheets ready-rolled puff pastry
+Pizza sauce (or leftover pasta sauce for us today)
+Grated mozzarella
+Ham
+1 egg',
+				'alc_method' => 'Preheat the oven to 180°C fan.
+Lay out one sheet of puff pastry and spread over a thin layer of pizza sauce, leaving a small border around the edge.
+Add the ham if using and scatter over your cheese, then place the second sheet of puff pastry on top and gently press down. Use a fork around the edges to seal.
+Cut the pastry into triangles, then roll each one from the wider end towards the point to create your mini croissant shape.
+Place onto a lined baking tray and brush with beaten egg.
+Bake for around 18–20 minutes, or until puffed and golden.
+Once cooled, pop into lunchboxes or freeze for another day. FREEZER TIP: Once completely cooled, freeze in an airtight container or freezer bag. Get one out of the freezer in the morning and it’ll be perfect by lunchtime',
+				'alc_tips' => 'Tip: Avoid overfilling the pastry so it seals neatly.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'mini pizza croissants store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try different pizza toppings.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve warm or cold with salad.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Avoid overfilling the pastry so it seals neatly.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DcRO6-ECFIi/" target="_blank" rel="noopener">Mini Pizza Croissants on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'one-pan-chorizo-orzo',
+			'title' => 'One Pan Chorizo Orzo',
+			'collections' => array( 'easy-family-dinners', 'one-pan-wonders', '30-minute-meals' ),
+			'tags' => array( 'Ready in 30 minutes' ),
+			'image' => '',
+			'image_alt' => 'One Pan Chorizo Orzo',
+			'meta' => array(
+				'alc_summary' => '20 minutes, one pan, minimal mess & minimal clean up… exactly my kind of dinner Creamy, packed with flavour and on the table in 20 minutes!',
+				'alc_intro' => '20 minutes, one pan, minimal mess & minimal clean up… exactly my kind of dinner Creamy, packed with flavour and on the table in 20 minutes!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Pork',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Frying pan',
+				'alc_dietary' => '',
+				'alc_ingredients' => '150g chorizo
+1 red onion
+1 red pepper
+2 garlic cloves
+1 tsp paprika
+1 tsp dried oregano
+1 tbsp tomato purée
+250g orzo
+Approx 600ml chicken broth (chicken stock works too)
+100ml single cream
+40g parmesan
+Black pepper',
+				'alc_method' => 'Add the chorizo to a large frying pan over a medium heat and cook for 3–4 minutes until golden and crispy. Remove around a quarter of the crispy chorizo and set aside for topping later, leaving all that lovely chorizo oil in the pan.
+Add the red onion and red pepper and cook for 4–5 minutes until softened.
+Add the garlic, paprika and oregano and stir through.
+Add the tomato purée and cook it off for around a minute before stirring in the orzo.
+Pour in the chicken broth, stir well and bring to a gentle simmer. Cook uncovered for around 8–10 minutes, stirring regularly so the orzo doesn’t stick. Add an extra splash of broth if needed.
+When the orzo is almost cooked, stir through the cream and cook for another 2–3 minutes until beautifully creamy.
+Take off the heat and stir through the Parmesan and a good crack of black pepper.
+Finish with the reserved crispy chorizo and obvs a little extra Parmesan And that’s it! A ridiculously easy family dinner with only one pan to wash up. You can thank me later',
+				'alc_tips' => 'Tip: Stir the orzo regularly and add liquid if needed.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'one pan chorizo orzo pork',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try mild chorizo.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with a green salad.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Stir the orzo regularly and add liquid if needed.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DcMIdNAicXw/" target="_blank" rel="noopener">One Pan Chorizo Orzo on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'one-pan-creamy-sausage-sun-dried-tomato-pasta',
+			'title' => 'One Pan Creamy Sausage & Sun-Dried Tomato Pasta',
+			'collections' => array( 'easy-family-dinners', 'one-pan-wonders', '30-minute-meals' ),
+			'tags' => array( 'Ready in 30 minutes' ),
+			'image' => '',
+			'image_alt' => 'One Pan Creamy Sausage & Sun-Dried Tomato Pasta',
+			'meta' => array(
+				'alc_summary' => 'This tastes WAY too good for the little effort it took… It’s all made in one pan, on the table in less than 30 minutes and it goes without saying… it’s tasty!',
+				'alc_intro' => 'This tastes WAY too good for the little effort it took… It’s all made in one pan, on the table in less than 30 minutes and it goes without saying… it’s tasty!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Pork',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => '',
+				'alc_ingredients' => '6 sausages, skins removed
+A little sun-dried tomato oil
+2 shallots
+3 garlic cloves
+Chopped sun-dried tomatoes
+2 tbsp tomato purée
+1 tsp dried basil
+1 tsp dried oregano
+300g penne
+324g beef bone broth (or 330ish ml stock)
+300ml milk
+200ml boiling water (this is only if you’re using the broth)
+Parmesan
+Black pepper',
+				'alc_method' => 'Remove the skins from the sausages and brown the sausage meat in a little oil from the sun-dried tomato jar, breaking it up as it cooks.
+Add the shallots and cook for 1 minute, then add the garlic, sun-dried tomatoes, basil and oregano and cook for another minute.
+Stir through the tomato purée, then add in the pasta, pour in the beef bone broth, milk and 200ml boiling water.
+Give everything a good stir and simmer uncovered for around 12–15 minutes, stirring regularly. Add a little more boiling water as needed until the pasta is cooked and the sauce has thickened.
+Take off the heat and stir through the Parmesan until creamy and glossy.
+Finish with black pepper and obviously some extra Parmesan on top',
+				'alc_tips' => 'Tip: Stir regularly to stop the pasta sticking.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'one pan creamy sausage sun dried tomato pasta pork',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try a different short pasta shape.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with greens.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Stir regularly to stop the pasta sticking.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DboGchJiHX6/" target="_blank" rel="noopener">One Pan Creamy Sausage & Sun-Dried Tomato Pasta on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'biscoff-cinnamon-rolls',
+			'title' => 'Biscoff Cinnamon Rolls',
+			'collections' => array( 'baking' ),
+			'tags' => array( 'Vegetarian' ),
+			'image' => '',
+			'image_alt' => 'Biscoff Cinnamon Rolls',
+			'meta' => array(
+				'alc_summary' => 'Homemade Biscoff Cinnamon Rolls Think pillowy-soft dough, a gooey Biscoff filling, creamy Biscoff frosting and plenty of crushed Lotus biscuits on top. Honestly, if you’re a Biscoff lover, you NEED to make these (and…',
+				'alc_intro' => 'Homemade Biscoff Cinnamon Rolls Think pillowy-soft dough, a gooey Biscoff filling, creamy Biscoff frosting and plenty of crushed Lotus biscuits on top. Honestly, if you’re a Biscoff lover, you NEED to make these (and don’t be put off by the amount of ingredients).',
+				'alc_prep' => 0,
+				'alc_cook' => 180,
+				'alc_serves' => 12,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'rolls',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 2–3 hrs incl. proving (estimated)',
+				'alc_total_label' => 'About 2–3 hrs incl. proving (estimated)',
+				'alc_main_ingredient' => 'Cinnamon',
+				'alc_meal_type' => 'Dessert & Snack',
+				'alc_cook_method' => 'Oven & Hob',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Saucepan',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => 'Flour paste
+30g bread flour
+180ml water
+Dough
+500g bread flour
+65g caster sugar
+7g fast-action dried yeast
+80ml warm milk
+80ml double cream
+1 egg
+1 tsp vanilla paste
+¾ tsp salt
+100g unsalted butter
+Biscoff filling
+120g unsalted butter
+200g Biscoff spread
+50g light brown sugar
+Biscoff frosting
+140g full-fat cream cheese
+60g unsalted butter, softened
+60g icing sugar
+100g smooth Biscoff spread
+½ tsp vanilla extract
+To finish
+Crushed Lotus Biscoff biscuits or whole biscuits for the top',
+				'alc_method' => 'Add the bread flour and water for the tangzhong to a small saucepan. Cook over a medium heat, stirring constantly, until it forms a thick paste. Transfer to a bowl and leave to cool.
+In a large bowl, mix the bread flour, caster sugar and yeast. Add the cooled tangzhong, warm milk, double cream, egg and vanilla paste, then mix until a rough dough forms.
+Knead for around 5 minutes, then gradually knead in the salt and softened butter. Continue kneading for another 8–10 minutes until smooth, soft and elastic. Cover and leave to rise until doubled in size, around 1 hour.
+Meanwhile, mix the softened butter, Biscoff spread and light brown sugar together until smooth.
+Roll the dough into a rectangle, roughly 35 x 45cm. Spread the Biscoff filling evenly over the dough, roll up tightly and cut into 12 equal buns.
+Place into a greased or lined baking dish, cover and leave to rise again until beautifully puffy, around 45–60 minutes.
+For extra-soft, bakery-style buns, you can pour 2–3 tbsp of lukewarm double cream over the buns before baking. Bake at 160°C fan for 30–35 minutes, until golden.
+Beat together the cream cheese, butter, icing sugar, Biscoff spread and vanilla until smooth. Spread generously over the warm buns and finish with biscuits. #',
+				'alc_tips' => 'Tip: Roll the dough tightly for neat swirls.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'biscoff cinnamon rolls',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try a different biscuit spread.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve slightly warm.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in the fridge. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Roll the dough tightly for neat swirls.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DblxpUFClJb/" target="_blank" rel="noopener">Biscoff Cinnamon Rolls on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'homemade-fish-fingers',
+			'title' => 'Homemade Fish Fingers',
+			'collections' => array( 'fakeaways', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead' ),
+			'image' => '',
+			'image_alt' => 'Homemade Fish Fingers',
+			'meta' => array(
+				'alc_summary' => 'These homemade fish fingers are so crispy on the outside, flaky in the middle and so much tastier than shop bought. They’re surprisingly easy to make and are a great way to use up the ends of a loaf by turning them into…',
+				'alc_intro' => 'These homemade fish fingers are so crispy on the outside, flaky in the middle and so much tastier than shop bought. They’re surprisingly easy to make and are a great way to use up the ends of a loaf by turning them into homemade breadcrumbs (although shop bought breadcrumbs work just as well!). Perfect for an easy family dinner and freezer-friendly too!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Fish',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Baking tray, Freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => '2 cod fillets
+50g plain flour
+1 egg (may need another)
+2 slices of bread (4 was an overkill lol) toasted and blitzed into breadcrumbs (or 120g shop-bought breadcrumbs)
+1 tsp paprika
+1 tsp garlic granules
+Oil spray',
+				'alc_method' => 'Toast the bread until crisp, then blitz into fine breadcrumbs. Stir through the paprika, garlic granules, salt and pepper. (Or just use shop bought)
+Pat the cod dry with kitchen paper and cut into finger sized strips.
+Coat each piece of fish in the flour, then dip into the beaten egg before coating well in the breadcrumbs.
+Place onto a wire rack set over a baking tray and spray generously with oil.
+Bake at 200°C fan for 12-15 minutes, turning halfway through, until golden, crispy and cooked through.
+Serve with chips, peas and plenty of ketchup These can also be frozen before cooking. Simply freeze on a tray until solid, then transfer to a freezer bag for up to 3 months. Cook straight from frozen, adding an extra 5–10 minutes to the cooking time.',
+				'alc_tips' => 'Tip: Keep the fish pieces similar in size.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'homemade fish fingers',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try another firm white fish.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with chips and peas.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Keep the fish pieces similar in size.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DbbHopZClPm/" target="_blank" rel="noopener">Homemade Fish Fingers on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'mango-chicken-with-spicy-mango-salsa',
+			'title' => 'Mango Chicken with Spicy Mango Salsa',
+			'collections' => array( 'easy-family-dinners', '30-minute-meals' ),
+			'tags' => array( 'Ready in 30 minutes' ),
+			'image' => '',
+			'image_alt' => 'Mango Chicken with Spicy Mango Salsa',
+			'meta' => array(
+				'alc_summary' => 'This Mango Chicken tastes like summer on a plate. It’s so simple to make, perfect for the whole family and served with the freshest mango salsa and fluffy bone broth rice.',
+				'alc_intro' => 'This Mango Chicken tastes like summer on a plate. It’s so simple to make, perfect for the whole family and served with the freshest mango salsa and fluffy bone broth rice.',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Grill',
+				'alc_cuisine' => 'Asian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Blender',
+				'alc_dietary' => '',
+				'alc_ingredients' => 'Chicken Marinade:
+650g chicken mini fillets
+1 ripe mango
+Juice of 1 lime
+1 tbsp olive oil
+1 tbsp runny honey
+1½ tsp garlic purée
+1 tsp ginger purée
+1 tsp salt
+½ tsp ground cumin
+½ tsp paprika
+Mango Salsa:
+1 ripe mango
+2 shallots
+1 red pepper
+A few jarred jalapeños
+Handful of fresh coriander, chopped
+Juice of ½ lime
+Drizzle of runny honey
+Big pinch of salt
+Plus:
+200g rice
+325ml Bone broth (to cook the rice)',
+				'alc_method' => 'Add the mango, lime juice, olive oil, honey, garlic purée, ginger purée, salt, cumin and paprika to a blender and blitz until completely smooth.
+Pour the marinade over the chicken mini fillets, mix well until everything is coated, then leave to marinate for at least 30 minutes (or longer if you have time).
+Meanwhile, cook your rice in bone broth instead of water for loads of extra flavour.
+Mix together the diced mango, shallots, red pepper, jalapeños, coriander, lime juice, honey and salt to make the salsa. If you’re making this for little ones, simply leave out the jalapeños or just leave off the salsa
+Spread the chicken out under a hot grill and cook for 12–15 minutes, turning halfway through, until cooked through.
+Serve the chicken over the bone broth rice, spoon over the fresh mango salsa and finish with a squeeze of fresh lime. This one has definitely earned a spot in our summer dinner rotation!',
+				'alc_tips' => 'Tip: Taste the salsa before serving and adjust the heat.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'mango chicken with spicy salsa',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use less chilli for a milder salsa.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with rice or salad.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Taste the salsa before serving and adjust the heat.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DbTmSeCiKvN/" target="_blank" rel="noopener">Mango Chicken with Spicy Mango Salsa on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'harissa-chicken-smashed-tacos',
+			'title' => 'Harissa Chicken Smashed Tacos',
+			'collections' => array( 'easy-family-dinners', '30-minute-meals' ),
+			'tags' => array( 'Ready in 30 minutes', 'Make-ahead' ),
+			'image' => '',
+			'image_alt' => 'Harissa Chicken Smashed Tacos',
+			'meta' => array(
+				'alc_summary' => 'These Harissa Chicken Smashed Tacos are crispy, packed with flavour and so easy to make. They’re high in protein, full of fresh crunchy salad and finished with the most delicious lemon, garlic & mint yoghurt. Perfect…',
+				'alc_intro' => 'These Harissa Chicken Smashed Tacos are crispy, packed with flavour and so easy to make. They’re high in protein, full of fresh crunchy salad and finished with the most delicious lemon, garlic & mint yoghurt. Perfect for meal prep too! Make the chicken mixture ahead of time, then simply spread it onto your wraps and cook when you’re ready to eat.',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Mexican-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Frying pan',
+				'alc_dietary' => '',
+				'alc_ingredients' => 'Chicken Mix:
+500g 5% chicken mince
+1 jar Black Beans () (lightly mash about half)
+1 tbsp Harissa Paste
+1 tsp smoked paprika
+1 tsp garlic granules
+Salt & black pepper
+Juice of ½ lime
+Sauce:
+200g 0% fat greek yoghurt
+Juice of ½ lemon
+1 small garlic clove
+1 tsp runny honey
+8–10 fresh mint leaves, finely chopped
+Pinch of salt
+1–2 tbsp cold water
+Salad:
+¼ red cabbage
+1 bag pea shoots & baby leaves
+2 carrots
+½ cucumber
+3 spring onions,
+Plus
+8 mini wraps',
+				'alc_method' => 'Drain the black beans and lightly mash about half of them. Add them to a bowl with the chicken mince, harissa paste, smoked paprika, garlic granules, salt, pepper and the juice of half a lime. Mix until everything is well combined.
+In a separate bowl, mix together the yoghurt, lemon juice, garlic, honey, mint and a pinch of salt. Add a splash of cold water until you have a smooth, drizzly consistency.
+Divide the chicken mixture into 8 equal portions. Spread one portion in a thin, even layer over one side of each tortilla, pressing it right to the edges.
+Heat a non-stick frying pan over a medium heat and lightly spray with oil. Place the tortilla chicken-side down into the pan and immediately place a burger press or another heavy pan on top for the first 2–3 minutes. This helps the chicken stick to the tortilla and creates the perfect crispy crust.
+Remove the weight and continue cooking for another 2 minutes until the chicken is cooked through and nicely browned. Flip and cook for a further 1–2 minutes until the tortilla is golden and crisp.
+Top with the crunchy salad and finish with a generous drizzle of the lemon, garlic & mint yoghurt. Thank you for the voucher to get the ingredients',
+				'alc_tips' => 'Tip: Press the chicken mixture evenly onto the tortillas.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'harissa chicken smashed tacos',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use less harissa for a milder version.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with salad and your favourite toppings.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Press the chicken mixture evenly onto the tortillas.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DayCATziXw2/" target="_blank" rel="noopener">Harissa Chicken Smashed Tacos on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'bbq-marinades-5-ways',
+			'title' => 'BBQ Marinades (5 Ways)',
+			'collections' => array( 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Budget-friendly' ),
+			'image' => '',
+			'image_alt' => 'BBQ Marinades (5 Ways)',
+			'meta' => array(
+				'alc_summary' => 'Five easy homemade marinades to coat chicken before a barbecue, all freezer-friendly so you can make them ahead, freeze, then defrost in the fridge the night before. Each marinade is enough for approximately 1kg of…',
+				'alc_intro' => 'Five easy homemade marinades to coat chicken before a barbecue, all freezer-friendly so you can make them ahead, freeze, then defrost in the fridge the night before. Each marinade is enough for approximately 1kg of chicken, or whatever meat you choose.',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 5,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'marinades',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Side / Sharing',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Middle Eastern-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Freezer bags',
+				'alc_dietary' => '',
+				'alc_ingredients' => 'CHINESE STICKY
+60ml light soy sauce
+60g hoisin sauce
+30g runny honey
+2 garlic cloves
+20g fresh ginger
+1 tbsp sesame oil
+1 tsp Chinese five spice
+Black pepper
+Optional glaze: Mix 2 tbsp hoisin with 1 tbsp honey and brush over during the last few minutes of cooking.
+TANDOORI
+200g Greek yoghurt
+2–3 tbsp tandoori seasoning
+Juice of ½ lemon
+2 garlic cloves
+1½ tbsp olive oil
+Black pepper
+LEMON, GARLIC & HERB
+60ml olive oil
+Juice of 2 lemons
+Zest of 1 lemon
+4 garlic cloves
+2 tsp oregano
+1 tsp thyme
+1 tsp rosemary
+1 tsp sea salt
+Black pepper
+HONEY HARISSA
+90g harissa paste
+30g runny honey
+40ml olive oil
+Juice of ½ lemon
+2 garlic cloves
+1 tsp paprika
+1 tsp cumin
+1 tsp salt
+BBQ
+150ml BBQ sauce
+1 tbsp runny honey
+1 tbsp Worcestershire sauce
+1 tbsp olive oil
+2 garlic cloves
+1 tsp onion granules
+Black pepper',
+				'alc_method' => 'Mix each marinade separately, coat the chicken well, then pop into freezer bags and keep in the fridge or freeze.
+Defrost overnight in the fridge before cooking.
+Cook the chicken thoroughly on the barbecue, in the oven or in a pan until piping hot throughout. For the Chinese Sticky marinade, brush over the optional glaze during the last few minutes of cooking if using.',
+				'alc_tips' => 'Tip: Keep raw marinated chicken chilled until cooking.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'bbq marinades 5 ways chicken',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Choose any of the five marinades.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve cooked chicken with salad, rice or flatbreads.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Keep raw marinated chicken chilled until cooking.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DaDRMMYqhyN/" target="_blank" rel="noopener">BBQ Marinades (5 Ways) on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'mini-lunchbox-cakes',
+			'title' => 'Mini Lunchbox Cakes',
+			'collections' => array( 'lunchbox-line-up', 'baking' ),
+			'tags' => array( 'Freezer-friendly', 'Batch cooking', 'Lunchbox-friendly', 'Vegetarian' ),
+			'image' => 'mini-lunchbox-cakes.jpg',
+			'image_alt' => 'Mini Lunchbox Cakes',
+			'meta' => array(
+				'alc_summary' => 'I think these may have just become my new favourite lunchbox bake! They’re so soft, fluffy and squishy, made with simple ingredients and a little less sugar than a traditional sponge. I made half plain because my eldest…',
+				'alc_intro' => 'I think these may have just become my new favourite lunchbox bake! They’re so soft, fluffy and squishy, made with simple ingredients and a little less sugar than a traditional sponge. I made half plain because my eldest prefers them that way, and added chocolate chips to the other half. They freeze really well too so they’re perfect for getting ahead!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 14,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'mini cakes',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_total_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Lunchbox & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Mixing bowl, Baking tray',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => '296g eggs (weighed out of their shells)
+296g softened butter
+220g golden granulated sugar
+296g self-raising flour
+¾ tsp baking powder
+1 tbsp vanilla bean paste
+3 tbsp milk
+100-120g chocolate chips (optional - fold into half the mixture)',
+				'alc_method' => 'Crack your eggs into a bowl and weigh them. Use the same weight of butter and self-raising flour as your eggs. I reduced the sugar slightly, using 220g instead of matching the egg weight.
+Preheat your oven to 170°C fan and grease your mini loaf tins.
+Cream together the butter and sugar for 4-5 minutes until pale and fluffy.
+Gradually beat in the eggs.
+Fold in the self-raising flour and baking powder, then stir through the vanilla bean paste and milk until you have a smooth batter.
+Divide the mixture in half. Leave one half plain and fold the chocolate chips into the other half.
+Fill each mini loaf cavity around two-thirds full.
+Bake for 18-22 minutes, or until golden and a skewer inserted into the centre comes out clean.
+Leave in the tins for 5-10 minutes before transferring to a wire rack to cool. They’re the perfect size for lunchboxes, after-school snacks or a little treat with a cuppa.',
+				'alc_tips' => 'Tip: Avoid overfilling the mini cake cases.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'mini lunchbox cakes store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try different sprinkles.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Pack in lunchboxes or serve as a snack.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in a cool, dry place; refrigerate if topped with perishable frosting. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Avoid overfilling the mini cake cases.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DaBGOmeiafI/" target="_blank" rel="noopener">Mini Lunchbox Cakes on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'creamy-garlic-parmesan-chicken-pasta',
+			'title' => 'Creamy Garlic Parmesan Chicken Pasta',
+			'collections' => array( 'easy-family-dinners', '30-minute-meals' ),
+			'tags' => array( 'Ready in 30 minutes' ),
+			'image' => '',
+			'image_alt' => 'Creamy Garlic Parmesan Chicken Pasta',
+			'meta' => array(
+				'alc_summary' => 'This is perfect for a quick, easy midweek dinner!',
+				'alc_intro' => 'This is perfect for a quick, easy midweek dinner!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => '',
+				'alc_ingredients' => '2 chicken breasts
+1 tsp paprika
+1 tsp garlic granules
+1 tsp oregano
+Drizzle of oil
+Sauce:
+Knob of butter
+1 onion
+3 garlic cloves
+1 tsp paprika
+1 tsp thyme
+1 tsp oregano
+½ tsp basil
+1 tbsp plain flour
+325g Chicken stock or broth
+100ml double cream
+Parmesan
+Pasta of choice',
+				'alc_method' => 'Season the chicken with the paprika, garlic granules and oregano. Drizzle with olive oil.
+Pan fry until golden and cooked through, then set aside.
+Cook your pasta according to the packet instructions.
+In the same pan, melt the butter and cook the onion until softened.
+Add the garlic, paprika, thyme, oregano and basil and cook for 1 minute.
+Stir through the flour and cook for another minute.
+Pour in the chicken broth and cook for a couple of minutes until slightly thickened.
+Add the cream and simmer for a couple of minutes.
+Grate in the Parmesan and stir until smooth and creamy.
+Add the cooked pasta and sliced chicken and toss everything together until coated in the sauce.',
+				'alc_tips' => 'Tip: Add a splash of pasta water if the sauce is too thick.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'creamy garlic parmesan chicken pasta',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try another pasta shape.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with greens.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Add a splash of pasta water if the sauce is too thick.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DZkOyWVCOLO/" target="_blank" rel="noopener">Creamy Garlic Parmesan Chicken Pasta on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'creamy-cheddar-dauphinoise-potatoes',
+			'title' => 'Creamy Cheddar Dauphinoise Potatoes',
+			'collections' => array( 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Vegetarian' ),
+			'image' => 'cheddar-dauphinoise.jpg',
+			'image_alt' => 'Creamy Cheddar Dauphinoise Potatoes',
+			'meta' => array(
+				'alc_summary' => 'I think dauphinoise potatoes are one of those dishes that people assume are really difficult to make… but honestly they’re so simple and make any meal feel that little bit more special. Creamy, cheesy, garlicky layers…',
+				'alc_intro' => 'I think dauphinoise potatoes are one of those dishes that people assume are really difficult to make… but honestly they’re so simple and make any meal feel that little bit more special. Creamy, cheesy, garlicky layers of potato with a golden bubbling topping Perfect alongside a roast dinner, steak or even just because you fancy it!',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Potato',
+				'alc_meal_type' => 'Side / Sharing',
+				'alc_cook_method' => 'Oven & Hob',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Saucepan, Ovenproof dish',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => '800g - 1kg Maris Piper or King Edward potatoes
+300ml double cream
+300ml whole milk
+3 garlic clove
+125g mature cheddar
+25g Parmesan
+½ tsp salt
+¼ tsp black pepper
+Pinch of nutmeg
+½ tsp dried thyme
+Knob of butter for greasing the dish',
+				'alc_method' => 'Preheat the oven to 170°C fan.
+Butter an ovenproof dish.
+Add the cream, milk and garlic to a saucepan and bring to a gentle simmer.
+Stir in the Parmesan, salt, pepper, thyme and nutmeg.
+Thinly slice the potatoes.
+Layer the potatoes into the dish, pouring some of the cream mixture between each layer. I did 3 layers for reference.
+Pour over any remaining cream mixture and top with the cheddar & little extra Parmesan
+Bake for 45 minutes until golden, bubbling and cooked through.
+Leave to stand for 10 minutes before serving.',
+				'alc_tips' => 'Tip: Slice the potatoes evenly so they cook at the same rate.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'creamy cheddar dauphinoise potatoes potato',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try another melting cheese.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with roast chicken or beef.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Slice the potatoes evenly so they cook at the same rate.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DZfeIQ7iU_T/" target="_blank" rel="noopener">Creamy Cheddar Dauphinoise Potatoes on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'soft-cinnamon-rolls',
+			'title' => 'Soft Cinnamon Rolls',
+			'collections' => array( 'baking' ),
+			'tags' => array( 'Vegetarian' ),
+			'image' => 'amy-cinnamon-roll.jpg',
+			'image_alt' => 'Soft Cinnamon Rolls',
+			'meta' => array(
+				'alc_summary' => 'Soft Cinnamon Rolls… wow! My hubbys FAVE!',
+				'alc_intro' => 'Soft Cinnamon Rolls… wow! My hubbys FAVE!',
+				'alc_prep' => 0,
+				'alc_cook' => 180,
+				'alc_serves' => 12,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'rolls',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 2–3 hrs incl. proving (estimated)',
+				'alc_total_label' => 'About 2–3 hrs incl. proving (estimated)',
+				'alc_main_ingredient' => 'Cinnamon',
+				'alc_meal_type' => 'Dessert & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => 'For the flour paste
+30g bread flour
+180ml water
+For the dough
+500g bread flour
+65g caster sugar
+7g fast action yeast
+¾ tsp salt
+80ml warm milk
+80ml double cream
+1 egg
+1 tsp vanilla paste or vanilla essence is fine
+100g unsalted soft butter
+For the filling
+150g unsalted soft butter
+150g light brown sugar
+2 tbsp ground cinnamon
+For the frosting
+85g unsalted soft butter
+140g cream cheese
+120g icing sugar
+½ tsp vanilla extract or essence
+1 tbsp cream',
+				'alc_method' => 'Add the flour and water for the flour paste to a small pan and cook over a medium heat, stirring until it becomes a thick paste. Leave to cool.
+In a large bowl, mix together the bread flour, sugar and yeast. Add the warm milk, double cream, egg, vanilla and the cooled flour paste, then mix until a dough forms.
+Knead for a few minutes, then add the salt & softened butter a little at a time until combined and the dough is soft. Cover and leave to rise for around 1 hour (until puffy).
+Mix together the soft butter, brown sugar and cinnamon until it forms a spreadable filling.
+Roll the dough into a rectangle, spread over the filling, then roll it up tightly and cut into 12 rolls. I actually measured my rectangle and the rolls were approx 1.75inches
+Place the rolls into a lined baking dish, cover and leave to rise for another hour until nice and puffy.
+Pour a little warm cream over the top if using, then bake at 160°C fan for 30–35 minutes until golden.
+Mix together the frosting ingredients until smooth, then spread over the rolls while they’re still warm.',
+				'alc_tips' => 'Tip: Allow the dough to rise until puffy.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'soft cinnamon rolls',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Adjust the cinnamon to taste.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve slightly warm.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in the fridge. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Allow the dough to rise until puffy.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DZYPPkPi0zN/" target="_blank" rel="noopener">Soft Cinnamon Rolls on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'easy-chicken-chorizo-rice',
+			'title' => 'Easy Chicken & Chorizo Rice',
+			'collections' => array( 'easy-family-dinners', 'one-pan-wonders', '30-minute-meals' ),
+			'tags' => array( 'Ready in 30 minutes' ),
+			'image' => '',
+			'image_alt' => 'Easy Chicken & Chorizo Rice',
+			'meta' => array(
+				'alc_summary' => 'Is there anything better than a one pan dinner?',
+				'alc_intro' => 'Is there anything better than a one pan dinner?',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Spanish-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => '',
+				'alc_ingredients' => '2 chicken breasts
+½ chorizo ring
+1 onion
+1 red pepper
+250g rice
+324ml chicken bone broth (or substitute with chicken stock)
+400g passata
+300ml water
+1 tsp smoked paprika
+1 tsp oregano
+1 tsp thyme
+1½ tsp garlic granules
+Salt & pepper',
+				'alc_method' => 'Fry the chorizo until it releases its oils.
+Add the chicken and cook until lightly golden.
+Add the onion and pepper and cook for a few minutes until softened.
+Stir through the smoked paprika, oregano, thyme and garlic granules.
+Add the rice and stir well.
+Pour in the bone broth (or stock), passata and water.
+Bring to a gentle simmer, pop the lid on and cook for 20 minutes.
+Remove from the heat and leave with the lid on for 5 minutes.
+Fluff with a fork and serve. It’s quick, easy and packed with flavour - perfect for those nights when everyone’s asking what’s for dinner every 5 minutes',
+				'alc_tips' => 'Tip: Check the rice is tender and add liquid if needed.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'easy chicken chorizo rice',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use mild chorizo.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with a green salad.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked rice within one hour, refrigerate and eat within 24 hours. Reheat once until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked rice within one hour and freeze promptly in portions. Defrost in the fridge and reheat once until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Check the rice is tender and add liquid if needed.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DZQWKyICPAp/" target="_blank" rel="noopener">Easy Chicken & Chorizo Rice on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => '20-minute-bbq-beef-sliders',
+			'title' => '20 Minute BBQ Beef Sliders',
+			'collections' => array( 'easy-family-dinners', '30-minute-meals', 'fakeaways' ),
+			'tags' => array( 'Ready in 30 minutes' ),
+			'image' => '',
+			'image_alt' => '20 Minute BBQ Beef Sliders',
+			'meta' => array(
+				'alc_summary' => 'One of those dinners that everyone gets excited about!',
+				'alc_intro' => 'One of those dinners that everyone gets excited about!',
+				'alc_prep' => 0,
+				'alc_cook' => 20,
+				'alc_serves' => 4,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 20 mins (estimated)',
+				'alc_total_label' => 'About 20 mins (estimated)',
+				'alc_main_ingredient' => 'Beef',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Oven & Hob',
+				'alc_cuisine' => 'American-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => '',
+				'alc_ingredients' => '500g beef mince
+1 onion
+3 rashers bacon
+1 tsp garlic granules
+1 tsp paprika
+1 tsp oregano
+3 tbsp BBQ sauce
+1 tbsp Worcestershire sauce
+Salt & pepper
+8 brioche slider buns
+Mozzarella slices
+Drizzle of oil with garlic granules and parsley to brush over',
+				'alc_method' => 'Fry the bacon in a large pan for a few minutes until starting to crisp.
+Add the onion and cook until softened.
+Add the beef mince and cook until browned, breaking it up as you go.
+Stir through the garlic granules, paprika, oregano, salt and pepper.
+Add the BBQ sauce, Worcestershire sauce and mix until everything is coated.
+Lightly toast the brioche buns to stop them going soggy.
+Spoon the beef mixture onto the buns and top with mozzarella slices.
+Place the bun tops on and brush with garlic butter.
+Bake at 180°C fan until golden and the cheese has melted. Cheesy, garlicky, loaded with BBQ flavour and guaranteed to disappear in minutes Perfect for those nights when everyone’s starving and you need dinner on the table',
+				'alc_tips' => 'Tip: Shape the sliders evenly so they cook at the same rate.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => '20 minute bbq beef sliders',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try your favourite BBQ sauce.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with salad or potato wedges.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Shape the sliders evenly so they cook at the same rate.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DZNLX7BCe5R/" target="_blank" rel="noopener">20 Minute BBQ Beef Sliders on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'maltesers-caramel-crunch',
+			'title' => 'Maltesers Caramel Crunch',
+			'collections' => array( 'baking' ),
+			'tags' => array( 'Vegetarian' ),
+			'image' => 'maltesers-caramel-crunch.jpg',
+			'image_alt' => 'Maltesers Caramel Crunch',
+			'meta' => array(
+				'alc_summary' => 'The fact Colby actually eats these when his list of approved sweet treats is VERY limited makes this feel like a huge parenting win ngl Perfect for making with the kids too because they’re so easy and no baking required',
+				'alc_intro' => 'The fact Colby actually eats these when his list of approved sweet treats is VERY limited makes this feel like a huge parenting win ngl Perfect for making with the kids too because they’re so easy and no baking required',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 12,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'squares',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => 'Base:
+100g Rice Krispies
+200g milk chocolate
+50g salted butter
+160g mini marshmallows
+⅓ bag Maltesers
+Caramel:
+200g butter
+40g caster sugar
+70g golden syrup
+1 tin condensed milk
+Topping:
+150g chocolate of your choice
+1 tsp oil
+Whole Maltesers
+Crushed Maltesers',
+				'alc_method' => 'Melt the butter, marshmallows and chocolate together over a low heat (or microwave in short bursts), stirring until smooth.
+Pour over the Rice Krispies and mix well.
+Leave to cool slightly, then stir through the crushed Maltesers.
+Press into a lined tin and flatten evenly.
+For the caramel, add the butter, sugar, golden syrup and condensed milk to a pan.
+Cook over a low-medium heat, whisking continuously until thickened and caramel coloured
+Pour over the base and leave to set slightly.
+Melt the chocolate with the oil and pour over the caramel.
+Top with whole and crushed Maltesers.
+Pop into the fridge for at least 2 hours before slicing',
+				'alc_tips' => 'Tip: Let the layers set before cutting.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'maltesers caramel crunch store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try a different chocolate topping.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve in small squares as a treat.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in the fridge. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Let the layers set before cutting.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DYpoYn0C43B/" target="_blank" rel="noopener">Maltesers Caramel Crunch on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'healthy-2-ingredient-mini-pizzas',
+			'title' => 'Healthy 2-Ingredient Mini Pizzas',
+			'collections' => array( 'lunchbox-line-up', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Vegetarian' ),
+			'image' => 'amy-mini-pizzas.jpg',
+			'image_alt' => 'Healthy 2-Ingredient Mini Pizzas',
+			'meta' => array(
+				'alc_summary' => 'Healthy 2 Ingredient Mini Pizzas The snack I make when the kids are hungry again… 10 minutes after eating These mini pizzas are one of my favourite freezer staples because they’re so easy, actually filling and the kids…',
+				'alc_intro' => 'Healthy 2 Ingredient Mini Pizzas The snack I make when the kids are hungry again… 10 minutes after eating These mini pizzas are one of my favourite freezer staples because they’re so easy, actually filling and the kids love them. Perfect for lunchboxes, after school snacks or quick picky lunches during chaotic weeks',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 12,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'pizzas',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => '450g Greek yoghurt
+450g self-raising flour
+Pizza sauce (I used tomato puree with garlic and oregano and water)
+Cheese
+Any toppings you like',
+				'alc_method' => 'In a bowl knead together the yoghurt and flour until a soft dough forms.
+On a floured surface, roll out and cut into mini pizzas (any shape works but we went circles which are perfect for packed lunches).
+Re-roll the dough until it’s all used up.
+Top with pizza sauce, cheese and your chosen toppings.
+Bake at 180°C fan for approx 20 minutes until golden and cooked through.',
+				'alc_tips' => 'Tip: Keep the bases evenly sized.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'healthy 2 ingredient mini pizzas store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try different pizza toppings.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with salad or pack cold in lunchboxes.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Keep the bases evenly sized.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DYoXgjMi8A0/" target="_blank" rel="noopener">Healthy 2-Ingredient Mini Pizzas on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => '20-minute-creamy-cajun-chicken-orzo',
+			'title' => '20 Minute Creamy Cajun Chicken Orzo',
+			'collections' => array( 'easy-family-dinners', 'one-pan-wonders', '30-minute-meals' ),
+			'tags' => array( 'Ready in 30 minutes' ),
+			'image' => '',
+			'image_alt' => '20 Minute Creamy Cajun Chicken Orzo',
+			'meta' => array(
+				'alc_summary' => 'One of those dinners that looks like you’ve made loads of effort when actually it’s all done in one pan and takes hardly any effort',
+				'alc_intro' => 'One of those dinners that looks like you’ve made loads of effort when actually it’s all done in one pan and takes hardly any effort',
+				'alc_prep' => 0,
+				'alc_cook' => 20,
+				'alc_serves' => 4,
+				'alc_serves_label' => '4–6',
+				'alc_serves_unit' => '',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 20 mins (estimated)',
+				'alc_total_label' => 'About 20 mins (estimated)',
+				'alc_main_ingredient' => 'Chicken',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Hob',
+				'alc_cuisine' => 'Italian-inspired',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => '',
+				'alc_ingredients' => '250g orzo
+2 chicken breasts
+1 onion
+1 pepper
+2–3 garlic cloves
+700ml chicken stock
+100g soft cheese for us
+50g grated cheddar
+1 tsp Cajun seasoning to start (then add more to taste) is the Cajun seasoning I like best!',
+				'alc_method' => 'Add a drizzle of oil into a large pan and cook the onions and peppers for a few mins until softened.
+Add the Cajun and garlic and cook for another minute.
+Add the chicken along and cook until the chicken is white (doesn’t need to be fully cooked).
+Stir through the orzo and pour in the chicken stock.
+Leave to simmer uncovered for around 12–15 minutes, stirring regularly, until the orzo is cooked and most of the liquid has absorbed.
+Stir through the soft cheese and cheddar until melted and creamy.
+Taste and add extra Cajun seasoning if needed before serving Honestly the perfect ‘everyone’s starving and I can’t be bothered’ dinner',
+				'alc_tips' => 'Tip: Stir the orzo regularly and add liquid if needed.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => '20 minute creamy cajun chicken orzo',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use a milder Cajun seasoning.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with greens.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Stir the orzo regularly and add liquid if needed.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DYY4iOXiVDs/" target="_blank" rel="noopener">20 Minute Creamy Cajun Chicken Orzo on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'greggs-style-steak-bakes',
+			'title' => 'Greggs-Style Steak Bakes',
+			'collections' => array( 'fakeaways', 'easy-family-dinners' ),
+			'tags' => array( 'Freezer-friendly' ),
+			'image' => '',
+			'image_alt' => 'Greggs-Style Steak Bakes',
+			'meta' => array(
+				'alc_summary' => '(Better Than) Greggs Steak Bakes',
+				'alc_intro' => '(Better Than) Greggs Steak Bakes',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 8,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'bakes',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins (estimated)',
+				'alc_total_label' => 'About 30–45 mins (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Dinner',
+				'alc_cook_method' => 'Oven & Hob',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Large pan, Chopping board',
+				'alc_dietary' => '',
+				'alc_ingredients' => '400g lean diced beef
+1 onion
+1 garlic clove
+1 tsp thyme
+1 tbsp Worcestershire sauce
+1 tbsp tomato purée
+300ml beef stock
+2 tbsp plain flour
+Salt & pepper
+2 rolls puff pastry
+1 egg (for egg wash)',
+				'alc_method' => 'Coat the beef lightly in flour, salt & pepper.
+Heat a little oil in a pan and brown the beef all over until golden. Remove from the pan and set aside.
+In the same pan, add a little butter & soften the onion for a few minutes, then add the garlic and thyme.
+Stir in the tomato purée and Worcestershire sauce and cook for 1 minute.
+Pour in the beef stock, add the beef back in, pop the lid on and simmer on low for around 2 hours until the beef is tender.
+Remove the lid for the last 10–15 minutes so the sauce thickens up. You want it thick and glossy.
+Let the filling cool slightly.
+Cut your puff pastry into 8 rectangles, spoon the filling onto one side, fold over and crimp the edges with a fork.
+Brush with egg wash and poke a few slits in the top of each bake with a knife and bake at 200°C fan for 20–25 minutes until golden and crispy. They freeze beautifully too!',
+				'alc_tips' => 'Tip: Let the filling cool before assembling.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'greggs style steak bakes store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Use another cut of beef suitable for slow cooking.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Serve with mash or baked beans.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Prepare the ingredients in advance and keep perishable ingredients covered in the fridge until needed.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool promptly, refrigerate and eat within 48 hours. Reheat only once until steaming hot throughout.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cool cooked portions promptly and freeze in airtight containers if suitable. Defrost in the fridge and reheat until steaming hot.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Let the filling cool before assembling.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DYMdEv1CqhZ/" target="_blank" rel="noopener">Greggs-Style Steak Bakes on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
+		array(
+			'slug' => 'school-cake',
+			'title' => 'School Cake',
+			'collections' => array( 'baking' ),
+			'tags' => array( 'Vegetarian' ),
+			'image' => 'school-cake.jpg',
+			'image_alt' => 'School Cake',
+			'meta' => array(
+				'alc_summary' => 'The only School Cake recipe you’ll ever need! The taste of pure nostalgia… if you know, you KNOW',
+				'alc_intro' => 'The only School Cake recipe you’ll ever need! The taste of pure nostalgia… if you know, you KNOW',
+				'alc_prep' => 0,
+				'alc_cook' => 45,
+				'alc_serves' => 15,
+				'alc_serves_label' => '',
+				'alc_serves_unit' => 'slices',
+				'alc_prep_label' => '–',
+				'alc_cook_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_total_label' => 'About 30–45 mins + chilling/setting (estimated)',
+				'alc_main_ingredient' => 'Store-cupboard ingredients',
+				'alc_meal_type' => 'Dessert & Snack',
+				'alc_cook_method' => 'Oven',
+				'alc_cuisine' => 'British',
+				'alc_difficulty' => 'Easy',
+				'alc_equipment' => 'Mixing bowl, Baking tray',
+				'alc_dietary' => 'Vegetarian (check individual ingredient labels)',
+				'alc_ingredients' => '4 eggs
+Butter/Stork (room temp)
+Caster sugar
+Self raising flour
+1 tsp vanilla extract
+50ml milk
+Top tip: Weigh your 4 eggs and whatever that weighs is how much butter, sugar & flour you use.
+My eggs weighed 207g so I used 207g of each',
+				'alc_method' => 'Preheat the oven to 160°C fan.
+Cream together your butter and sugar until pale, fluffy and fully mixed.
+Add in the eggs, flour and vanilla extract then mix again until smooth.
+Slowly add the milk mixing gradually until the batter is perfect.
+Pour into a greased tin and bake for 35–40 minutes at 160°C fan.
+Icing
+400g icing sugar
+Approx 5 tbsp water
+Sprinkles & sweets (if you wanna go above and beyond )
+Icing Method:
+Gradually add the water to the icing sugar until you get the right consistency.
+You want it quite thick so it covers the cake nicely AND sets firm.
+Spread it over the cake, decorate however you like and let it set.
+Important… don’t cut it for at least an hour so the icing sets properly!',
+				'alc_tips' => 'Tip: Cool the cake completely before icing.',
+				'alc_video' => '',
+				'alc_video_title' => '',
+				'alc_keywords' => 'school cake store cupboard ingredients',
+				'alc_new' => '',
+			),
+			'content' => '<!-- wp:heading --><h2 class="wp-block-heading">Ingredient substitutions &amp; variations</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Try different sprinkles.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Serving suggestions</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Cut into slices and serve as a sweet treat.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Make ahead</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Make ahead and allow to cool or set fully before storing in an airtight container.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Leftovers</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Store in an airtight container in a cool, dry place; refrigerate if topped with perishable frosting. Enjoy within 3 days.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Freezing</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Freeze individual portions in an airtight container if needed; texture or decoration may change. Defrost in the fridge if perishable, otherwise at room temperature. No reheating needed for cold treats.</p><!-- /wp:paragraph -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Frequently asked questions</h2><!-- /wp:heading -->
+
+<!-- wp:details --><details class="wp-block-details"><summary>What should I keep in mind when making this?</summary><!-- wp:paragraph --><p>Cool the cake completely before icing.</p><!-- /wp:paragraph --></details><!-- /wp:details -->
+
+<!-- wp:heading --><h2 class="wp-block-heading">Watch me make it</h2><!-- /wp:heading -->
+
+<!-- wp:paragraph --><p>Watch the full recipe video on Instagram: <a href="https://www.instagram.com/reel/DYESKbNCzcl/" target="_blank" rel="noopener">School Cake on Instagram ↗</a></p><!-- /wp:paragraph -->',
+		),
 		array(
 			'slug' => 'kinder-cookies',
 			'title' => 'Kinder Cookies',
@@ -32,6 +5922,7 @@ I nearly always have a few cookie dough balls stashed in the freezer too, becaus
 				'alc_serves' => 10,
 				'alc_serves_label' => '',
 				'alc_serves_unit' => 'cookies',
+				'alc_prep_label' => '',
 				'alc_cook_label' => '11–15 mins',
 				'alc_total_label' => '26–30 mins + cooling',
 				'alc_main_ingredient' => 'Chocolate',
@@ -164,6 +6055,7 @@ And it took me just 23 minutes from start to finish! Perfect for those busy even
 				'alc_serves' => 4,
 				'alc_serves_label' => '',
 				'alc_serves_unit' => '',
+				'alc_prep_label' => '',
 				'alc_cook_label' => 'About 20 mins',
 				'alc_total_label' => 'About 25 mins',
 				'alc_main_ingredient' => 'Salmon & Rice',
@@ -281,6 +6173,7 @@ Simply prepare your ingredients, pop them into a freezer bag and store in the fr
 				'alc_serves' => 4,
 				'alc_serves_label' => '',
 				'alc_serves_unit' => '',
+				'alc_prep_label' => '',
 				'alc_cook_label' => '6–7 hrs LOW or 3–4 hrs HIGH',
 				'alc_total_label' => 'About 6¼–7¼ hrs',
 				'alc_main_ingredient' => 'Beef mince',
@@ -417,6 +6310,7 @@ You can make a batch ahead and pop them in the freezer for another day too, maki
 				'alc_serves' => 12,
 				'alc_serves_label' => '12–16',
 				'alc_serves_unit' => 'bars',
+				'alc_prep_label' => '',
 				'alc_cook_label' => '25–30 mins',
 				'alc_total_label' => '35–40 mins + cooling',
 				'alc_main_ingredient' => 'Carrots & oats',
@@ -523,6 +6417,7 @@ It’s surprisingly easy to make, uses simple ingredients and is perfect for pre
 				'alc_serves' => 4,
 				'alc_serves_label' => '4–6',
 				'alc_serves_unit' => '',
+				'alc_prep_label' => '',
 				'alc_cook_label' => '3½–4 hrs',
 				'alc_total_label' => 'About 3¾–4¼ hrs',
 				'alc_main_ingredient' => 'Beef',
@@ -628,6 +6523,7 @@ Keep your puff pastry chilled: Take it out of the fridge shortly before you’re
 				'alc_serves' => 4,
 				'alc_serves_label' => '',
 				'alc_serves_unit' => '',
+				'alc_prep_label' => '',
 				'alc_cook_label' => '',
 				'alc_total_label' => '',
 				'alc_main_ingredient' => 'Chicken & pasta',

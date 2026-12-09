@@ -85,14 +85,20 @@ function alc_seed_content() {
  * Adds Amy's starter recipes (includes/starter-recipes.php). Each one is added once: if Amy later
  * deletes or renames it, it is not brought back. Newer plugin versions can add more starter recipes.
  */
-function alc_add_starter_recipes() {
-	$done = (array) get_option( 'alc_starter_done', array() );
-	$list = array_reverse( alc_starter_recipes() ); // oldest first, so the newest ends up at the top
-	$now  = time();
+function alc_add_starter_recipes( $limit = 0 ) {
+	$done  = (array) get_option( 'alc_starter_done', array() );
+	$list  = array_reverse( alc_starter_recipes() ); // oldest first, so the newest ends up at the top
+	$now   = time();
+	$added = 0;
 	foreach ( $list as $i => $r ) {
 		if ( in_array( $r['slug'], $done, true ) ) {
 			continue;
 		}
+		if ( $limit && $added >= $limit ) {
+			update_option( 'alc_starter_done', array_values( array_unique( $done ) ), false );
+			return false; // more to add on the next visit
+		}
+		$added++;
 		$done[] = $r['slug'];
 		if ( get_page_by_path( $r['slug'], OBJECT, 'recipe' ) ) {
 			continue; // already there (e.g. added by an earlier version)
@@ -131,13 +137,20 @@ function alc_add_starter_recipes() {
 	update_option( 'alc_starter_version', ALC_STARTER_VERSION, false );
 }
 
-/** Sites set up by an earlier version receive any new starter recipes once. */
-add_action( 'admin_init', function () {
-	if ( get_option( 'alc_seeded' ) && (int) get_option( 'alc_starter_version', 1 ) < ALC_STARTER_VERSION && current_user_can( 'edit_others_posts' ) ) {
-		alc_add_starter_recipes();
-		set_transient( 'alc_new_starters', 1, 60 );
+/**
+ * Sites set up by an earlier version receive any new starter recipes once. They are added a few at a time
+ * (on any page visit) so a big batch of new recipes never slows a single page down too much.
+ */
+add_action( 'init', function () {
+	if ( ! get_option( 'alc_seeded' ) || (int) get_option( 'alc_starter_version', 1 ) >= ALC_STARTER_VERSION || get_transient( 'alc_starter_lock' ) ) {
+		return;
 	}
-} );
+	set_transient( 'alc_starter_lock', 1, 120 );
+	if ( false !== alc_add_starter_recipes( 5 ) ) {
+		set_transient( 'alc_new_starters', 1, DAY_IN_SECONDS );
+	}
+	delete_transient( 'alc_starter_lock' );
+}, 30 );
 
 add_action( 'admin_notices', function () {
 	if ( get_transient( 'alc_new_starters' ) ) {
@@ -179,3 +192,18 @@ add_action( 'init', function () {
 	}
 	update_option( 'alc_moods_r3', 1, true );
 }, 20 );
+
+/** Dec 2026: Amy's new photos for the Lunchbox Line-Up and Slow Cooker Stash collection tiles. Set once; change them in Recipes → Collections. */
+add_action( 'init', function () {
+	if ( get_option( 'alc_cat_photos_r4' ) || ! get_option( 'alc_seeded' ) ) {
+		return;
+	}
+	update_option( 'alc_cat_photos_r4', 1, true );
+	foreach ( array( 'lunchbox-line-up' => array( 'blueberry-muffins.jpg', 'Lemon & blueberry muffins' ), 'slow-cooker-stash' => array( 'amy-chilli.jpg', 'Amy with a bowl of chilli' ) ) as $slug => $img ) {
+		$term = get_term_by( 'slug', $slug, 'recipe_collection' );
+		$id   = $term ? alc_import_demo_image( $img[0], $img[1] ) : 0;
+		if ( $id ) {
+			update_term_meta( $term->term_id, 'alc_image', $id );
+		}
+	}
+}, 25 );

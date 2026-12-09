@@ -151,7 +151,7 @@ function alc_about_content() {
 		alc_b_cols( array(
 			alc_b_img( $pan, '', 'Amy holding a pan of creamy pesto pasta' ),
 			alc_b_p( 'My story', 'eyebrow' ) . alc_b_h( 'The kitchen has always been my happy place' ) .
-			alc_b_p( 'The kitchen has always been my happy place, whether I’m experimenting with new recipes, baking something delicious or cooking dinner for my family. I also love getting the kids involved in the kitchen, making memories together and encouraging them to develop their own love of cooking and baking (even if it does mean a LOT more mess!). For me, food is one of my favourite ways to show the people I love how much I care.' ) .
+			alc_b_p( 'I love getting the kids involved, making memories together and encouraging them to develop their own love of cooking and baking.' ) .
 			alc_b_p( 'As a busy mum, I know all too well how exhausting it can be constantly thinking about what to cook for dinner, what to put in the kids’ lunchboxes and how to fit it all around the chaos of everyday family life!' ) .
 			alc_b_p( 'I believe cooking from scratch doesn’t need to be complicated, expensive or take hours in the kitchen. I’m passionate about creating simple, family-friendly recipes that are packed with flavour and that you’ll want to make again and again.' ) .
 			alc_b_p( 'From quick 30-minute dinners and freezer-friendly slow cooker meals to indulgent homemade bakes, I want to make life that little bit easier and inspire you to get creative in the kitchen.' ),

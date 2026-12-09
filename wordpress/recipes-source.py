@@ -17,7 +17,10 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'wordpress'))
-from recipes_content import RECIPES  # noqa: E402
+from recipes_content import RECIPES as _OWN  # noqa: E402
+from recipes_handover import HANDOVER  # noqa: E402
+
+RECIPES = HANDOVER + _OWN  # newest first
 
 # Mock-up collection slugs → WordPress collection slugs
 WP_SLUG = {'dinners': 'easy-family-dinners', 'slow': 'slow-cooker-stash', 'lunch': 'lunchbox-line-up', 'baking': 'baking',
@@ -169,7 +172,7 @@ def js_recipe(r):
         'image': r['image'], 'imagePos': r['image_pos'], 'summary': r['summary'], 'intro': r['intro'],
         'prep': r['prep'], 'cook': r['cook'], 'serves': r['serves'],
     }
-    for k, jk in (('serves_label', 'servesLabel'), ('serves_unit', 'servesUnit'), ('cook_label', 'cookLabel'), ('total_label', 'totalLabel')):
+    for k, jk in (('prep_label', 'prepLabel'), ('serves_label', 'servesLabel'), ('serves_unit', 'servesUnit'), ('cook_label', 'cookLabel'), ('total_label', 'totalLabel')):
         if r.get(k):
             d[jk] = r[k]
     d['facts'] = [[label, r[k]] for k, label in FACTS if r.get(k)]
@@ -208,7 +211,7 @@ def php_recipe(r):
     meta = {
         'alc_summary': r['summary'], 'alc_intro': '\n'.join(r['intro']), 'alc_prep': r['prep'], 'alc_cook': r['cook'], 'alc_serves': r['serves'],
         'alc_serves_label': r.get('serves_label', ''), 'alc_serves_unit': r.get('serves_unit', ''),
-        'alc_cook_label': r.get('cook_label', ''), 'alc_total_label': r.get('total_label', ''),
+        'alc_prep_label': r.get('prep_label', ''), 'alc_cook_label': r.get('cook_label', ''), 'alc_total_label': r.get('total_label', ''),
         'alc_main_ingredient': r.get('main_ingredient', ''), 'alc_meal_type': r.get('meal_type', ''), 'alc_cook_method': r.get('cook_method', ''),
         'alc_cuisine': r.get('cuisine', ''), 'alc_difficulty': r.get('difficulty', ''), 'alc_equipment': r.get('equipment', ''), 'alc_dietary': r.get('dietary', ''),
         'alc_ingredients': r['ingredients'], 'alc_method': steps_text, 'alc_tips': r['tips'],
@@ -246,7 +249,7 @@ def main():
            ' * After installation, recipes are edited in the dashboard (Recipes → All Recipes).', ' */', '',
            "if ( ! defined( 'ABSPATH' ) ) {", '\texit;', '}', '',
            '/** Bump when recipes are added below, so existing sites receive the new ones. */',
-           "define( 'ALC_STARTER_VERSION', 2 );", '',
+           "define( 'ALC_STARTER_VERSION', 3 );", '',
            'function alc_starter_recipes() {', '\treturn array(']
     for r in RECIPES:
         php.append('\t\t' + php_val(php_recipe(r), '\t\t') + ',')

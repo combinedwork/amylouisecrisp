@@ -85,6 +85,7 @@ function alc_recipe_data( $post, $full = true ) {
 		'serves'      => max( 1, (int) ( $meta( 'alc_serves' ) ? $meta( 'alc_serves' ) : 4 ) ),
 		'servesUnit'  => alc_plain( $meta( 'alc_serves_unit' ) ),
 		'servesLabel' => alc_plain( $meta( 'alc_serves_label' ) ),
+		'prepLabel'   => alc_plain( $meta( 'alc_prep_label' ) ),
 		'cookLabel'   => alc_plain( $meta( 'alc_cook_label' ) ),
 		'totalLabel'  => alc_plain( $meta( 'alc_total_label' ) ),
 		'facts'       => $facts,

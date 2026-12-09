@@ -17,6 +17,7 @@ function alc_recipe_fields() {
 		'alc_serves'          => 'int',
 		'alc_serves_unit'     => 'text',
 		'alc_serves_label'    => 'text',
+		'alc_prep_label'      => 'text',
 		'alc_cook_label'      => 'text',
 		'alc_total_label'     => 'text',
 		'alc_main_ingredient' => 'text',
@@ -79,9 +80,10 @@ function alc_recipe_box( $post ) {
 		</div>
 		<p class="alc-help">Prep and cook times are used for “Quickest first” and for Google, so use your best single number. For bakes, type what it makes next to the number, e.g. <code>10</code> <code>cookies</code> or <code>12</code> <code>bars</code>; leave it blank for people.</p>
 
-		<details class="alc-more"<?php echo ( alc_field( $post, 'alc_cook_label' ) || alc_field( $post, 'alc_serves_label' ) || alc_field( $post, 'alc_total_label' ) ) ? ' open' : ''; ?>>
+		<details class="alc-more"<?php echo ( alc_field( $post, 'alc_prep_label' ) || alc_field( $post, 'alc_cook_label' ) || alc_field( $post, 'alc_serves_label' ) || alc_field( $post, 'alc_total_label' ) ) ? ' open' : ''; ?>>
 			<summary>Show times as words instead, e.g. “11–15 mins” <span class="alc-optional">optional</span></summary>
 			<div class="alc-row">
+				<div><label class="alc-label" for="alc_prep_label">Prep time wording</label><input type="text" id="alc_prep_label" name="alc_prep_label" value="<?php echo esc_attr( alc_field( $post, 'alc_prep_label' ) ); ?>" placeholder="e.g. 10 mins"></div>
 				<div><label class="alc-label" for="alc_cook_label">Cook time wording</label><input type="text" id="alc_cook_label" name="alc_cook_label" value="<?php echo esc_attr( alc_field( $post, 'alc_cook_label' ) ); ?>" placeholder="e.g. 3½–4 hrs"></div>
 				<div><label class="alc-label" for="alc_total_label">Total time wording</label><input type="text" id="alc_total_label" name="alc_total_label" value="<?php echo esc_attr( alc_field( $post, 'alc_total_label' ) ); ?>" placeholder="e.g. 35–40 mins + cooling"></div>
 				<div><label class="alc-label" for="alc_serves_label">Serves wording</label><input type="text" id="alc_serves_label" name="alc_serves_label" value="<?php echo esc_attr( alc_field( $post, 'alc_serves_label' ) ); ?>" placeholder="e.g. 4–6"></div>
