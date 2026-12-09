@@ -3514,7 +3514,7 @@ Remove the lid and cook for another 5–10 minutes to let the sauce reduce and t
 			'title' => 'Gingerbread & White Chocolate Cookies (M&S-Inspired)',
 			'collections' => array( 'festive-favourites', 'baking' ),
 			'tags' => array( 'Vegetarian' ),
-			'image' => '',
+			'image' => 'gingerbread-cookies.jpg',
 			'image_alt' => 'Gingerbread & White Chocolate Cookies (M&S-Inspired)',
 			'meta' => array(
 				'alc_summary' => 'M&S Gingerbread & White Chocolate Cookies… but homemade If you love the M&S ones, you NEED to try making these at home. Soft and chewy in the middle, packed with white chocolate, little chunks of fudge and that perfect…',
@@ -4203,7 +4203,7 @@ Leave to cool on the tray before transferring to a wire rack. FREEZER TIP: Once 
 			'title' => 'Easy Lunchbox Rolls',
 			'collections' => array( 'lunchbox-line-up', 'baking' ),
 			'tags' => array( 'Freezer-friendly', 'Make-ahead', 'Batch cooking', 'Lunchbox-friendly', 'Vegetarian' ),
-			'image' => '',
+			'image' => 'lunchbox-rolls.jpg',
 			'image_alt' => 'Easy Lunchbox Rolls',
 			'meta' => array(
 				'alc_summary' => 'Next up are our go-to soft & fluffy homemade lunchbox rolls I’ve been making these forever and they’re perfect for sandwiches, snacks and batch making for the freezer This recipe makes 8 larger rolls, but you can make…',
@@ -4580,7 +4580,7 @@ Finish with black pepper and obviously some extra Parmesan on top',
 			'title' => 'Biscoff Cinnamon Rolls',
 			'collections' => array( 'baking' ),
 			'tags' => array( 'Vegetarian' ),
-			'image' => '',
+			'image' => 'biscoff-cinnamon-rolls.jpg',
 			'image_alt' => 'Biscoff Cinnamon Rolls',
 			'meta' => array(
 				'alc_summary' => 'Homemade Biscoff Cinnamon Rolls Think pillowy-soft dough, a gooey Biscoff filling, creamy Biscoff frosting and plenty of crushed Lotus biscuits on top. Honestly, if you’re a Biscoff lover, you NEED to make these (and…',
