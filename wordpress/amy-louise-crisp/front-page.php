@@ -8,7 +8,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 get_header();
 
-$latest = post_type_exists( 'recipe' ) ? get_posts( array( 'post_type' => 'recipe', 'numberposts' => 1 ) ) : array();
+// Newest recipe with a photo (falls back to the newest recipe)
+$latest = post_type_exists( 'recipe' ) ? get_posts( array( 'post_type' => 'recipe', 'numberposts' => 1, 'meta_key' => '_thumbnail_id' ) ) : array();
+if ( ! $latest && post_type_exists( 'recipe' ) ) {
+	$latest = get_posts( array( 'post_type' => 'recipe', 'numberposts' => 1 ) );
+}
 $latest = $latest ? $latest[0] : null;
 $mins   = $latest ? (int) get_post_meta( $latest->ID, 'alc_prep', true ) + (int) get_post_meta( $latest->ID, 'alc_cook', true ) : 0;
 /** 20 → "20 mins", 375 → "6 hr 15 mins" */

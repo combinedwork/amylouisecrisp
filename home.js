@@ -16,8 +16,9 @@
         <span class="coll-body"><h3>${esc(c.name)}</h3><p>${esc(c.blurb)}</p><span class="coll-link">${count} →</span></span></a>`;
   }).join('');
 
-  /* ---------- latest recipe card + cook mode ---------- */
-  const latest = D.recipes[0];
+  /* ---------- latest recipe card + cook mode (newest recipes with a photo come first) ---------- */
+  const shown = D.recipes.filter(r => r.image).concat(D.recipes.filter(r => !r.image));
+  const latest = shown[0];
   if (latest) renderRecipe($('#recipe'), latest, { eyebrow: 'Latest recipe' + ((cat(latest.categories[0]) || {}).name ? ' · ' + cat(latest.categories[0]).name : '') });
   else $('#recipe').remove();
 
@@ -30,7 +31,7 @@
   /* ---------- latest recipes grid (real recipes, then "coming soon" for empty main categories) ---------- */
   const mains = D.categories.filter(c => c.group === 'main');
   $('#filters').innerHTML = `<button class="on" data-filter="all">All</button>` + mains.map(c => `<button data-filter="${c.slug}">${esc(c.name)}</button>`).join('') + `<button data-filter="saved">♥ Saved</button>`;
-  const cards = D.recipes.slice(0, 4).map(r => cardHTML(r, 'reveal')).join('') +
+  const cards = shown.slice(0, 4).map(r => cardHTML(r, 'reveal')).join('') +
     mains.filter(c => !inCat(c.slug).length).slice(0, Math.max(0, 4 - D.recipes.length)).map(c => soonCard(c, 'reveal')).join('');
   $('#grid').innerHTML = cards + `<div class="empty" id="empty"><b class="serif" style="font-size:22px">Nothing here yet</b><p style="margin:6px 0 0"></p></div>`;
   let active = 'all';
