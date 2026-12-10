@@ -241,3 +241,15 @@ add_action( 'init', function () {
 		set_theme_mod( 'home_recipe', $p->ID );
 	}
 }, 27 );
+
+/**
+ * Round 7: Amy asked again for the "click to enter" homepage intro to be off.
+ * Runs once; it can still be ticked back on in the Customiser afterwards.
+ */
+add_action( 'init', function () {
+	if ( get_option( 'alc_entrance_off_r7' ) || 'amy-louise-crisp' !== get_stylesheet() ) {
+		return;
+	}
+	update_option( 'alc_entrance_off_r7', 1, true );
+	set_theme_mod( 'entrance_show', false );
+}, 28 );
