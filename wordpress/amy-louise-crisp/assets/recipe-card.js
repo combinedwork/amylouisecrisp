@@ -185,22 +185,22 @@
           <button class="btn line" onclick="window.print()">Print</button>
         </div>
         <div class="tabbar" role="tablist">
-          <button class="on" data-tab="ing" role="tab">Ingredients</button>
-          <button data-tab="method" role="tab">Method</button>
-          ${r.video ? `<button data-tab="video" role="tab"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="margin-right:5px;vertical-align:-1px"><path d="M7 4v16l13-8z"/></svg>Video</button>` : ''}
-          ${r.tips && r.tips.length ? `<button data-tab="tips" role="tab"><span class="t-full">Tips &amp; Storage</span><span class="t-short">Tips</span></button>` : ''}
+          <button class="on" data-tab="ing" role="tab" aria-selected="true">Ingredients</button>
+          <button data-tab="method" role="tab" aria-selected="false">Method</button>
+          ${r.video ? `<button data-tab="video" role="tab" aria-selected="false"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" style="margin-right:5px;vertical-align:-1px"><path d="M7 4v16l13-8z"/></svg>Video</button>` : ''}
+          ${r.tips && r.tips.length ? `<button data-tab="tips" role="tab" aria-selected="false"><span class="t-full">Tips &amp; Storage</span><span class="t-short">Tips</span></button>` : ''}
         </div>
-        <div class="panel on" data-panel="ing"><div class="ing-list"></div><div class="progress-note ing-note"></div></div>
-        <div class="panel" data-panel="method">
+        <div role="tabpanel" class="panel on" data-panel="ing"><div class="ing-list"></div><div class="progress-note ing-note"></div></div>
+        <div role="tabpanel" class="panel" data-panel="method">
           ${r.method.length ? '' : '<p class="progress-note">The method is coming soon.</p>'}
           <ol class="steps">${r.method.map((s, i) => `<li tabindex="0"><span>${esc(s)}${(r.timers || {})[i + 1] ? `<span class="step-timer">⏱ ${timerLabel(r.timers[i + 1])} timer in Cook Mode</span>` : ''}</span></li>`).join('')}</ol>
           ${r.method.length ? '<div class="progress-note">Tap a step to mark it done, or use <button type="button" class="link-btn open-cook">Cook Mode</button> to follow one step at a time.</div>' : ''}
         </div>
-        ${r.video ? `<div class="panel" data-panel="video">
+        ${r.video ? `<div role="tabpanel" class="panel" data-panel="video">
           <div class="video-frame card-video" data-yt="${r.video.youtube}" data-title="${esc(r.video.title)}">${posterHTML(r.video, r.image, r.imagePos, 'Watch me make it', 'See every step in action', 26)}</div>
           <p class="progress-note">Want to cook along? Press play, then tap <button type="button" class="link-btn open-cook">Start Cook Mode</button> to follow the steps one at a time. <a href="https://youtu.be/${r.video.youtube}" target="_blank" rel="noopener">Watch on YouTube ↗</a></p>
         </div>` : ''}
-        ${r.tips && r.tips.length ? `<div class="panel" data-panel="tips">${r.tips.map(([t, p], i) => `<details class="tip"${i ? '' : ' open'}><summary>${esc(t)}</summary><p>${esc(p)}</p></details>`).join('')}</div>` : ''}
+        ${r.tips && r.tips.length ? `<div role="tabpanel" class="panel" data-panel="tips">${r.tips.map(([t, p], i) => `<details class="tip"${i ? '' : ' open'}><summary>${esc(t)}</summary><p>${esc(p)}</p></details>`).join('')}</div>` : ''}
       </div>
     </div>`;
 
@@ -221,7 +221,7 @@
     q('.steps').addEventListener('click', e => { const li = e.target.closest('li'); if (li) li.classList.toggle('done'); });
     q('.steps').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.target.click(); } });
     qa('.tabbar button').forEach(b => b.onclick = () => {
-      qa('.tabbar button').forEach(x => x.classList.toggle('on', x === b));
+      qa('.tabbar button').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
       qa('.panel').forEach(p => p.classList.toggle('on', p.dataset.panel === b.dataset.tab));
       if (b.dataset.tab !== 'video') { const cv = q('.card-video'); if (cv) stopVideo(cv); }
     });
