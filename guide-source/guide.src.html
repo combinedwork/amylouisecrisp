@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Your Website Guide · Amy Louise Crisp</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Josefin+Sans:wght@400;600&family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+:root{--bg:#F8F5EF;--mint:#EEF4F0;--ink:#2B2D2B;--text:#3B3D3A;--muted:#666B67;--line:#E5E0D6;--sage:#8BAA9B;--sage-d:#557565;--sage-dd:#3F594D;--sage-l:#DCE8E1;--btn:#4F6F61;--pink:#FF7EB9;--pink-l:#FFE4F0;--pink-d:#B8366F}
+@page{size:A4;margin:16mm 16mm 18mm}
+@page:first{margin:0}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;font:10.4pt/1.55 Lato,system-ui,sans-serif;color:var(--text)}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--ink);font-weight:600;line-height:1.2}
+h1{font-size:25pt;margin:0 0 4mm}
+h2{font-size:15pt;margin:7mm 0 2.5mm;break-after:avoid}
+h3{font-size:12pt;margin:5mm 0 2mm;break-after:avoid}
+p{margin:0 0 2.6mm}
+a{color:var(--sage-dd)}
+.eyebrow{font:600 8pt/1 "Josefin Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--pink-d);margin:0 0 3mm}
+.eyebrow:before{content:"";display:inline-block;width:8mm;height:1.3px;background:var(--pink);vertical-align:middle;margin-right:3mm}
+.chapter{break-before:page}
+.lead{font-size:11.5pt;color:var(--muted);margin-bottom:5mm}
+b,strong{color:var(--ink)}
+.ui{font-weight:700;color:var(--ink)}
+code,.k{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9pt;background:var(--mint);border:1px solid var(--sage-l);padding:.2mm 1.4mm;border-radius:1.2mm;color:var(--sage-dd);white-space:nowrap}
+kbd{font:600 8.6pt Lato,sans-serif;border:1px solid #c9c3b6;border-bottom-width:2px;border-radius:1.2mm;padding:.2mm 1.6mm;background:#fff;color:var(--ink)}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:2mm 0 4mm}
+ol.steps>li{counter-increment:s;position:relative;padding:0 0 0 10mm;margin:0 0 2.6mm;min-height:7mm;break-inside:avoid}
+ol.steps>li:before{content:counter(s);position:absolute;left:0;top:-.3mm;width:6.6mm;height:6.6mm;border-radius:50%;background:var(--btn);color:#fff;font:700 9pt/6.6mm Lato,sans-serif;text-align:center}
+ul{padding-left:5mm;margin:1mm 0 3mm}
+ul li{margin-bottom:1.3mm}
+.box{border-radius:3mm;padding:3.6mm 4.4mm;margin:3mm 0 4mm;break-inside:avoid;border:1px solid var(--sage-l);background:var(--mint)}
+.box>:last-child{margin-bottom:0}
+.box .t{font:600 8pt/1 "Josefin Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-dd);margin-bottom:2mm;display:block}
+.box.pink{background:var(--pink-l);border-color:#ffc9e1}
+.box.pink .t{color:var(--pink-d)}
+.box.warn{background:#FFF6E5;border-color:#F3DDB0}
+.box.warn .t{color:#8A5A00}
+figure{margin:3mm 0 5mm;break-inside:avoid;text-align:center}
+figure img{max-width:100%;border:1px solid var(--line);border-radius:2mm;display:block;margin:0 auto}
+figcaption{font-size:8.6pt;color:var(--muted);margin-top:1.6mm;font-style:italic}
+.cols{display:flex;gap:7mm;align-items:flex-start}
+.cols>.c1{flex:1.35}
+.cols>.c2{flex:1}
+.cols figure{margin-top:0}
+.narrow img{max-height:150mm;width:auto}
+table{width:100%;border-collapse:collapse;margin:2mm 0 5mm;font-size:9.6pt;break-inside:auto}
+th,td{text-align:left;vertical-align:top;padding:2mm 2.6mm;border-bottom:1px solid var(--line)}
+th{font:600 7.6pt/1.3 "Josefin Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sage-dd);background:var(--mint)}
+tr{break-inside:avoid}
+td:first-child{font-weight:700;color:var(--ink);width:36%}
+/* cover */
+.cover{height:297mm;width:210mm;background:var(--bg);position:relative;overflow:hidden;padding:24mm 20mm}
+.cover .brand{font:600 8.5pt "Josefin Sans";letter-spacing:.2em;color:var(--sage-dd)}
+.cover h1{font-size:44pt;margin:34mm 0 6mm;line-height:1.05}
+.cover h1 i{color:var(--pink-d);font-weight:400}
+.cover .sub{font-size:13pt;color:var(--muted);max-width:125mm}
+.cover .logo{position:absolute!important;right:18mm;top:20mm;width:46mm}
+.cover .photos{position:absolute!important;left:20mm;right:20mm;bottom:44mm;display:flex;gap:4mm}
+.cover .photos img{flex:1;min-width:0;width:0;height:52mm;object-fit:cover;border-radius:3mm}
+.cover .foot{position:absolute!important;left:20mm;right:20mm;bottom:20mm;display:flex;justify-content:space-between;font-size:9pt;color:var(--muted);border-top:1px solid var(--line);padding-top:4mm}
+.cover>*{position:relative;z-index:1}
+.cover .blob{z-index:0;position:absolute;right:-40mm;top:60mm;width:120mm;height:120mm;border-radius:50%;background:var(--pink-l)}
+/* contents */
+.toc{columns:2;column-gap:9mm;margin-top:4mm}
+.toc a{display:flex;gap:3mm;text-decoration:none;color:var(--ink);padding:2.1mm 0;border-bottom:1px dotted #cfc8ba;break-inside:avoid;align-items:baseline}
+.toc .n{font:600 10pt "Josefin Sans";color:var(--pink-d);width:7mm}
+.toc .tt{flex:1;font-weight:700}
+.toc .tt small{display:block;font-weight:400;color:var(--muted);font-size:8.6pt}
+.toc .pg{font:600 10pt "Josefin Sans";color:var(--sage-dd)}
+.quick a{display:block;text-decoration:none;color:var(--ink);padding:1.4mm 0;border-bottom:1px dotted #d8d2c5;font-size:9.6pt}
+.quick a span{float:right;color:var(--sage-dd);font-weight:700}
+.quick{columns:2;column-gap:9mm}
+.quick a{break-inside:avoid}
+/* colours */
+.sw{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin:3mm 0 5mm}
+.sw div{border:1px solid var(--line);border-radius:3mm;overflow:hidden;break-inside:avoid;background:#fff}
+.sw i{display:block;height:19mm}
+.sw p{margin:0;padding:2mm 3mm 2.6mm;font-size:8.6pt;color:var(--muted);line-height:1.4}
+.sw p b{display:block;font-size:9.6pt}
+.sw p code{font-size:8.6pt}
+.fontrow{display:flex;gap:5mm;margin:3mm 0}
+.fontrow div{flex:1;border:1px solid var(--line);border-radius:3mm;padding:4mm;background:#fff}
+.back{break-before:page;text-align:center;padding-top:70mm}
+.back h1{font-size:30pt}
+.anchor{display:block;height:0}
+</style>
+</head>
+<body>
+
+<!-- ============ COVER ============ -->
+<section class="cover">
+  <div class="blob"></div>
+  <div class="brand">DANVILLE DESIGN STUDIO · CLIENT GUIDE</div>
+  <img class="logo" src="logo.png" alt="">
+  <h1>Your Website<br><i>Guide</i></h1>
+  <p class="sub">Everything you need to add recipes, upload photos, change the homepage and seasons, send your newsletter and look after amylouisecrisp.co.uk. Step by step, with pictures.</p>
+  <div class="photos"><img src="cover1.jpg" alt=""><img src="cover2.jpg" alt=""><img src="cover3.jpg" alt=""></div>
+  <div class="foot"><span>Amy Louise Crisp · Family recipes you’ll actually make</span><span>Prepared by Danville Design Studio · December 2026</span></div>
+</section>
+
+<!-- ============ CONTENTS ============ -->
+<section class="chapter" id="contents">
+  <p class="eyebrow">Inside this guide</p>
+  <h1>Contents</h1>
+  <p>Click any line to jump straight to it. In most PDF readers you can also open the <b>bookmarks</b> panel to jump around.</p>
+  <div class="toc">
+{{TOC}}
+  </div>
+  <div class="box pink"><span class="t">Good to know</span>
+  <p>You can’t break your website by following these steps. Anything you change can be changed back, and recipes or pages you delete go to the Bin first, where they stay for 30 days.</p></div>
+</section>
+
+<section class="chapter" id="howdoi">
+  <p class="eyebrow">Quick answers</p>
+  <h1>“How do I…?”</h1>
+  <p class="lead">Find the job you want to do and click it to go straight to the steps.</p>
+  <div class="quick">
+{{QUICK}}
+  </div>
+</section>
+
+<!-- ============ 1 LOGIN ============ -->
+<section class="chapter" id="c-login" data-title="Logging in and finding your way around" data-sub="Your dashboard and the three buttons that save">
+  <p class="eyebrow">Chapter 1</p>
+  <h1>Logging in and finding your way around</h1>
+  <p class="lead">Your website runs on WordPress. Everything you change happens in your <b>dashboard</b>: a private area only you can see.</p>
+
+  <h2 id="q-login">Logging in</h2>
+  <div class="cols"><div class="c1">
+  <ol class="steps">
+    <li>Go to <b>www.amylouisecrisp.co.uk/wp-admin</b>. Bookmark this page so it’s always one click away.</li>
+    <li>Type your username or email address, then your password.</li>
+    <li>Tick <span class="ui">Remember Me</span> if it’s your own computer or phone.</li>
+    <li>Click <span class="ui">Log In</span>. You’ll land on your dashboard.</li>
+  </ol>
+  <p><b>Forgotten your password?</b> Click <span class="ui">Lost your password?</span> under the box. WordPress emails you a link to set a new one.</p>
+  <div class="box"><span class="t">Keep it safe</span><p>Never send your password by email or message, not even to us. If someone needs to help, add them as their own user (see <a href="#q-users">Adding a helper</a>).</p></div>
+  </div><div class="c2"><figure><img src="img/a-login.jpg" alt=""><figcaption>The login screen</figcaption></figure></div></div>
+
+  <h2>Your dashboard</h2>
+  <p>The dark menu down the left-hand side gets you to everything. These are the parts you’ll use:</p>
+  <table>
+    <tr><th>Menu item</th><th>What it’s for</th></tr>
+    <tr><td>Website Guide</td><td>A shortcut page with a button for every common job, plus short reminders. A mini version of this booklet that’s always in your dashboard.</td></tr>
+    <tr><td>Recipes</td><td>Add and edit recipes. Underneath: <b>Tags</b>, <b>Collections</b> and <b>Festive Season &amp; Moods</b>.</td></tr>
+    <tr><td>Media</td><td>Every photo on your website (your photo library).</td></tr>
+    <tr><td>Pages</td><td>The About Me page and the Privacy &amp; Cookie Policy.</td></tr>
+    <tr><td>Messages</td><td>Messages people send from the “Say hello!” form.</td></tr>
+    <tr><td>Appearance → Customize</td><td>Homepage words, slideshow, video, newsletter wording, social links, logo, cookie banner and adverts.</td></tr>
+    <tr><td>Appearance → Menus</td><td>The links at the top and bottom of every page.</td></tr>
+    <tr><td>Settings → Newsletter</td><td>Connecting MailerLite.</td></tr>
+    <tr><td>Jetpack</td><td>Your visitor statistics and site verification for Google.</td></tr>
+  </table>
+  <figure><img src="img/a-dashboard.jpg" alt=""><figcaption>The dashboard home screen with the “Your website” shortcuts</figcaption></figure>
+  <figure><img src="img/a-guide.jpg" alt="" style="max-height:120mm;width:auto"><figcaption>Website Guide: one click to every common job</figcaption></figure>
+
+  <h2>The three buttons that save your work</h2>
+  <table>
+    <tr><th>Button</th><th>Where you’ll see it</th></tr>
+    <tr><td>Publish / Update</td><td>Recipes and pages (top right, blue). <b>Publish</b> puts something new live; <b>Update</b> saves changes to something already live.</td></tr>
+    <tr><td>Publish (Customiser)</td><td>Appearance → Customize (top left). Nothing you change in the Customiser is live until you click it.</td></tr>
+    <tr><td>Save changes / Save Menu</td><td>Settings pages, Festive Season &amp; Moods, Menus and Collections (<b>Update</b> on a collection).</td></tr>
+  </table>
+  <div class="box"><span class="t">Can’t see a change on the website?</span><p>Check you clicked the save button, then refresh the page on your website. On a phone, close the tab and open it again.</p></div>
+</section>
+
+<!-- ============ 2 PHOTOS ============ -->
+<section class="chapter" id="c-photos" data-title="Uploading and managing photos" data-sub="From your computer or phone; replacing, cropping, where every picture lives">
+  <p class="eyebrow">Chapter 2</p>
+  <h1>Uploading and managing photos</h1>
+  <p class="lead">Every photo on your website lives in one place: your <b>Media Library</b>. You can upload into it from a computer or straight from your phone, then use the photos anywhere on the site.</p>
+
+  <h2 id="q-photo-tips">Getting your photos ready</h2>
+  <table>
+    <tr><th>Check</th><th>What to do</th></tr>
+    <tr><td>Shape</td><td>Landscape (wider than tall) or square works best. Keep the food in the middle: the website crops edges for cards and phones.</td></tr>
+    <tr><td>Size</td><td>At least <b>1200 pixels wide</b>. Phone photos and Sian’s professional photos are perfect.</td></tr>
+    <tr><td>File type</td><td><b>JPG</b> (best for photos), PNG or WebP.</td></tr>
+    <tr><td>File size</td><td>The upload box shows the <b>Maximum upload file size</b>. If a photo is bigger, shrink it first at <b>squoosh.app</b> or <b>tinypng.com</b> (free: drag the photo in, download the smaller one). Under 1 MB keeps your site fast.</td></tr>
+    <tr><td>iPhone photos</td><td>If a photo won’t upload, it may be in Apple’s HEIC format. On the iPhone go to <b>Settings → Camera → Formats</b> and choose <b>Most Compatible</b>, or email/AirDrop the photo to your computer, which usually turns it into a JPG.</td></tr>
+    <tr><td>File name</td><td>Rename it before uploading so it describes the food, e.g. <code>creamy-chicken-pesto-pasta.jpg</code> instead of <code>IMG_4821.jpg</code>. It helps Google Images.</td></tr>
+  </table>
+
+  <h2 id="q-upload-computer">Uploading photos from your computer</h2>
+  <ol class="steps">
+    <li>In the left-hand menu, go to <span class="ui">Media → Add New Media File</span>.</li>
+    <li>Drag one or more photos from a folder on your computer into the dotted box, <b>or</b> click <span class="ui">Select Files</span>, pick the photos and click <span class="ui">Open</span>. Hold <kbd>Ctrl</kbd> (<kbd>⌘</kbd> on a Mac) to pick several at once.</li>
+    <li>Wait for each progress bar to finish. The photos are now in your Media Library.</li>
+    <li>Click <span class="ui">Edit</span> next to a photo to add its <b>Alternative Text</b> (see below).</li>
+  </ol>
+  <figure><img src="img/a-media-new.jpg" alt=""><figcaption>Media → Add New Media File: drag photos into the box or click Select Files</figcaption></figure>
+
+  <h2 id="q-upload-phone">Uploading photos straight from your phone</h2>
+  <ol class="steps">
+    <li>Open Safari or Chrome on your phone and go to <b>www.amylouisecrisp.co.uk/wp-admin</b>. Log in.</li>
+    <li>Tap the <b>☰</b> menu (top left), then <span class="ui">Media → Add New Media File</span>.</li>
+    <li>Tap <span class="ui">Select Files</span>, then <span class="ui">Photo Library</span> (iPhone) or <span class="ui">Photos/Gallery</span> (Android).</li>
+    <li>Tap the photos you want, then <span class="ui">Add</span> / <span class="ui">Done</span>. Keep the page open until they finish uploading.</li>
+  </ol>
+  <p>You can do the same thing inside a recipe on your phone: open the recipe, tap the ⚙ settings icon, open <span class="ui">Recipe photo</span> and tap <span class="ui">Choose recipe photo</span> → <span class="ui">Upload files</span>.</p>
+
+  <h2 id="q-alt">Adding a description (Alternative Text)</h2>
+  <p>Alternative Text is a short description of the photo. It’s read out to visually impaired visitors and helps Google understand your pictures.</p>
+  <ol class="steps">
+    <li>Go to <span class="ui">Media → Library</span> and click the photo.</li>
+    <li>In <span class="ui">Alternative Text</span>, describe what’s in it in a few words, e.g. <i>Bowl of slow cooker chilli topped with soured cream</i>.</li>
+    <li>It saves by itself. Close the window with the <b>×</b>.</li>
+  </ol>
+  <figure><img src="img/a-media-details.jpg" alt=""><figcaption>Click any photo in Media → Library to see its details and add Alternative Text</figcaption></figure>
+
+  <h2 id="q-crop">Cropping, rotating or straightening a photo</h2>
+  <ol class="steps">
+    <li>In <span class="ui">Media → Library</span>, click the photo, then <span class="ui">Edit Image</span> (under the photo).</li>
+    <li>Use the buttons along the top: <b>Crop</b> (drag a box over the photo first), <b>Rotate left/right</b>, <b>Flip</b>, or <b>Scale</b>.</li>
+    <li>Click <span class="ui">Save Edits</span>. Changed your mind later? Open it again and click <span class="ui">Restore image</span>.</li>
+  </ol>
+
+  <h2 id="q-replace-photo">Replacing a photo</h2>
+  <p>Photos are chosen where they’re used, so to replace one you go to that place and pick a different photo (the old one stays in your library unless you delete it). The table on the next page shows where every picture on your website is changed. The steps are always the same:</p>
+  <ol class="steps">
+    <li>Click the button next to the current photo: <span class="ui">Change image</span>, <span class="ui">Change photo</span>, <span class="ui">Replace</span>, or click the photo itself.</li>
+    <li>A window opens with two tabs: <span class="ui">Upload files</span> (a new photo from your computer or phone) and <span class="ui">Media Library</span> (one you’ve already uploaded).</li>
+    <li>Click the photo you want so it has a blue tick, check its Alternative Text on the right, then click the blue button at the bottom right (<span class="ui">Choose recipe photo</span>, <span class="ui">Choose image</span>, <span class="ui">Select</span>…).</li>
+    <li>Click the page’s save button: <span class="ui">Update</span>, <span class="ui">Publish</span> or <span class="ui">Save changes</span>.</li>
+  </ol>
+  <figure><img src="img/a-photo-modal-upload.jpg" alt=""><figcaption>The photo window: “Upload files” for a new photo, “Media Library” for one you’ve uploaded before</figcaption></figure>
+
+  <h2 id="q-where-photos">Where every picture on your website is changed</h2>
+  <table>
+    <tr><th>Picture</th><th>Where to change it</th></tr>
+    <tr><td>Recipe photo</td><td>Open the recipe → right-hand panel → <b>Recipe photo</b> (<a href="#q-recipe-photo">steps</a>). Also used on cards, the homepage, Google and as the video thumbnail.</td></tr>
+    <tr><td>Collection tiles (Easy Family Dinners, Baking…)</td><td>Recipes → Collections → click the collection → <b>Collection photo</b> → Change photo → <b>Update</b> (<a href="#q-collection-photo">steps</a>).</td></tr>
+    <tr><td>Homepage slideshow (top right)</td><td>Appearance → Customize → 🏠 Homepage → <b>Slideshow (top right)</b> → Slide 1–4: photo → Change image (<a href="#q-slideshow">steps</a>).</td></tr>
+    <tr><td>Homepage About Me photo</td><td>Appearance → Customize → 🏠 Homepage → <b>Top of the page &amp; About Me</b> → About Me photo.</td></tr>
+    <tr><td>Video thumbnail (Watch &amp; cook along)</td><td>Appearance → Customize → 🏠 Homepage → <b>Watch &amp; Cook Along video</b> → Thumbnail photo.</td></tr>
+    <tr><td>About Me page photos</td><td>Pages → About Me → click the photo → <b>Replace</b> in the little toolbar (<a href="#c-about">Chapter 10</a>).</td></tr>
+    <tr><td>Logo (top of every page)</td><td>Appearance → Customize → ✨ Logo, site name &amp; font → <b>Logo</b>.</td></tr>
+    <tr><td>Footer logo</td><td>Appearance → Customize → ✨ Logo, site name &amp; font → <b>Footer logo</b>.</td></tr>
+    <tr><td>Browser-tab icon</td><td>Appearance → Customize → ✨ Logo, site name &amp; font → <b>Site Icon</b> (square, at least 512 × 512 pixels).</td></tr>
+    <tr><td>Recipes with no photo yet</td><td>Show the “Photo coming soon” tile by themselves. Add a recipe photo and it disappears.</td></tr>
+  </table>
+
+  <h2 id="q-delete-photo">Deleting photos</h2>
+  <ol class="steps">
+    <li>Go to <span class="ui">Media → Library</span> and click the photo.</li>
+    <li>Check <b>Uploaded to</b> on the right: if it says a recipe name, that recipe may still be using it.</li>
+    <li>Click <span class="ui">Delete permanently</span> and confirm. Photos don’t go to the Bin, so only delete ones you’re sure you don’t need.</li>
+  </ol>
+
+  <h2 id="q-coming-soon">Your “Photo coming soon” graphics</h2>
+  <p>The <b>Coming Soon graphics</b> folder we sent with this guide holds the “Photo coming soon” design in four sizes, ready for social media or anywhere else:</p>
+  <table>
+    <tr><th>File</th><th>Best for</th></tr>
+    <tr><td>photo-coming-soon-landscape.png</td><td>1600 × 1067: website, Facebook, blog posts</td></tr>
+    <tr><td>photo-coming-soon-square.png</td><td>1080 × 1080: Instagram posts</td></tr>
+    <tr><td>photo-coming-soon-portrait.png</td><td>1080 × 1350: Instagram portrait posts</td></tr>
+    <tr><td>photo-coming-soon-story.png</td><td>1080 × 1920: Instagram/Facebook Stories, TikTok, Pinterest</td></tr>
+  </table>
+  <p>You don’t need to upload these as recipe photos: recipes without a photo show the tile automatically.</p>
+</section>
+
+<!-- ============ 3 ADD RECIPE ============ -->
+<section class="chapter" id="c-recipe" data-title="Adding a new recipe" data-sub="The recipe form, box by box">
+  <p class="eyebrow">Chapter 3</p>
+  <h1>Adding a new recipe</h1>
+  <p class="lead">Every recipe is filled in on one form. You type; the website does the layout: the recipe card, Cook Mode, the servings button, Google’s recipe details and the homepage “Latest recipes” are all made for you.</p>
+
+  <h2 id="q-add-recipe">Start a recipe</h2>
+  <ol class="steps">
+    <li>In the left-hand menu, go to <span class="ui">Recipes → Add New Recipe</span>.</li>
+    <li>Click where it says <b>Recipe name, e.g. Creamy Chicken Pesto Pasta</b> and type the recipe name.</li>
+    <li>Fill in the big writing area and the <b>Recipe details</b> boxes below it (explained over the next pages).</li>
+    <li>On the right, tick the <b>Collections</b>, add <b>Tags</b> and choose a <b>Recipe photo</b>.</li>
+    <li>Click <span class="ui">Publish</span> (top right), then <span class="ui">Publish</span> again to confirm.</li>
+  </ol>
+  <figure><img src="img/a-recipe-new.jpg" alt=""><figcaption>A new recipe. The headings in the writing area are ready for your notes.</figcaption></figure>
+
+  <h2>The big writing area</h2>
+  <p>Under the recipe name are headings ready for you: <b>Ingredient substitutions &amp; variations</b>, <b>Serving suggestions</b>, <b>Make ahead</b>, <b>Leftovers</b>, <b>Freezing</b> and <b>Frequently asked questions</b>. Click under a heading and type. These notes appear on the recipe page below the recipe card.</p>
+  <ul>
+    <li><b>Remove a heading you don’t need:</b> click it, click the <b>⋮</b> in the little toolbar above it, then <span class="ui">Delete</span>.</li>
+    <li><b>Add a new paragraph:</b> press <kbd>Enter</kbd> at the end of a line.</li>
+    <li><b>Add a heading, list or photo:</b> click the blue <b>+</b> (top left) and choose Heading, List or Image.</li>
+    <li><b>Bold or a link:</b> select the words, then use <b>B</b> or the 🔗 link button in the toolbar.</li>
+  </ul>
+
+  <h2>The “Recipe details” boxes</h2>
+  <p>Scroll down below the writing area to <b>Recipe details</b>. This is where the recipe card is made.</p>
+  <figure class="narrow"><img src="img/a-recipe-details.jpg" alt="" style="max-height:200mm;width:auto"><figcaption>The Recipe details form (an example recipe)</figcaption></figure>
+  <table>
+    <tr><th>Box</th><th>What to type</th></tr>
+    <tr><td>Introduction</td><td>A few friendly paragraphs shown under the recipe name, before the <b>Jump to recipe</b> button. Start each paragraph on a new line.</td></tr>
+    <tr><td>Short description</td><td>One or two tempting sentences. Shown on recipe cards, in search results and on Google.</td></tr>
+    <tr><td>Prep time / Cook time</td><td>Minutes as a single number, e.g. <code>10</code> and <code>360</code> (6 hours = 360). Used for “Quickest first” and for Google.</td></tr>
+    <tr><td>Serves / makes</td><td>The number. For bakes, type what it makes in the second box, e.g. <code>12</code> <code>bars</code>. Leave the second box empty for people.</td></tr>
+    <tr><td>Show times as words instead</td><td>Optional. Click to open it if you’d rather show wording like <code>11–15 mins</code> or <code>6–7 hrs LOW or 3–4 hrs HIGH</code>. Your words are shown instead of the numbers.</td></tr>
+    <tr><td>Ingredients</td><td>One per line, <b>starting with the amount</b>: <code>300g dried pasta</code>, <code>1 white onion, chopped</code>. To make groups, add a heading line ending in a colon, e.g. <code>For the topping:</code>. Amounts change automatically when visitors change the servings.</td></tr>
+    <tr><td>Method</td><td>One step per line, in order. No need to number them. Each line becomes one Cook Mode screen. Add a timer with the time in square brackets at the end: <code>[10 min]</code>, <code>[6 hr]</code>.</td></tr>
+    <tr><td>Recipe tips</td><td>Optional. One tip per line, written <code>Heading: your tip</code>. Shown in the Tips tab of the recipe card.</td></tr>
+    <tr><td>YouTube video link</td><td>Optional. On YouTube press <b>Share → Copy</b> and paste here. A Video tab and Watch the video button appear.</td></tr>
+    <tr><td>Video title</td><td>Optional. Leave empty to use the recipe name.</td></tr>
+    <tr><td>Recipe at a glance</td><td>Optional: main ingredient, meal type, cooking method, cuisine, difficulty, equipment, dietary notes. Shown in a box below the recipe and used by Google. Leave any empty to hide it.</td></tr>
+    <tr><td>Extra search words</td><td>Optional words people might search for that aren’t in the recipe, e.g. <code>kids, freezer friendly, budget</code>.</td></tr>
+    <tr><td>Show a “New” badge</td><td>Tick to show a pink <b>New</b> label on the recipe card. Untick it after a few weeks.</td></tr>
+  </table>
+
+  <h2 id="q-collections-tags">The right-hand panel: collections, tags and photo</h2>
+  <div class="cols"><div class="c1">
+  <p>If the panel is hidden, click the <b>square icon</b> next to Update/Publish (top right). Make sure the <span class="ui">Recipe</span> tab is selected.</p>
+  <ul>
+    <li><b>Collections:</b> tick one or more, e.g. <i>Easy Family Dinners</i> and <i>30 Minute Meals</i>. The first one ticked is the label on recipe cards. Tick <b>Festive Favourites</b> to put the recipe on the seasonal card.</li>
+    <li><b>Tags:</b> handy filters such as Freezer-friendly or Vegetarian. Click one under <b>Most used</b>, or type a new one and press <kbd>Enter</kbd>. They become filter buttons on the Recipes page.</li>
+    <li><b>Recipe photo:</b> see <a href="#q-recipe-photo">Chapter 5</a>.</li>
+    <li><b>Quick help:</b> a reminder of these steps.</li>
+  </ul>
+  <h3>Publish, or save for later</h3>
+  <ol class="steps">
+    <li>Click the <b>Preview</b> (laptop) icon at the top to check how it looks. Try <b>Start Cook Mode</b> too.</li>
+    <li>Click <span class="ui">Publish</span>, then <span class="ui">Publish</span> again.</li>
+  </ol>
+  <p>Not ready? Click <span class="ui">Save draft</span> instead. Drafts aren’t shown on the website.</p>
+  <p><b>Want it to go live later?</b> Next to <b>Publish</b> in the Summary, click <b>Immediately</b>, choose a date and time, then click <span class="ui">Schedule</span>.</p>
+  </div><div class="c2"><figure><img src="img/a-recipe-sidebar.jpg" alt=""><figcaption>Collections and Recipe photo in the right-hand panel</figcaption></figure></div></div>
+  <p>Your newest recipe appears automatically in <b>Latest Recipes</b> on the homepage, on the Recipes page, in its collections and in Google’s sitemap.</p>
+</section>
+
+<!-- ============ 4 COOK MODE ============ -->
+<section class="chapter" id="c-cook" data-title="Cook Mode and timers" data-sub="Made for you from the Method box">
+  <p class="eyebrow">Chapter 4</p>
+  <h1>Cook Mode and timers</h1>
+  <p class="lead">You don’t need to set Cook Mode up. It’s made automatically from the Method box, and the pink <b>Start Cook Mode</b> button appears on every recipe that has a method.</p>
+  <div class="cols"><div class="c1">
+  <table>
+    <tr><th>In the Method box you type…</th><th>Cook Mode shows…</th></tr>
+    <tr><td>One step per line</td><td>One big, easy-to-read screen per step, with Next step and Back (visitors can swipe on a phone).</td></tr>
+    <tr><td>A time in square brackets at the end, e.g. <code>[10 min]</code> <code>[1.5 hr]</code></td><td>A timer ready on that step. It beeps and vibrates when time’s up.</td></tr>
+    <tr><td>Ingredients mentioned in the step</td><td>A “You’ll need” list on that step, with amounts matching the servings chosen.</td></tr>
+  </table>
+  <h2 id="q-timer">Adding a timer to a step</h2>
+  <ol class="steps">
+    <li>Open the recipe and scroll to <b>Method</b>.</li>
+    <li>At the very end of the step, type the time in square brackets: <code>Simmer until thickened. [20 min]</code></li>
+    <li>Click <span class="ui">Update</span>.</li>
+  </ol>
+  <p>Works with <code>min</code>, <code>mins</code>, <code>hr</code>, <code>hrs</code>, and halves like <code>[1.5 hr]</code>.</p>
+  </div><div class="c2"><figure><img src="img/f-m-cookmode.jpg" alt="" style="max-height:120mm;width:auto"><figcaption>Cook Mode on a phone</figcaption></figure></div></div>
+  <h2>Check it before publishing</h2>
+  <p>Below the recipe form is a box called <b>How your recipe will look in Cook Mode</b>. It lists your ingredients and steps and counts them, so you can spot a mistake (for example an ingredient without an amount) before you publish.</p>
+  <figure><img src="img/a-recipe-preview.jpg" alt=""><figcaption>The Cook Mode check box under the recipe form</figcaption></figure>
+  <div class="box"><span class="t">Tip</span><p>If a step looks too long on a phone, split it over two lines in the Method box: it becomes two shorter screens.</p></div>
+</section>
+
+<!-- ============ 5 RECIPE PHOTOS & VIDEOS ============ -->
+<section class="chapter" id="c-recipephotos" data-title="Recipe photos and videos" data-sub="Adding and changing a recipe’s photo; YouTube videos">
+  <p class="eyebrow">Chapter 5</p>
+  <h1>Recipe photos and videos</h1>
+  <h2 id="q-recipe-photo">Adding or changing a recipe photo</h2>
+  <div class="cols"><div class="c1">
+  <ol class="steps">
+    <li>Open the recipe (<span class="ui">Recipes → All Recipes</span> → click its name).</li>
+    <li>In the right-hand panel, open <span class="ui">Recipe photo</span>.</li>
+    <li>No photo yet: click <span class="ui">Choose recipe photo</span>. Changing one: click the current photo, or <span class="ui">Replace</span>.</li>
+    <li>Click the <span class="ui">Upload files</span> tab and choose a photo from your computer or phone, <b>or</b> click <span class="ui">Media Library</span> and pick one already uploaded.</li>
+    <li>On the right, type a short <b>Alternative Text</b>, e.g. <i>Chicken &amp; bacon pasta in a cast-iron dish</i>.</li>
+    <li>Click <span class="ui">Choose recipe photo</span> (bottom right), then <span class="ui">Update</span> (top right).</li>
+  </ol>
+  <p><b>Remove a photo:</b> click <span class="ui">Remove recipe photo</span>, then Update. The recipe shows the “Photo coming soon” tile.</p>
+  </div><div class="c2"><figure><img src="img/a-recipe-sidebar.jpg" alt="" style="max-height:110mm;width:auto"><figcaption>Recipe photo in the right-hand panel</figcaption></figure></div></div>
+  <div class="box"><span class="t">One photo does it all</span><p>The website crops and sizes your recipe photo for the recipe page, cards, the homepage, Pinterest/Facebook shares, Google and the video thumbnail. You only add it once.</p></div>
+  <h3>Adding extra photos inside a recipe</h3>
+  <p>Want step-by-step photos? In the big writing area click the blue <b>+</b> → <b>Image</b> (one photo) or <b>Gallery</b> (several), then <b>Upload</b> or <b>Media Library</b>. They appear in your notes under the recipe card.</p>
+
+  <h2 id="q-video">Adding a YouTube video to a recipe</h2>
+  <ol class="steps">
+    <li>On YouTube, open your video, press <span class="ui">Share</span> → <span class="ui">Copy</span>.</li>
+    <li>Open the recipe and paste the link into <b>YouTube video link</b> in Recipe details.</li>
+    <li>Click <span class="ui">Update</span>. A <b>Watch the video</b> button and a <b>Video</b> tab appear on the recipe.</li>
+  </ol>
+  <p>Videos only load when a visitor presses play and has allowed video cookies, which keeps your site fast and within the cookie rules. To remove a video, empty the box and click Update.</p>
+  <figure><img src="img/f-d-recipe-top.jpg" alt=""><figcaption>The top of a recipe page: introduction, Jump to recipe, Watch the video, Save and tags</figcaption></figure>
+</section>
+
+<!-- ============ 6 EDIT / REMOVE ============ -->
+<section class="chapter" id="c-edit" data-title="Editing, hiding or deleting a recipe" data-sub="Changes, drafts, the Bin and going back to an earlier version">
+  <p class="eyebrow">Chapter 6</p>
+  <h1>Editing, hiding or deleting a recipe</h1>
+  <h2 id="q-edit-recipe">Editing a recipe</h2>
+  <ol class="steps">
+    <li>Go to <span class="ui">Recipes → All Recipes</span>. Use <b>Search Recipes</b> (top right) to find one quickly.</li>
+    <li>Click the recipe name.</li>
+    <li>Make your changes anywhere on the form, then click <span class="ui">Update</span>. The website changes straight away.</li>
+  </ol>
+  <figure><img src="img/a-recipes.jpg" alt=""><figcaption>Recipes → All Recipes: photos, times, tags and collections at a glance</figcaption></figure>
+  <h3 id="q-quick-edit">Changing collections or tags on lots of recipes quickly</h3>
+  <ol class="steps">
+    <li>In <span class="ui">Recipes → All Recipes</span>, hover over a recipe and click <span class="ui">Quick Edit</span>.</li>
+    <li>Tick or untick <b>Collections</b>, or change the <b>Recipe Tags</b>.</li>
+    <li>Click <span class="ui">Update</span>. Repeat for the next recipe, no need to open each one.</li>
+  </ol>
+  <table>
+    <tr><th>I want to…</th><th>How</th></tr>
+    <tr><td>Hide a recipe for a while</td><td>Open it, and in the right-hand panel click <span class="ui">Switch to draft</span>. Publish it again whenever you like.</td></tr>
+    <tr><td>Delete a recipe</td><td>Hover over it in the list and click <span class="ui">Trash</span>. It stays in the Bin for 30 days.</td></tr>
+    <tr><td>Get a deleted recipe back</td><td>Click <b>Trash</b> at the top of the recipe list, hover over the recipe and click <span class="ui">Restore</span>.</td></tr>
+    <tr><td>Undo changes (go back to an earlier version)</td><td>Open the recipe, find <b>Revisions</b> in the right-hand panel, drag the slider to an earlier version and click <span class="ui">Restore This Revision</span>.</td></tr>
+    <tr><td>Change a recipe’s web address</td><td>Best avoided once it’s been shared, as old links stop working. If you must: right-hand panel → <b>URL</b>.</td></tr>
+  </table>
+</section>
+
+<!-- ============ 7 COLLECTIONS ============ -->
+<section class="chapter" id="c-collections" data-title="Collections" data-sub="Recipe groups, their photos and where they appear">
+  <p class="eyebrow">Chapter 7</p>
+  <h1>Collections</h1>
+  <p class="lead">Collections are your recipe groups: Easy Family Dinners, Slow Cooker Stash, Lunchbox Line-Up, Baking, Fakeaways and so on. Each has a photo, a short description and a place on the website.</p>
+  <figure><img src="img/a-collections.jpg" alt=""><figcaption>Recipes → Collections</figcaption></figure>
+  <table>
+    <tr><th>Setting</th><th>What it does</th></tr>
+    <tr><td>Name</td><td>Shown on tiles, cards and the Recipes page.</td></tr>
+    <tr><td>Slug</td><td>The collection’s web address. <b>Don’t change it</b> once set: menu links use it.</td></tr>
+    <tr><td>Description</td><td>The short line shown on the tile and the Recipes page.</td></tr>
+    <tr><td>Collection photo</td><td>The tile photo.</td></tr>
+    <tr><td>Where it appears</td><td><b>Main</b>: a “Find Something Delicious” tile · <b>Extra</b>: a “Something a little different” card · <b>Seasonal</b>: the Festive Favourites card · <b>Filter only</b>: just a filter button on the Recipes page.</td></tr>
+    <tr><td>Position</td><td>The order collections appear in. Lower numbers come first (1, 2, 3…).</td></tr>
+  </table>
+  <h2 id="q-add-collection">Adding a new collection</h2>
+  <ol class="steps">
+    <li>Go to <span class="ui">Recipes → Collections</span>.</li>
+    <li>On the left under <b>Add New Collection</b>, type the <b>Name</b> (e.g. <i>Air Fryer Favourites</i>) and a <b>Description</b>.</li>
+    <li>Click <span class="ui">Choose photo</span> and pick a photo.</li>
+    <li>Choose <b>Where it appears</b> and a <b>Position</b> number.</li>
+    <li>Click <span class="ui">Add New Collection</span>.</li>
+    <li>Tick the new collection on each recipe that belongs in it (<a href="#q-quick-edit">Quick Edit</a> is fastest).</li>
+  </ol>
+  <p>A collection with no recipes yet shows “Recipes coming soon”.</p>
+  <h2 id="q-collection-photo">Changing a collection’s name, photo, place or order</h2>
+  <div class="cols"><div class="c1">
+  <ol class="steps">
+    <li>Go to <span class="ui">Recipes → Collections</span> and click the collection’s name.</li>
+    <li>Change the <b>Name</b> or <b>Description</b>.</li>
+    <li>For the photo, click <span class="ui">Change photo</span>, choose or upload one and click the blue button.</li>
+    <li>Change <b>Where it appears</b> or <b>Position</b> if you like.</li>
+    <li>Click <span class="ui">Update</span>.</li>
+  </ol>
+  <p><b>Delete a collection:</b> hover over it in the list and click <span class="ui">Delete</span>. The recipes stay; they’re just no longer grouped. If it was in a menu, remove that link too.</p>
+  </div><div class="c2"><figure><img src="img/a-collection-edit.jpg" alt="" style="max-height:120mm;width:auto"><figcaption>Editing a collection</figcaption></figure></div></div>
+</section>
+
+<!-- ============ 8 SEASON ============ -->
+<section class="chapter" id="c-season" data-title="The seasonal card and mood buttons" data-sub="Christmas → Easter, changing the emoji, hiding the card">
+  <p class="eyebrow">Chapter 8</p>
+  <h1>The seasonal card and mood buttons</h1>
+  <p class="lead">The pink seasonal card on your homepage (“Christmas is coming!”) and the <b>What are you in the mood for?</b> buttons are both changed in <span class="ui">Recipes → Festive Season &amp; Moods</span>.</p>
+  <div class="cols"><div class="c1">
+  <p>The seasonal card shows:</p>
+  <ul>
+    <li>a badge, <b>In season · Christmas</b> (the <b>Season name</b>)</li>
+    <li>a picture: the emoji (the <b>Picture</b> box)</li>
+    <li>the <b>Heading</b> and <b>Short description</b></li>
+    <li>a <b>Browse Christmas recipes →</b> link, which shows every recipe ticked in the <b>Festive Favourites</b> collection.</li>
+  </ul>
+  </div><div class="c2"><figure><img src="img/f-d-festive.jpg" alt=""><figcaption>The seasonal card on the homepage</figcaption></figure></div></div>
+
+  <h2 id="q-easter">Changing the season, e.g. from Christmas to Easter</h2>
+  <p><b>Part 1: the card’s words and picture</b></p>
+  <ol class="steps">
+    <li>In the left-hand menu, go to <span class="ui">Recipes → Festive Season &amp; Moods</span>.</li>
+    <li>Under <b>Quick start</b>, click the <span class="ui">🐣 Easter</span> button. The boxes fill in by themselves: Season name <b>Easter</b>, Heading <b>Hoppy Easter!</b>, a short description and the 🐣 picture.</li>
+    <li>Change any of the words if you like: click in the box and type.</li>
+    <li>Click the blue <span class="ui">Save changes</span> button at the bottom. You’ll see <b>Saved! Your website has been updated.</b></li>
+  </ol>
+  <figure><img src="img/a-season-easter.jpg" alt="" style="max-height:150mm;width:auto"><figcaption>After clicking 🐣 Easter. Nothing changes on the website until you click Save changes.</figcaption></figure>
+  <p><b>Part 2: swap the recipes on the card</b></p>
+  <ol class="steps">
+    <li>Go to <span class="ui">Recipes → All Recipes</span>. The <b>Collections</b> column shows which recipes are in <i>Festive Favourites</i>.</li>
+    <li>For each Christmas recipe: hover → <span class="ui">Quick Edit</span> → <b>untick Festive Favourites</b> → <span class="ui">Update</span>. (The recipe stays on your website in its other collections.)</li>
+    <li>For each Easter recipe: hover → <span class="ui">Quick Edit</span> → <b>tick Festive Favourites</b> → <span class="ui">Update</span>.</li>
+    <li>Open your homepage and check the card now says <b>In season · Easter</b> and <b>Browse Easter recipes →</b> shows your Easter recipes.</li>
+  </ol>
+  <div class="box"><span class="t">Optional extras</span>
+  <ul>
+    <li><b>The mood button:</b> the last mood button says <i>Something festive</i>. Change its words (e.g. <code>Easter treats = Festive Favourites</code>), see <a href="#q-moods">mood buttons</a>.</li>
+    <li><b>The menu link:</b> the top menu says <i>Festive Favourites</i>. Rename it (e.g. <i>Easter Treats</i>) in <span class="ui">Appearance → Menus</span>: click the arrow on the item, change <b>Navigation Label</b>, <span class="ui">Save Menu</span>. Leave the URL as it is.</li>
+    <li><b>A collection photo:</b> if you ever add a photo to the Festive Favourites collection, swap it for an Easter one too.</li>
+  </ul></div>
+  <p>Every other season works exactly the same way: <b>💕 Valentine’s Day, 🐣 Easter, ☀️ Summer, 🎒 Back to School, 🎃 Halloween, 🎆 Bonfire Night</b> and back to <b>🎄 Christmas</b>. You don’t have to use a preset: type your own Season name, Heading and description for anything (e.g. <i>Pancake Day</i> 🥞).</p>
+
+  <h2 id="q-emoji">Changing the emoji picture (e.g. 🎄 Christmas tree to 🥚 Easter egg)</h2>
+  <ol class="steps">
+    <li>Go to <span class="ui">Recipes → Festive Season &amp; Moods</span>.</li>
+    <li>Click inside the small <b>Picture</b> box and delete the emoji that’s there (press <kbd>Backspace</kbd> until it’s empty).</li>
+    <li>Add the new emoji (see the table below for how to type one).</li>
+    <li>Click <span class="ui">Save changes</span>.</li>
+  </ol>
+  <table>
+    <tr><th>On a…</th><th>How to type an emoji</th></tr>
+    <tr><td>Windows computer</td><td>Click in the box and press <kbd>Windows key</kbd> + <kbd>.</kbd> (full stop). Type a word like <i>egg</i> to search, then click the emoji.</td></tr>
+    <tr><td>Mac</td><td>Click in the box and press <kbd>Control</kbd> + <kbd>⌘ Command</kbd> + <kbd>Space</kbd>. Type <i>egg</i> to search, then click it.</td></tr>
+    <tr><td>iPhone / Android</td><td>Tap the box, then tap the 😀 (or 🌐) key on your keyboard and choose an emoji.</td></tr>
+    <tr><td>Any device</td><td>Go to <b>emojipedia.org</b>, search (e.g. “easter egg”), click <b>Copy</b>, then paste into the box with <kbd>Ctrl</kbd>+<kbd>V</kbd> (<kbd>⌘</kbd>+<kbd>V</kbd> on a Mac).</td></tr>
+  </table>
+  <p>Ideas: Easter 🐣 🥚 🐰 🍫 · Valentine’s 💕 ❤️ 🌹 · Summer ☀️ 🍓 🍉 · Halloween 🎃 👻 · Bonfire Night 🎆 🔥 · Christmas 🎄 🎅 ❄️ · Pancake Day 🥞 · Mother’s Day 💐. Use just one emoji.</p>
+
+  <h2 id="q-hide-season">Hiding the seasonal card completely</h2>
+  <p>Between seasons you might want no seasonal card at all. Three quick changes:</p>
+  <ol class="steps">
+    <li>Go to <span class="ui">Recipes → Collections</span>, click <b>Festive Favourites</b>, set <b>Where it appears</b> to <b>Filter only</b> and click <span class="ui">Update</span>. The card disappears from the homepage.</li>
+    <li>Go to <span class="ui">Recipes → Festive Season &amp; Moods</span>, delete the line <code>Something festive = Festive Favourites</code> from the mood buttons box, and click <span class="ui">Save changes</span>.</li>
+    <li>Go to <span class="ui">Appearance → Menus</span>, click the arrow on <b>Festive Favourites</b>, click <span class="ui">Remove</span>, then <span class="ui">Save Menu</span>.</li>
+  </ol>
+  <p>Festive Favourites then stays only as a small filter button on the Recipes page. Untick it from its recipes as well if you don’t want that either.</p>
+  <h3 id="q-show-season">Bringing it back</h3>
+  <ol class="steps">
+    <li><span class="ui">Recipes → Collections</span> → Festive Favourites → <b>Where it appears: Seasonal</b> → <span class="ui">Update</span>.</li>
+    <li><span class="ui">Recipes → Festive Season &amp; Moods</span>: click a season, check the words, add a mood line back (e.g. <code>Something festive = Festive Favourites</code>) → <span class="ui">Save changes</span>.</li>
+    <li><span class="ui">Appearance → Menus</span>: on the left open <b>Custom Links</b>, URL <code>https://www.amylouisecrisp.co.uk/recipes/#festive-favourites</code>, Link Text <i>Festive Favourites</i> → <span class="ui">Add to Menu</span> → drag it into place → <span class="ui">Save Menu</span>.</li>
+    <li>Tick Festive Favourites on the recipes for the new season.</li>
+  </ol>
+
+  <h2 id="q-moods">The “What are you in the mood for?” buttons</h2>
+  <p>These buttons sit in the green band near the top of the homepage. Clicking one suggests recipes from the collection(s) you choose.</p>
+  <figure><img src="img/f-d-hero.jpg" alt=""><figcaption>The mood buttons in the green band under the top of the homepage</figcaption></figure>
+  <ol class="steps">
+    <li>Go to <span class="ui">Recipes → Festive Season &amp; Moods</span> and scroll to <b>😋 “What are you in the mood for?”</b>.</li>
+    <li>Each line is one button: <b>button words</b>, an <b>=</b> sign, then the <b>collection name(s)</b>, separated by commas.<br><code>Comfort food = Easy Family Dinners, Slow Cooker Stash</code></li>
+    <li><b>Add a button:</b> press <kbd>Enter</kbd> at the end of the last line and type a new one. <b>Remove a button:</b> delete its whole line. <b>Reorder:</b> cut a line and paste it higher or lower.</li>
+    <li>Collection names must match exactly: they’re listed under the box (<b>Your collections: …</b>).</li>
+    <li>Click <span class="ui">Save changes</span>.</li>
+  </ol>
+  <p>The question itself (“What are you in the mood for?”) is changed in <span class="ui">Appearance → Customize → 🏠 Homepage → Top of the page &amp; About Me → “Mood picker” question</span>.</p>
+  <figure><img src="img/a-season.jpg" alt="" style="max-height:140mm;width:auto"><figcaption>Recipes → Festive Season &amp; Moods</figcaption></figure>
+</section>
+
+<!-- ============ 9 HOMEPAGE ============ -->
+<section class="chapter" id="c-home" data-title="Editing the homepage" data-sub="Words, featured recipe, slideshow, video, About box, intro">
+  <p class="eyebrow">Chapter 9</p>
+  <h1>Editing the homepage</h1>
+  <p class="lead">All the homepage words, photos and the video are changed in the <b>Customiser</b>, which shows a live preview as you type. Nothing changes for visitors until you click <b>Publish</b>.</p>
+  <h2 id="q-customiser">Using the Customiser</h2>
+  <div class="cols"><div class="c1">
+  <ol class="steps">
+    <li>Go to <span class="ui">Appearance → Customize</span> (or click <b>Customize</b> in the black bar at the top of your website while logged in).</li>
+    <li>Click <span class="ui">🏠 Homepage</span>. It has three sections: <b>Top of the page &amp; About Me</b>, <b>Slideshow (top right)</b> and <b>Watch &amp; Cook Along video</b>.</li>
+    <li>Click a section, make your changes and watch the preview on the right.</li>
+    <li>Click <span class="ui">Publish</span> (top left) to make them live.</li>
+    <li>Click the <b>&lt;</b> arrow to go back, or the <b>×</b> (top left) to close.</li>
+  </ol>
+  <p>Check the phone view with the small phone icon at the bottom of the panel.</p>
+  </div><div class="c2"><figure><img src="img/a-cz-home-panel.jpg" alt="" style="max-height:95mm;width:auto"><figcaption>Appearance → Customize → 🏠 Homepage</figcaption></figure></div></div>
+  <figure><img src="img/f-d-home-full.jpg" alt="" style="max-height:150mm;width:auto"><figcaption>Your homepage from top to bottom</figcaption></figure>
+
+  <h2 id="q-home-words">Changing the homepage words</h2>
+  <div class="cols"><div class="c1">
+  <p>In <b>Top of the page &amp; About Me</b> you can change, from top to bottom:</p>
+  <ul>
+    <li><b>Small heading</b> and <b>Big heading</b> (“Family recipes you’ll actually make”)</li>
+    <li><b>First</b> and <b>Second paragraph</b></li>
+    <li>The wording of the <b>green</b> and <b>outline buttons</b></li>
+    <li>The <b>“Mood picker” question</b></li>
+    <li><b>Categories</b> and <b>Extra collections</b> headings</li>
+    <li><b>Featured recipe card</b> (see below)</li>
+    <li><b>Latest recipes</b> headings</li>
+    <li>The <b>About Me box</b>: photo, small heading, heading, text, sign-off and button wording</li>
+    <li>The <b>intro</b> on/off tick box</li>
+  </ul>
+  <div class="box pink"><span class="t">Highlighting a word</span><p>In the Big heading, put a word between stars to make it pink and italic: <code>Family recipes you’ll *actually* make</code></p></div>
+  </div><div class="c2"><figure><img src="img/a-cz-hero-panel.jpg" alt="" style="max-height:150mm;width:auto"><figcaption>Top of the page &amp; About Me</figcaption></figure></div></div>
+
+  <h2 id="q-featured">Choosing the featured recipe card</h2>
+  <div class="cols"><div class="c1">
+  <p>The big recipe card near the top of the homepage (with ingredients, method and Start Cook Mode) shows one recipe of your choice.</p>
+  <ol class="steps">
+    <li><span class="ui">Appearance → Customize → 🏠 Homepage → Top of the page &amp; About Me</span>.</li>
+    <li>Scroll to <b>Featured recipe card</b> and choose a recipe from the drop-down list.</li>
+    <li>Choose <b>— Your newest recipe with a photo —</b> if you’d like it to change automatically every time you publish.</li>
+    <li>Click <span class="ui">Publish</span>.</li>
+  </ol>
+  <h3 id="q-latest">The “Latest Recipes” section</h3>
+  <p>This fills itself with your newest published recipes; visitors can filter it by collection. Change its headings in the same section (<b>Latest recipes: small heading / heading</b>). To move a recipe up, publish it more recently, or change its <b>Publish</b> date in the recipe’s right-hand panel.</p>
+  <h3>The collection tiles</h3>
+  <p>The “Find Something Delicious” tiles and “Something a little different” cards come from your collections. Change which ones appear and their order in <a href="#c-collections">Collections</a>.</p>
+  </div><div class="c2"><figure><img src="img/a-cz-hero-featured-panel.jpg" alt="" style="max-height:140mm;width:auto"><figcaption>Featured recipe card, Latest recipes and About Me photo</figcaption></figure></div></div>
+
+  <h2 id="q-slideshow">Changing the slideshow photos</h2>
+  <div class="cols"><div class="c1">
+  <ol class="steps">
+    <li><span class="ui">Appearance → Customize → 🏠 Homepage → Slideshow (top right)</span>.</li>
+    <li>Under <b>Slide 1: photo</b>, click <span class="ui">Change image</span>, then upload or choose a photo. Landscape photos look best.</li>
+    <li>Fill in the little label: <b>label title</b> (e.g. <i>Fakeaways</i>), <b>label line</b> (e.g. <i>Your takeaway favourites, made at home</i>) and <b>link</b> (copy the web address of any page, recipe or collection from your browser’s address bar).</li>
+    <li>Repeat for Slides 2–4.</li>
+    <li>Change <b>Seconds per slide</b> to make it faster or slower (2–15).</li>
+    <li>Click <span class="ui">Publish</span>.</li>
+  </ol>
+  <div class="box"><span class="t">Automatic first slide</span><p>Leave Slide 1’s label empty and it shows your newest recipe automatically.</p></div>
+  </div><div class="c2"><figure><img src="img/a-cz-slides-panel.jpg" alt="" style="max-height:140mm;width:auto"><figcaption>Slideshow (top right)</figcaption></figure></div></div>
+
+  <h2 id="q-home-video">The “Watch &amp; Cook Along” video section</h2>
+  <p>This is the green section on your homepage with one of your YouTube videos, a short write-up, quick facts and a <b>Get the Recipe</b> button. Everything in it is changed in one place: <span class="ui">Appearance → Customize → 🏠 Homepage → Watch &amp; Cook Along video</span>.</p>
+  <figure><img src="img/f-d-video.jpg" alt=""><figcaption>The Watch &amp; Cook Along section on the homepage</figcaption></figure>
+  <div class="cols"><div class="c1">
+  <h3 id="q-video-change">Putting a new video in the section</h3>
+  <ol class="steps">
+    <li>On YouTube, open the video you want, press <span class="ui">Share</span>, then <span class="ui">Copy</span>.</li>
+    <li>In WordPress, go to <span class="ui">Appearance → Customize</span>.</li>
+    <li>Click <span class="ui">🏠 Homepage</span>, then <span class="ui">Watch &amp; Cook Along video</span>.</li>
+    <li>Make sure <b>Show this section</b> is ticked.</li>
+    <li>Click in the <b>YouTube link</b> box, delete the old link and paste the new one (<kbd>Ctrl</kbd>+<kbd>V</kbd>, or <kbd>⌘</kbd>+<kbd>V</kbd> on a Mac).</li>
+    <li>Type the video’s name in <b>Video title</b>. It’s read out by screen readers.</li>
+    <li>Click <span class="ui">Publish</span> (top left).</li>
+  </ol>
+  </div><div class="c2"><figure><img src="img/a-cz-video-panel.jpg" alt="" style="max-height:125mm;width:auto"><figcaption>Watch &amp; Cook Along video in the Customiser</figcaption></figure></div></div>
+  <h3 id="q-video-thumb">Changing the thumbnail photo</h3>
+  <p>The thumbnail is the picture visitors see before they press play.</p>
+  <ol class="steps">
+    <li>In the same section, under <b>Thumbnail photo</b>, click <span class="ui">Change image</span>.</li>
+    <li>Click <span class="ui">Upload files</span> to add a new photo, or <span class="ui">Media Library</span> to pick one already uploaded. A landscape photo of the finished dish, or of you cooking it, works best.</li>
+    <li>Click the photo so it has a blue tick, then click <span class="ui">Choose image</span> (bottom right).</li>
+    <li>Click <span class="ui">Publish</span>.</li>
+  </ol>
+  <h3 id="q-video-words">Changing the words beside the video</h3>
+  <ol class="steps">
+    <li><b>Small heading:</b> the pink capitals above the heading, e.g. <i>Watch &amp; cook along</i>.</li>
+    <li><b>Heading:</b> the big title, e.g. <i>Can I make Creamy Chicken Pesto Pasta in 30 minutes?</i></li>
+    <li><b>Text:</b> a short paragraph about the video.</li>
+    <li><b>Quick facts:</b> the three little facts with numbers. Write one per line as <b>number | words</b>, using the <code>|</code> key (<kbd>Shift</kbd> + <kbd>\</kbd> on most UK keyboards):<br><code>20 | Minutes from start to finish</code><br><code>4 | Hungry people fed</code><br><code>1 | Pan, just a frying pan and a saucepan</code></li>
+    <li>Watch the preview on the right as you type, then click <span class="ui">Publish</span>.</li>
+  </ol>
+  <h3 id="q-video-button">Choosing where the “Get the Recipe” button goes</h3>
+  <ol class="steps">
+    <li>In the same section, scroll to <b>“Get the Recipe” button goes to</b>.</li>
+    <li>Choose the recipe the video is for from the drop-down list.</li>
+    <li>Click <span class="ui">Publish</span>. The <b>Visit my YouTube channel</b> button next to it uses the YouTube address in <span class="ui">📱 Social media links</span>.</li>
+  </ol>
+  <h3 id="q-video-hide">Hiding or showing the whole section</h3>
+  <ol class="steps">
+    <li>In the same section, untick <b>Show this section</b> to hide it, or tick it to bring it back.</li>
+    <li>Click <span class="ui">Publish</span>. Your video, words and photo are kept, ready for when you turn it back on.</li>
+  </ol>
+  <div class="box"><span class="t">Good to know</span><p>Like recipe videos, this video only loads when a visitor presses play and has allowed video cookies. That keeps the homepage fast and follows the cookie rules. To put a video on a <b>recipe page</b> instead, see <a href="#q-video">Adding a YouTube video to a recipe</a>.</p></div>
+
+  <h2 id="q-intro">Turning the “Welcome to Amy’s Kitchen” intro on or off</h2>
+  <p>The intro (the click-to-enter welcome screen) is currently <b>off</b>. To change it:</p>
+  <ol class="steps">
+    <li><span class="ui">Appearance → Customize → 🏠 Homepage → Top of the page &amp; About Me</span>.</li>
+    <li>Scroll to the bottom and tick or untick <b>Show the “Welcome to Amy’s Kitchen” entrance</b>.</li>
+    <li>Click <span class="ui">Publish</span>.</li>
+  </ol>
+  <p>When it’s on, it plays once per visit, only on the homepage.</p>
+</section>
+
+<!-- ============ 10 ABOUT ============ -->
+<section class="chapter" id="c-about" data-title="Editing the About Me page" data-sub="Text, photos and the “Get to know me” cards">
+  <p class="eyebrow">Chapter 10</p>
+  <h1>Editing the About Me page</h1>
+  <p class="lead">Go to <span class="ui">Pages → All Pages</span> and click <b>About Me</b>. The page is made of “blocks”: click any text to change it, or any photo to replace it.</p>
+  <figure><img src="img/a-pages.jpg" alt=""><figcaption>Pages → All Pages</figcaption></figure>
+  <table>
+    <tr><th>To…</th><th>Do this</th></tr>
+    <tr><td>Change text</td><td>Click it and type.</td></tr>
+    <tr><td>Change a photo</td><td>Click it, then <span class="ui">Replace</span> in the toolbar above it → <span class="ui">Upload</span> or <span class="ui">Open Media Library</span>.</td></tr>
+    <tr><td>Add something</td><td>Click the blue <b>+</b> (top left) and choose Paragraph, Heading, Image or Gallery.</td></tr>
+    <tr><td>Move a block</td><td>Use the up and down arrows in its toolbar.</td></tr>
+    <tr><td>Delete a block</td><td>Click it, then <b>⋮</b> → <span class="ui">Delete</span>.</td></tr>
+    <tr><td>Save</td><td>Click <span class="ui">Update</span> (top right).</td></tr>
+  </table>
+  <h2 id="q-flip-cards">The “Get to know me” cards</h2>
+  <p>The flip cards under <b>A few things about me</b> come from a bulleted list on the About Me page. Each line becomes one card:</p>
+  <ul>
+    <li>the <b>bold words</b> are the question on the front. Start with an emoji, e.g. <b>🍪 My signature bake?</b></li>
+    <li>the rest of the line is the answer on the back.</li>
+  </ul>
+  <p>Add, remove or reorder lines like any list. To make words bold, select them and press <kbd>Ctrl</kbd>+<kbd>B</kbd> (<kbd>⌘</kbd>+<kbd>B</kbd> on a Mac).</p>
+  <div class="box warn"><span class="t">Leave these as they are</span><p>The recipe picker, the social cards (Follow along) and the contact form are small <b>Custom HTML</b> blocks that fill themselves in. You can move them, but don’t edit or delete them.</p></div>
+  <h3>The Privacy &amp; Cookie Policy page</h3>
+  <p>It’s a normal page in <span class="ui">Pages → All Pages</span>. Edit it the same way. Update it if you start adverts, change newsletter provider or add new tracking.</p>
+</section>
+
+<!-- ============ 11 MENUS ============ -->
+<section class="chapter" id="c-menus" data-title="Menus" data-sub="The links at the top and bottom of every page">
+  <p class="eyebrow">Chapter 11</p>
+  <h1>Menus</h1>
+  <p class="lead">The links along the top of the website (Home, Recipes, Festive Favourites…) and in the footer are edited in <span class="ui">Appearance → Menus</span>.</p>
+  <ol class="steps">
+    <li>At the top, choose <b>Main Menu</b> (top of the site) or <b>Footer Menu</b> and click <span class="ui">Select</span>.</li>
+    <li><b>Add a page:</b> on the left, tick it under <b>Pages</b> and click <span class="ui">Add to Menu</span>.</li>
+    <li><b>Add a collection or any web address:</b> open <b>Custom Links</b>, paste the URL (e.g. <code>https://www.amylouisecrisp.co.uk/recipes/#fakeaways</code>), type the Link Text and click <span class="ui">Add to Menu</span>.</li>
+    <li><b>Reorder:</b> drag items up and down.</li>
+    <li><b>Rename:</b> click the small arrow on an item and change <b>Navigation Label</b>. <b>Remove:</b> click the arrow, then <span class="ui">Remove</span>.</li>
+    <li>Click <span class="ui">Save Menu</span>.</li>
+  </ol>
+  <p>A collection’s web address is always <code>/recipes/#</code> followed by its slug, e.g. <code>/recipes/#slow-cooker-stash</code>.</p>
+  <figure><img src="img/a-menus.jpg" alt="" style="max-height:150mm;width:auto"><figcaption>Appearance → Menus</figcaption></figure>
+  <div class="box"><span class="t">Keep it short</span><p>Six or seven links fit nicely along the top on a laptop. On phones the menu opens from the ☰ button and there’s a tab bar along the bottom.</p></div>
+</section>
+
+<!-- ============ 12 NEWSLETTER ============ -->
+<section class="chapter" id="c-news" data-title="Your newsletter (MailerLite)" data-sub="Connecting, your subscriber list, sending your monthly email">
+  <p class="eyebrow">Chapter 12</p>
+  <h1>Your newsletter (MailerLite)</h1>
+  <p class="lead">Every sign-up box on your website (homepage, recipe pages and footer) sends new subscribers straight to <b>MailerLite</b>, a newsletter service. You see your subscribers and send your newsletters from MailerLite’s own website: <b>www.mailerlite.com</b>.</p>
+
+  <h2 id="q-connect-ml">Connecting MailerLite (once)</h2>
+  <ol class="steps">
+    <li>Log in to MailerLite. Go to <span class="ui">Integrations</span> → <b>API</b> → <span class="ui">Use</span>, then <span class="ui">Generate new token</span>. Call it <i>Website</i> and copy the token.</li>
+    <li>Recommended: in MailerLite go to <span class="ui">Subscribers → Groups</span> and create a group called <i>Website sign-ups</i>.</li>
+    <li>In your WordPress dashboard go to <span class="ui">Settings → Newsletter (MailerLite)</span>. Paste the token into box <b>1</b> and click <span class="ui">Save</span>. It should say <b>✔ Connected to MailerLite</b>.</li>
+    <li>In box <b>2</b>, choose the group new subscribers should join, then <span class="ui">Save</span>.</li>
+    <li>Sign up on your homepage with your own email, then check you appear in MailerLite.</li>
+  </ol>
+  <figure><img src="img/a-newsletter.jpg" alt="" style="max-height:120mm;width:auto"><figcaption>Settings → Newsletter (MailerLite)</figcaption></figure>
+  <div class="box warn"><span class="t">Keep the token private</span><p>The token works like a password for your mailing list. Only ever paste it into this settings page. Never email or message it to anyone, including us.</p></div>
+  <p>Until MailerLite is connected, sign-up boxes reply <i>“Sorry, sign-ups aren’t switched on just yet.”</i> If you see that, check this page says Connected.</p>
+
+  <h2 id="q-subscribers">Seeing your subscriber list</h2>
+  <ol class="steps">
+    <li>Log in at <b>www.mailerlite.com</b>.</li>
+    <li>Click <span class="ui">Subscribers</span> in the menu. <b>All subscribers</b> lists everyone, with the date they joined.</li>
+    <li>Click <span class="ui">Groups</span> → <i>Website sign-ups</i> to see only people who joined from your website.</li>
+    <li>To download the list as a spreadsheet, use <span class="ui">Export</span> on the subscribers page.</li>
+  </ol>
+
+  <h2 id="q-send-newsletter">Sending your monthly newsletter</h2>
+  <ol class="steps">
+    <li>In MailerLite, click <span class="ui">Campaigns</span> → <span class="ui">Create campaign</span> and choose <b>Regular campaign</b>.</li>
+    <li>Fill in the <b>Subject</b> (e.g. <i>5 cosy dinners for January 🍲</i>), the <b>Sender</b> name (<i>Amy Louise Crisp</i>) and your email address. Click <span class="ui">Next</span>.</li>
+    <li>Choose the <b>Drag &amp; drop editor</b> and pick a template. Save your design as a template the first time so next month is quicker.</li>
+    <li>Add your content: a short hello, then your recipes. For each recipe, add a photo and a button linking to the recipe page (copy the address from your browser). Click <span class="ui">Done editing</span>.</li>
+    <li>Choose <b>Recipients</b>: your <i>Website sign-ups</i> group or all active subscribers. Click <span class="ui">Next</span>.</li>
+    <li>Send yourself a <b>test email</b> first and check it on your phone.</li>
+    <li>Click <span class="ui">Send now</span>, or <b>Schedule</b> a date and time (e.g. the first Sunday of each month, 7pm).</li>
+  </ol>
+  <p>After sending, open the campaign in <b>Campaigns → Sent</b> to see who opened it and which recipes were clicked.</p>
+  <div class="box"><span class="t">Double opt-in (recommended)</span><p>In MailerLite go to <b>Account settings → Subscribe settings</b> and turn on <b>double opt-in for API and integrations</b>. New subscribers then confirm by email. Change the website’s thank-you message (box 3 in Settings → Newsletter) to say <i>“Please check your inbox to confirm.”</i></p></div>
+  <h3 id="q-signup-words">Changing the sign-up box wording</h3>
+  <p><span class="ui">Appearance → Customize → 💌 Newsletter sign-up</span>: headings and text for the homepage box, recipe pages and footer, plus the small print. Click <span class="ui">Publish</span>.</p>
+  <p><b>Cost:</b> MailerLite has a free plan for smaller lists. Check <b>mailerlite.com/pricing</b> for the current subscriber limit; you’ll be asked to upgrade only if your list grows past it.</p>
+</section>
+
+<!-- ============ 13 MESSAGES ============ -->
+<section class="chapter" id="c-messages" data-title="Messages from your website" data-sub="The “Say hello!” contact form">
+  <p class="eyebrow">Chapter 13</p>
+  <h1>Messages from your website</h1>
+  <p class="lead">When someone uses the <b>Say hello!</b> form on your About Me page, two things happen.</p>
+  <ul>
+    <li>You get an <b>email</b> at the address in <span class="ui">Settings → General → Administration Email Address</span>. Just press Reply to answer.</li>
+    <li>The message is saved in your dashboard under <span class="ui">Messages</span>, so nothing gets lost. Click one to read it.</li>
+  </ul>
+  <figure><img src="img/a-messages.jpg" alt=""><figcaption>Messages (example messages shown)</figcaption></figure>
+  <h2 id="q-admin-email">Changing the email address messages go to</h2>
+  <ol class="steps">
+    <li>Go to <span class="ui">Settings → General</span>.</li>
+    <li>Change <b>Administration Email Address</b>.</li>
+    <li>Click <span class="ui">Save Changes</span>. WordPress emails the new address a link: click it to confirm.</li>
+  </ol>
+  <div class="box"><span class="t">Not getting the emails?</span><p>If messages appear in Messages but not in your inbox, check your spam folder first. If they’re still missing, your web host may be blocking emails sent by WordPress: install the free <b>WP Mail SMTP</b> plugin and connect it to your email account. The Messages screen warns you if an email couldn’t be sent.</p></div>
+</section>
+
+<!-- ============ 14 LOGO, SOCIAL, FOOTER ============ -->
+<section class="chapter" id="c-brand" data-title="Logo, social links, footer and other words" data-sub="Tagline, Amazon Storefront, business email, font">
+  <p class="eyebrow">Chapter 14</p>
+  <h1>Logo, social links, footer and other words</h1>
+  <p class="lead">Everything below is in <span class="ui">Appearance → Customize</span>. Remember to click <b>Publish</b>.</p>
+  <table>
+    <tr><th>What</th><th>Where in the Customiser</th></tr>
+    <tr><td>Logo (top of every page)</td><td>✨ Logo, site name &amp; font → <b>Logo</b> → Select logo. A wide version works best.</td></tr>
+    <tr><td>Footer logo</td><td>✨ Logo, site name &amp; font → <b>Footer logo</b> → Change image.</td></tr>
+    <tr><td>Site name and tagline</td><td>✨ Logo, site name &amp; font → <b>Site Title</b> / <b>Tagline</b>.</td></tr>
+    <tr><td>Browser-tab icon</td><td>✨ Logo, site name &amp; font → <b>Site Icon</b> (square, 512 × 512 pixels or bigger).</td></tr>
+    <tr><td>Heading font file</td><td>✨ Logo, site name &amp; font → <b>The Seasons font file</b> (see <a href="#c-colours">Brand colours &amp; fonts</a>).</td></tr>
+    <tr><td>Instagram, Facebook, Pinterest, TikTok, YouTube, Amazon Storefront</td><td>📱 Social media links: paste the full web address (starting https://). Leave one empty to hide its icon.</td></tr>
+    <tr><td>Sign-up box wording</td><td>💌 Newsletter sign-up</td></tr>
+    <tr><td>Tagline band above the footer</td><td>🍪 Tagline, recipes &amp; work with me → <b>Tagline band</b>. Leave empty to hide.</td></tr>
+    <tr><td>Google description of your website</td><td>🍪 Tagline, recipes &amp; work with me → <b>Google description</b> (about 150–160 characters).</td></tr>
+    <tr><td>“Made this recipe?” box under recipes</td><td>🍪 Tagline, recipes &amp; work with me</td></tr>
+    <tr><td>Business enquiries email (footer)</td><td>🍪 Tagline, recipes &amp; work with me → <b>Business enquiries email</b> and wording.</td></tr>
+    <tr><td>Amazon button wording and disclosure</td><td>🍪 Tagline, recipes &amp; work with me. Amazon requires the disclosure wherever your Storefront link appears, so keep it.</td></tr>
+    <tr><td>Cookie banner wording</td><td>🍪 Privacy &amp; cookies (<a href="#c-privacy">Chapter 16</a>).</td></tr>
+  </table>
+  <div class="cols"><div class="c2"><figure><img src="img/a-cz-identity-panel.jpg" alt="" style="max-height:120mm;width:auto"><figcaption>✨ Logo, site name &amp; font</figcaption></figure></div>
+  <div class="c2"><figure><img src="img/a-cz-social-panel.jpg" alt="" style="max-height:120mm;width:auto"><figcaption>📱 Social media links</figcaption></figure></div>
+  <div class="c2"><figure><img src="img/a-cz-extras-panel.jpg" alt="" style="max-height:120mm;width:auto"><figcaption>🍪 Tagline, recipes &amp; work with me</figcaption></figure></div></div>
+  <h2 id="q-footer">The footer</h2>
+  <figure><img src="img/f-d-footer.jpg" alt=""><figcaption>The footer on every page</figcaption></figure>
+  <ul>
+    <li><b>Links</b> under “More”: <span class="ui">Appearance → Menus → Footer Menu</span>. The “Recipes” column lists your collections automatically.</li>
+    <li><b>Sign-up box:</b> 💌 Newsletter sign-up in the Customiser.</li>
+    <li><b>Social icons and Amazon button:</b> 📱 Social media links.</li>
+    <li><b>Credits</b> (Photography by Sian Richardson · Website designed &amp; built by Danville Design Studio) are built into the theme. Ask us if you’d like them changed.</li>
+  </ul>
+</section>
+
+<!-- ============ 15 COLOURS ============ -->
+<section class="chapter" id="c-colours" data-title="Brand colours and fonts" data-sub="Every colour code used on your website">
+  <p class="eyebrow">Chapter 15</p>
+  <h1>Brand colours and fonts</h1>
+  <p class="lead">These are the exact colours used on your website. Use the codes in Canva, Instagram graphics, MailerLite newsletters or anything printed, so everything matches.</p>
+  <p><b>HEX</b> codes (like <code>#4F6F61</code>) work in Canva, MailerLite and most design apps. <b>RGB</b> is used by some apps and printers. In Canva: click a colour → <b>+</b> (new colour) → paste the HEX code.</p>
+{{COLOURS}}
+  <h2>Fonts</h2>
+  <div class="fontrow">
+    <div><p class="eyebrow" style="margin-bottom:2mm">Headings</p><p style="font:600 20pt 'Playfair Display';color:var(--ink);margin:0">The Seasons</p><p style="font-size:9pt;color:var(--muted)">Your brand heading font. Until its licensed web font file is uploaded, the website uses the very similar free font <b>Playfair Display</b> (Google Fonts, also in Canva).</p></div>
+    <div><p class="eyebrow" style="margin-bottom:2mm">Small capitals</p><p style="font:600 15pt 'Josefin Sans';letter-spacing:.16em;text-transform:uppercase;color:var(--ink);margin:0 0 2mm">Josefin Sans</p><p style="font-size:9pt;color:var(--muted)">Used in capitals with wide letter spacing for small headings and labels. Free on Google Fonts and in Canva.</p></div>
+    <div><p class="eyebrow" style="margin-bottom:2mm">Body text</p><p style="font:400 17pt Lato;color:var(--ink);margin:0 0 2mm">Lato</p><p style="font-size:9pt;color:var(--muted)">Used for paragraphs, buttons and recipe text. Free on Google Fonts and in Canva.</p></div>
+  </div>
+  <h3 id="q-font-file">Uploading The Seasons font file</h3>
+  <ol class="steps">
+    <li>Get the <b>.woff2</b> web font file from wherever you bought The Seasons (a web licence is needed).</li>
+    <li><span class="ui">Appearance → Customize → ✨ Logo, site name &amp; font</span> → <b>The Seasons font file</b> → <span class="ui">Select File</span> → upload it.</li>
+    <li>Click <span class="ui">Publish</span>. Headings switch to The Seasons.</li>
+  </ol>
+  <p>Changing the website’s colours themselves is a design change: get in touch with us and we’ll do it safely.</p>
+</section>
+
+<!-- ============ 16 PRIVACY ============ -->
+<section class="chapter" id="c-privacy" data-title="Privacy and the cookie banner" data-sub="Banner wording and what it controls">
+  <p class="eyebrow">Chapter 16</p>
+  <h1>Privacy and the cookie banner</h1>
+  <p class="lead">Visitors see a cookie banner on their first visit. It lets them choose whether statistics, adverts and YouTube videos can load, as UK law requires.</p>
+  <div class="cols"><div class="c1">
+  <p>Change it in <span class="ui">Appearance → Customize → 🍪 Privacy &amp; cookies</span>:</p>
+  <table>
+    <tr><th>Setting</th><th>What it does</th></tr>
+    <tr><td>Show the cookie banner</td><td>Leave this <b>on</b>.</td></tr>
+    <tr><td>Banner heading / wording</td><td>The words on the banner.</td></tr>
+    <tr><td>Visitor statistics code</td><td>Where your Google Analytics code goes (<a href="#q-ga">steps</a>). It only runs for visitors who allow statistics.</td></tr>
+    <tr><td>My ad network shows its own consent banner</td><td>Only tick this if your ad network asks you to (<a href="#c-ads">Chapter 18</a>).</td></tr>
+  </table>
+  <p>Visitors can change their choice any time from <b>Cookie settings</b> in the footer.</p>
+  </div><div class="c2"><figure><img src="img/a-cz-privacy-panel.jpg" alt="" style="max-height:130mm;width:auto"><figcaption>🍪 Privacy &amp; cookies</figcaption></figure></div></div>
+</section>
+
+<!-- ============ 17 GOOGLE ============ -->
+<section class="chapter" id="c-google" data-title="Google Analytics, Search Console and SEO" data-sub="Tracking visitors and appearing in Google recipe searches">
+  <p class="eyebrow">Chapter 17</p>
+  <h1>Google Analytics, Search Console and SEO</h1>
+  <p class="lead">Your website already gives Google everything it needs for recipe results. These free Google tools let you see your traffic and how your recipes perform in search. You set them up with your own Google account so you own the data.</p>
+  <table>
+    <tr><th>Tool</th><th>What it tells you</th></tr>
+    <tr><td>Jetpack Stats (already on)</td><td>Simple daily views and your most popular recipes, right in your dashboard: <span class="ui">Jetpack → Stats</span>.</td></tr>
+    <tr><td>Google Analytics</td><td>Detailed visitor numbers: where people come from, which recipes they read, phone vs computer.</td></tr>
+    <tr><td>Google Search Console</td><td>How you appear in Google: searches people used, clicks, and whether your recipe cards are eligible for recipe results.</td></tr>
+  </table>
+
+  <h2 id="q-ga">Setting up Google Analytics</h2>
+  <ol class="steps">
+    <li>Go to <b>analytics.google.com</b> and sign in with your Google account. Click <span class="ui">Start measuring</span>.</li>
+    <li><b>Account name:</b> <i>Amy Louise Crisp</i>. Click <span class="ui">Next</span>.</li>
+    <li><b>Property name:</b> <i>amylouisecrisp.co.uk</i>, time zone <b>United Kingdom</b>, currency <b>Pound Sterling</b>. Click <span class="ui">Next</span>, answer the business questions and accept the terms.</li>
+    <li>Choose platform <b>Web</b>. Website URL <code>www.amylouisecrisp.co.uk</code>, stream name <i>Website</i>. Click <span class="ui">Create &amp; continue</span>.</li>
+    <li>On the installation screen choose <b>Install manually</b> and click the copy button next to the code (it starts <code>&lt;!-- Google tag (gtag.js) --&gt;</code>).</li>
+    <li>In WordPress go to <span class="ui">Appearance → Customize → 🍪 Privacy &amp; cookies</span> and paste the code into <b>Visitor statistics code (e.g. Google Analytics)</b>.</li>
+    <li>Click <span class="ui">Publish</span>.</li>
+    <li>Check it works: open your website in a private/incognito window, click <b>Accept all</b> on the cookie banner, then in Google Analytics open <b>Reports → Realtime</b>. You should see 1 visitor.</li>
+  </ol>
+  <figure><img src="img/a-cz-privacy-stats-panel.jpg" alt="" style="max-height:110mm;width:auto"><figcaption>Paste the Google code into “Visitor statistics code”</figcaption></figure>
+  <div class="box"><span class="t">Why the numbers are lower than Jetpack’s</span><p>Google Analytics only counts visitors who allow statistics on the cookie banner, as UK law requires. Jetpack Stats counts views without cookies. Both are normal.</p></div>
+  <p><b>Finding your recipe performance in Analytics:</b> <b>Reports → Engagement → Pages and screens</b> lists your most-viewed recipes. <b>Reports → Acquisition → Traffic acquisition</b> shows where visitors come from (Google, Instagram, Pinterest…).</p>
+
+  <h2 id="q-gsc">Setting up Google Search Console</h2>
+  <ol class="steps">
+    <li>Go to <b>search.google.com/search-console</b> and sign in with the same Google account.</li>
+    <li>Choose <b>URL prefix</b> and type <code>https://www.amylouisecrisp.co.uk/</code>. Click <span class="ui">Continue</span>.</li>
+    <li>Under <b>Other verification methods</b>, open <b>HTML tag</b> and copy only the long code in quotes after <code>content=</code>.</li>
+    <li>In WordPress go to <span class="ui">Jetpack → Settings → Traffic</span>, scroll to <b>Site verification</b>, paste it into the <b>Google</b> box and save.</li>
+    <li>Back in Search Console, click <span class="ui">Verify</span>.</li>
+    <li>In Search Console click <span class="ui">Sitemaps</span>, type <code>wp-sitemap.xml</code> and click <span class="ui">Submit</span>.</li>
+  </ol>
+  <p>Can’t find Site verification in Jetpack? Choose the <b>Domain name provider</b> method instead and follow Google’s steps with your domain company.</p>
+  <h3 id="q-gsc-use">Using Search Console</h3>
+  <ul>
+    <li><b>Performance:</b> the searches people typed, how often you appeared and how many clicked.</li>
+    <li><b>Recipes</b> (under Enhancements/Shopping, appears after a few days): shows recipe pages Google can show as recipe cards, and any problems.</li>
+    <li><b>New recipe?</b> Paste its address in the search bar at the top (<b>URL inspection</b>) and click <span class="ui">Request indexing</span> to get it into Google sooner.</li>
+  </ul>
+  <p>Allow a few days for data to appear, and a few weeks for Google to show new recipes.</p>
+
+  <h2 id="q-seo">Recipe SEO: what’s done for you, and your checklist</h2>
+  <p>Every recipe page automatically gives Google its <b>recipe details</b> (name, photo, description, prep/cook/total time, servings, ingredients, steps, category, cuisine, keywords and video), plus a page description, share picture and sitemap. That’s what makes recipes eligible for Google’s recipe results.</p>
+  <p>Your part, for each new recipe:</p>
+  <ul>
+    <li>A clear <b>recipe name</b> people would search for (<i>Slow Cooker Beef Stew</i>, not <i>Sunday Stew</i>).</li>
+    <li>A tempting <b>Short description</b> (it’s what Google shows).</li>
+    <li><b>Prep time</b> and <b>Cook time</b> as numbers, and <b>Serves</b> filled in.</li>
+    <li>A good <b>recipe photo</b> with Alternative Text.</li>
+    <li>Ingredients starting with amounts; one step per line in Method.</li>
+    <li>Fill in <b>Recipe at a glance</b> and <b>Extra search words</b> where they help.</li>
+    <li>Add a video link when you have one.</li>
+    <li>Link to the recipe from Instagram, Pinterest and your newsletter: visits from elsewhere help Google too.</li>
+  </ul>
+  <p>You can test any recipe at <b>search.google.com/test/rich-results</b>: paste its address and it should say <b>Recipe</b> is valid.</p>
+</section>
+
+<!-- ============ 18 ADS ============ -->
+<section class="chapter" id="c-ads" data-title="Earning from adverts (for later)" data-sub="What’s ready, what you’ll need to do">
+  <p class="eyebrow">Chapter 18</p>
+  <h1>Earning from adverts (for later)</h1>
+  <p class="lead">Your website is already built with spaces for adverts, switched off for now. When you’re ready, there’s no rebuild: you join an ad network and paste in their code.</p>
+  <h2>Choosing an ad network</h2>
+  <table>
+    <tr><th>Network</th><th>Good to know</th></tr>
+    <tr><td>Google AdSense</td><td>No minimum traffic. Easiest to start with, lower earnings.</td></tr>
+    <tr><td>Journey by Mediavine, Raptive, Mediavine</td><td>Food-blog favourites with higher earnings, but they need a minimum amount of monthly traffic. Check each one’s current requirements on their website.</td></tr>
+  </table>
+  <h2 id="q-ads-on">Turning adverts on</h2>
+  <ol class="steps">
+    <li>Apply to the ad network and wait for approval. They’ll give you a <b>head code</b>, an <b>ads.txt</b> text, and possibly codes for individual ad spaces.</li>
+    <li>Go to <span class="ui">Appearance → Customize → 💷 Advertising (for later)</span>.</li>
+    <li>Paste the head code into <b>Code for the &lt;head&gt;</b>, and the ads.txt text into <b>ads.txt</b>.</li>
+    <li>If they give codes for individual spaces, paste them into the <b>Ad space</b> boxes (homepage, recipe pages, etc.). Most networks place adverts automatically, so these can stay empty.</li>
+    <li>Tick <b>Turn on adverts</b> and click <span class="ui">Publish</span>.</li>
+  </ol>
+  <p>Tip: add <code>?ads=preview</code> to the end of any page address while logged in to see where the ad spaces are.</p>
+  <div class="box warn"><span class="t">Consent for adverts (important)</span><p>In the UK, Google requires ad consent to be collected with a <b>Google-certified consent banner</b>. Your website’s banner covers statistics and videos, but it isn’t certified for adverts. So: use the consent banner your ad network provides (Mediavine and Raptive include one), or for AdSense turn on Google’s free <b>Privacy &amp; messaging</b> consent message in your AdSense account. Then tick <b>My ad network shows its own consent banner</b> in <span class="ui">🍪 Privacy &amp; cookies</span>.</p></div>
+  <ul>
+    <li>Update your <b>Privacy &amp; Cookie Policy</b> page to mention adverts and the network’s name.</li>
+    <li>Earnings are taxable income: keep a record for your tax return.</li>
+  </ul>
+  <figure><img src="img/a-cz-ads-panel.jpg" alt="" style="max-height:110mm;width:auto"><figcaption>💷 Advertising (for later)</figcaption></figure>
+</section>
+
+<!-- ============ 19 LOOKING AFTER ============ -->
+<section class="chapter" id="c-care" data-title="Looking after your website" data-sub="Backups, updates, plugins, renewals and helpers">
+  <p class="eyebrow">Chapter 19</p>
+  <h1>Looking after your website</h1>
+
+  <h2 id="q-backups">Backups</h2>
+  <p>Automatic backups are <b>not set up yet</b> through Jetpack. First check your hosting company’s control panel: many hosts include daily backups. If yours doesn’t, set up the free <b>UpdraftPlus</b> plugin:</p>
+  <ol class="steps">
+    <li>Go to <span class="ui">Plugins → Add New Plugin</span>, search for <b>UpdraftPlus</b> and click <span class="ui">Install Now</span>, then <span class="ui">Activate</span>.</li>
+    <li>Go to <span class="ui">Settings → UpdraftPlus Backups</span> → the <b>Settings</b> tab.</li>
+    <li>Set <b>Files backup schedule</b> to <i>Weekly</i> (keep 4) and <b>Database backup schedule</b> to <i>Daily</i> (keep 14).</li>
+    <li>Under <b>Choose your remote storage</b>, click <b>Google Drive</b> (or Dropbox), scroll down and click <span class="ui">Save Changes</span>.</li>
+    <li>Follow the link to sign in to Google Drive and allow access.</li>
+    <li>Go back to the <b>Backup / Restore</b> tab and click <span class="ui">Backup Now</span> to make the first one.</li>
+  </ol>
+  <p>To restore, open the <b>Backup / Restore</b> tab, find a backup under <b>Existing backups</b> and click <span class="ui">Restore</span>. If in doubt, ask us first. The paid alternative is <b>Jetpack VaultPress Backup</b>.</p>
+
+  <h2 id="q-updates">Updates</h2>
+  <ol class="steps">
+    <li>When the dashboard shows a number next to <span class="ui">Dashboard → Updates</span>, make a backup first.</li>
+    <li>Update <b>plugins</b> first, one at a time, then WordPress itself.</li>
+    <li>Look at your homepage and a recipe afterwards to check all is well.</li>
+  </ol>
+  <p>Your theme (<b>Amy Louise Crisp</b>) and recipe plugin (<b>Amy’s Recipes</b>) are custom-made, so they won’t show updates: we update them for you.</p>
+  <figure><img src="img/a-plugins.jpg" alt=""><figcaption>Plugins</figcaption></figure>
+
+  <h2 id="q-plugins">Plugins on your website</h2>
+  <table>
+    <tr><th>Plugin</th><th>What it does · cost</th></tr>
+    <tr><td>Amy’s Recipes</td><td>Your recipes, collections, newsletter and contact form. Custom-made, no licence fee. <b>Keep active.</b></td></tr>
+    <tr><td>Jetpack</td><td>Stats, site verification, security. Free plan. <b>Keep active.</b></td></tr>
+    <tr><td>WP Recipe Maker</td><td>Not used by your website (Amy’s Recipes does the recipe cards). Free. Can be deactivated and deleted.</td></tr>
+    <tr><td>Akismet, Hello Dolly</td><td>Inactive and not needed. Can be deleted.</td></tr>
+    <tr><td>CookieAdmin / CookieAdmin Pro</td><td>Inactive and not needed (your theme has its own cookie banner). <b>Pro is a paid plugin: check whether it renews</b> with whoever it was bought from, and cancel if you don’t need it.</td></tr>
+  </table>
+  <div class="box warn"><span class="t">Please don’t</span><p>Switch themes, delete <b>Amy’s Recipes</b>, or install page builders or other recipe or cookie plugins. They can clash with how the site is built. Ask us first if you’d like something new.</p></div>
+
+  <h2 id="q-costs">Ongoing costs and renewals</h2>
+  <table>
+    <tr><th>Item</th><th>Notes</th></tr>
+    <tr><td>Web hosting</td><td>Paid to your hosting company (monthly or yearly). Make sure auto-renew and your payment card are up to date.</td></tr>
+    <tr><td>Domain name (amylouisecrisp.co.uk)</td><td>Renews yearly with your domain company. If it lapses, the website and any email on it stop working, so keep auto-renew on.</td></tr>
+    <tr><td>MailerLite</td><td>Free plan for smaller lists; paid if you grow past the limit or want extra features.</td></tr>
+    <tr><td>Jetpack, WordPress, Amy’s Recipes theme &amp; plugin</td><td>Free. No subscription.</td></tr>
+    <tr><td>Optional later</td><td>Backups (UpdraftPlus free, or Jetpack VaultPress Backup paid), The Seasons web font licence.</td></tr>
+  </table>
+
+  <h2 id="q-users">Adding a helper (another user)</h2>
+  <ol class="steps">
+    <li>Go to <span class="ui">Users → Add New User</span>.</li>
+    <li>Type their username and email address.</li>
+    <li>Choose a <b>Role</b>: <b>Editor</b> lets them add and edit recipes, pages and collections; <b>Author</b> only their own recipes; <b>Administrator</b> gives full control, so only for someone you trust completely.</li>
+    <li>Tick <b>Send the new user an email</b> so they set their own password, then click <span class="ui">Add New User</span>.</li>
+  </ol>
+  <p><b>Remove someone:</b> <span class="ui">Users → All Users</span>, hover over them, <span class="ui">Delete</span>, and give their content to yourself when asked.</p>
+  <p><b>Change your own password:</b> <span class="ui">Users → Profile</span> → <b>Set New Password</b> → <span class="ui">Update Profile</span>.</p>
+</section>
+
+<!-- ============ 20 FAQ ============ -->
+<section class="chapter" id="c-faq" data-title="Troubleshooting and quick answers" data-sub="If something isn’t doing what you expect">
+  <p class="eyebrow">Chapter 20</p>
+  <h1>Troubleshooting and quick answers</h1>
+  <table>
+    <tr><th>Problem</th><th>What to check</th></tr>
+    <tr><td>I published a recipe but can’t see it</td><td>Check it says <b>Published</b> (not Draft or Scheduled) in Recipes → All Recipes, and that it’s ticked in at least one collection. Refresh the page; on a phone, close and reopen the tab.</td></tr>
+    <tr><td>The amounts don’t change with servings</td><td>Each ingredient line must start with the amount: <code>200g flour</code>, not <code>flour, 200g</code>.</td></tr>
+    <tr><td>A Cook Mode timer is missing</td><td>The time must be in square brackets at the very end of the step: <code>…until golden. [25 min]</code></td></tr>
+    <tr><td>A photo won’t upload</td><td>It may be too big (shrink it at squoosh.app) or an iPhone HEIC file (see <a href="#q-photo-tips">Getting your photos ready</a>).</td></tr>
+    <tr><td>A photo looks badly cropped</td><td>Use a landscape or square photo with the food in the middle.</td></tr>
+    <tr><td>The seasonal card shows the wrong recipes</td><td>Only recipes ticked in <b>Festive Favourites</b> appear. Untick last season’s ones.</td></tr>
+    <tr><td>A mood button shows no recipes</td><td>The collection name after the = must match exactly (check the list under the box).</td></tr>
+    <tr><td>My Customiser change isn’t showing</td><td>Did you click <b>Publish</b> at the top left?</td></tr>
+    <tr><td>Sign-ups say “aren’t switched on just yet”</td><td>Settings → Newsletter (MailerLite) should say Connected. If not, paste a new token.</td></tr>
+    <tr><td>I want to undo a change</td><td>Recipes and pages: <b>Revisions</b> in the right-hand panel. Homepage: change it back in the Customiser. Deleted recipes: <b>Trash → Restore</b>.</td></tr>
+    <tr><td>Something looks wrong after an update</td><td>Take a screenshot and get in touch with us. Please don’t switch themes or delete plugins.</td></tr>
+    <tr><td>I’ve been locked out</td><td>Use <b>Lost your password?</b> on the login page. Still stuck? Contact us.</td></tr>
+  </table>
+  <h2>Your website at a glance</h2>
+  <div class="cols"><div class="c1"><figure><img src="img/f-d-recipes.jpg" alt=""><figcaption>The Recipes page with collection and handy filters</figcaption></figure></div>
+  <div class="c2"><figure><img src="img/f-m-recipe-top.jpg" alt="" style="max-height:110mm;width:auto"><figcaption>Your recipes look great on phones too</figcaption></figure></div></div>
+</section>
+
+<section class="back">
+  <p class="eyebrow" style="display:inline-block">Thank you</p>
+  <h1>Need a hand?</h1>
+  <p style="max-width:120mm;margin:0 auto 8mm">If you get stuck, want something changed, or have an idea for your website, we’re always happy to help. Send us a message with a screenshot of what you’re looking at, and we’ll take it from there.</p>
+  <p style="font:600 10pt 'Josefin Sans';letter-spacing:.2em;color:var(--sage-dd)">DANVILLE DESIGN STUDIO</p>
+  <p style="color:var(--muted)">www.danvilledesignstudio.com<br>Website designed and built for Amy Louise Crisp · www.amylouisecrisp.co.uk</p>
+</section>
+</body>
+</html>
