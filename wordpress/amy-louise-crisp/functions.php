@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ALC_THEME_VERSION', '1.3.12' );
+define( 'ALC_THEME_VERSION', '1.3.13' );
 
 require get_template_directory() . '/inc/customizer.php';
 require get_template_directory() . '/inc/setup.php';

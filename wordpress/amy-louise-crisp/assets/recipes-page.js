@@ -36,7 +36,9 @@
       && (!ql || kw(r).includes(ql)) && (!tag || (r.tags || []).includes(tag)));
     $$('#tagFilters [data-tag]').forEach(b => { const on = b.dataset.tag === tag; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
     const order = D.recipes.slice();
-    list.sort(sort === 'quick' ? (a, b) => (a.prep + a.cook) - (b.prep + b.cook) : sort === 'az' ? (a, b) => a.title.localeCompare(b.title) : (a, b) => order.indexOf(a) - order.indexOf(b));
+    const by = sort === 'quick' ? (a, b) => (a.prep + a.cook) - (b.prep + b.cook) : sort === 'az' ? (a, b) => a.title.localeCompare(b.title) : (a, b) => order.indexOf(a) - order.indexOf(b);
+    // Recipes with a photo come first; those still waiting for one ("Photo coming soon") go after them
+    list.sort((a, b) => (!a.image - !b.image) || by(a, b));
     // "Coming soon" cards for categories that don't have recipes yet (not while searching or viewing saved)
     const soon = q || tag || filter === 'saved' ? [] : (filter === 'all' ? D.categories.filter(k => k.group !== 'tag' && !inCat(k.slug).length) : (inCat(filter).length ? [] : [c]));
 

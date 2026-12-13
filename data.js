@@ -70,7 +70,7 @@ window.ALC_DATA = {
         "quick"
       ],
       "isNew": false,
-      "image": null,
+      "image": "img/chorizo-mac-cheese.jpg",
       "imagePos": "50% 50%",
       "summary": "A rich, creamy three-cheese sauce with crispy chorizo and a lovely smoky flavour running throughout. The ultimate comfort food for a busy midweek evening!",
       "intro": [
@@ -222,7 +222,7 @@ window.ALC_DATA = {
         "quick"
       ],
       "isNew": false,
-      "image": null,
+      "image": "img/amy-chilli.jpg",
       "imagePos": "50% 50%",
       "summary": "A rich, mild beef chilli with fluffy rice, smashed avocado and crunchy tortilla chips. A quick family favourite made with everyday ingredients.",
       "intro": [
@@ -394,7 +394,7 @@ window.ALC_DATA = {
         "quick"
       ],
       "isNew": false,
-      "image": null,
+      "image": "img/chicken-bacon-pasta.jpg",
       "imagePos": "50% 50%",
       "summary": "Juicy chicken, smoky bacon and pasta in a rich tomato sauce, finished with golden melted mozzarella. A simple family dinner with plenty of chicken for potential leftovers.",
       "intro": [
@@ -562,7 +562,7 @@ window.ALC_DATA = {
         "fakeaways"
       ],
       "isNew": false,
-      "image": null,
+      "image": "img/sweet-sour-chicken-rice.jpg",
       "imagePos": "50% 50%",
       "summary": "Golden crispy chicken coated in a sticky, sweet and tangy sauce, served with homemade egg fried rice. A delicious family fakeaway.",
       "intro": [
@@ -757,7 +757,7 @@ window.ALC_DATA = {
         "fakeaways"
       ],
       "isNew": false,
-      "image": null,
+      "image": "img/chicken-fajitas.jpg",
       "imagePos": "50% 50%",
       "summary": "Juicy seasoned chicken, softened peppers and onions, homemade smashed avocado and plenty of cheese, all wrapped up in a soft tortilla. Let everyone build their own!",
       "intro": [
@@ -907,7 +907,7 @@ window.ALC_DATA = {
         "fakeaways"
       ],
       "isNew": false,
-      "image": null,
+      "image": "img/smash-burgers.jpg",
       "imagePos": "50% 50%",
       "summary": "Juicy homemade smash burgers, melted cheese, caramelised onions, toasted brioche buns and crispy seasoned potatoes. A proper family fakeaway.",
       "intro": [
@@ -1059,7 +1059,7 @@ window.ALC_DATA = {
         "onepan"
       ],
       "isNew": false,
-      "image": null,
+      "image": "img/pepperoni-pizza-rice.jpg",
       "imagePos": "50% 50%",
       "summary": "All the delicious flavours of pepperoni pizza in a cheesy, easy one-pan rice dish. Perfect for busy midweek dinners.",
       "intro": [
@@ -1217,7 +1217,7 @@ window.ALC_DATA = {
         "quick"
       ],
       "isNew": false,
-      "image": null,
+      "image": "img/creamy-sausage-pasta.jpg",
       "imagePos": "50% 50%",
       "summary": "Creamy sausage pasta packed with herbs, Parmesan and a squeeze of lemon. Ridiculously easy and perfect for a busy midweek dinner.",
       "intro": [
