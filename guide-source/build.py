@@ -14,7 +14,7 @@ QUICK=[('q-login','Log in'),('q-add-recipe','Add a new recipe'),('q-edit-recipe'
 ('q-video-button','Change the “Get the Recipe” button'),('q-video-hide','Hide/show the video section'),('q-intro','Turn the intro on or off'),('q-flip-cards','Edit the “Get to know me” cards'),('c-menus','Change the menus'),
 ('q-connect-ml','Connect MailerLite'),('q-subscribers','See my subscriber list'),('q-send-newsletter','Send my monthly newsletter'),('q-signup-words','Change sign-up box wording'),('q-admin-email','Change where messages are emailed'),
 ('c-brand','Change logo or social links'),('q-footer','Change the footer'),('c-colours','Find my brand colour codes'),('q-font-file','Upload The Seasons font'),('c-privacy','Change the cookie banner'),
-('q-ga','Set up Google Analytics'),('q-gsc','Set up Google Search Console'),('q-seo','Check a recipe’s SEO'),('q-ads-on','Turn on adverts'),('q-backups','Set up backups'),
+('q-ga','Set up Google Analytics'),('q-gsc','Set up Google Search Console'),('q-seo','Check a recipe’s SEO'),('q-ads-on','Turn on adverts'),('q-backup-cloud','Connect backups to Google Drive'),
 ('q-updates','Update WordPress & plugins'),('q-costs','Check costs & renewals'),('q-users','Add a helper'),('c-faq','Fix a problem')]
 for a,_ in QUICK: assert f'id="{a}"' in src, a
 COL=[('Button green','--btn','#4F6F61','Buttons, the green band and mood buttons'),('Deep sage','--sage-dd','#3F594D','Footer accents, links, dark green text'),('Sage','--sage-d','#557565','Secondary green'),

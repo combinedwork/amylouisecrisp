@@ -925,16 +925,22 @@ td:first-child{font-weight:700;color:var(--ink);width:36%}
   <h1>Looking after your website</h1>
 
   <h2 id="q-backups">Backups</h2>
-  <p>Automatic backups are <b>not set up yet</b> through Jetpack. First check your hosting company’s control panel: many hosts include daily backups. If yours doesn’t, set up the free <b>UpdraftPlus</b> plugin:</p>
+  <p>Automatic backups are <b>set up</b> with the <b>UpdraftPlus</b> plugin:</p>
+  <ul>
+    <li><b>Your recipes, pages and settings</b> (the database) are backed up <b>every day</b>; the last 14 are kept.</li>
+    <li><b>Your photos, theme and plugins</b> (the files) are backed up <b>every week</b>; the last 4 are kept.</li>
+  </ul>
+  <h3 id="q-backup-cloud">One step for you: store the backups safely off the server</h3>
+  <p>At the moment the backups are kept on your web server. Connect your own Google Drive (or Dropbox) so a copy is always kept somewhere else too. It only takes a minute:</p>
   <ol class="steps">
-    <li>Go to <span class="ui">Plugins → Add New Plugin</span>, search for <b>UpdraftPlus</b> and click <span class="ui">Install Now</span>, then <span class="ui">Activate</span>.</li>
-    <li>Go to <span class="ui">Settings → UpdraftPlus Backups</span> → the <b>Settings</b> tab.</li>
-    <li>Set <b>Files backup schedule</b> to <i>Weekly</i> (keep 4) and <b>Database backup schedule</b> to <i>Daily</i> (keep 14).</li>
-    <li>Under <b>Choose your remote storage</b>, click <b>Google Drive</b> (or Dropbox), scroll down and click <span class="ui">Save Changes</span>.</li>
-    <li>Follow the link to sign in to Google Drive and allow access.</li>
-    <li>Go back to the <b>Backup / Restore</b> tab and click <span class="ui">Backup Now</span> to make the first one.</li>
+    <li>Go to <span class="ui">Settings → UpdraftPlus Backups</span> and click the <b>Settings</b> tab.</li>
+    <li>Check the schedules say <b>Weekly</b> (files) and <b>Daily</b> (database).</li>
+    <li>Under <b>Choose your remote storage</b>, click <b>Google Drive</b> (or Dropbox).</li>
+    <li>Scroll to the bottom and click <span class="ui">Save Changes</span>.</li>
+    <li>A box appears with a link to sign in to Google. Click it, sign in with your own Google account and click <span class="ui">Allow</span>, then <span class="ui">Complete setup</span>.</li>
+    <li>Go to the <b>Backup / Restore</b> tab and click <span class="ui">Backup Now</span> to make the first backup straight away.</li>
   </ol>
-  <p>To restore, open the <b>Backup / Restore</b> tab, find a backup under <b>Existing backups</b> and click <span class="ui">Restore</span>. If in doubt, ask us first. The paid alternative is <b>Jetpack VaultPress Backup</b>.</p>
+  <p>You’ll find the backups in an <b>UpdraftPlus</b> folder in your Google Drive. <b>To restore</b>, open the <b>Backup / Restore</b> tab, find a backup under <b>Existing backups</b> and click <span class="ui">Restore</span>. If in doubt, ask us first.</p>
 
   <h2 id="q-updates">Updates</h2>
   <ol class="steps">
@@ -943,18 +949,15 @@ td:first-child{font-weight:700;color:var(--ink);width:36%}
     <li>Look at your homepage and a recipe afterwards to check all is well.</li>
   </ol>
   <p>Your theme (<b>Amy Louise Crisp</b>) and recipe plugin (<b>Amy’s Recipes</b>) are custom-made, so they won’t show updates: we update them for you.</p>
-  <figure><img src="img/a-plugins.jpg" alt=""><figcaption>Plugins</figcaption></figure>
 
   <h2 id="q-plugins">Plugins on your website</h2>
   <table>
     <tr><th>Plugin</th><th>What it does · cost</th></tr>
     <tr><td>Amy’s Recipes</td><td>Your recipes, collections, newsletter and contact form. Custom-made, no licence fee. <b>Keep active.</b></td></tr>
     <tr><td>Jetpack</td><td>Stats, site verification, security. Free plan. <b>Keep active.</b></td></tr>
-    <tr><td>WP Recipe Maker</td><td>Not used by your website (Amy’s Recipes does the recipe cards). Free. Can be deactivated and deleted.</td></tr>
-    <tr><td>Akismet, Hello Dolly</td><td>Inactive and not needed. Can be deleted.</td></tr>
-    <tr><td>CookieAdmin / CookieAdmin Pro</td><td>Inactive and not needed (your theme has its own cookie banner). <b>Pro is a paid plugin: check whether it renews</b> with whoever it was bought from, and cancel if you don’t need it.</td></tr>
+    <tr><td>UpdraftPlus</td><td>Your automatic backups. Free. <b>Keep active.</b></td></tr>
   </table>
-  <div class="box warn"><span class="t">Please don’t</span><p>Switch themes, delete <b>Amy’s Recipes</b>, or install page builders or other recipe or cookie plugins. They can clash with how the site is built. Ask us first if you’d like something new.</p></div>
+  <div class="box warn"><span class="t">Please don’t</span><p>Switch themes, delete <b>Amy’s Recipes</b> or <b>UpdraftPlus</b>, or install page builders or other recipe or cookie plugins. They can clash with how the site is built. Ask us first if you’d like something new.</p></div>
 
   <h2 id="q-costs">Ongoing costs and renewals</h2>
   <table>
@@ -963,7 +966,7 @@ td:first-child{font-weight:700;color:var(--ink);width:36%}
     <tr><td>Domain name (amylouisecrisp.co.uk)</td><td>Renews yearly with your domain company. If it lapses, the website and any email on it stop working, so keep auto-renew on.</td></tr>
     <tr><td>MailerLite</td><td>Free plan for smaller lists; paid if you grow past the limit or want extra features.</td></tr>
     <tr><td>Jetpack, WordPress, Amy’s Recipes theme &amp; plugin</td><td>Free. No subscription.</td></tr>
-    <tr><td>Optional later</td><td>Backups (UpdraftPlus free, or Jetpack VaultPress Backup paid), The Seasons web font licence.</td></tr>
+    <tr><td>Optional later</td><td>UpdraftPlus Premium or Jetpack VaultPress Backup if you ever want extra backup features (the free UpdraftPlus is all you need), The Seasons web font licence.</td></tr>
   </table>
 
   <h2 id="q-users">Adding a helper (another user)</h2>
