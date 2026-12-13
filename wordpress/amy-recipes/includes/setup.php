@@ -253,3 +253,55 @@ add_action( 'init', function () {
 	update_option( 'alc_entrance_off_r7', 1, true );
 	set_theme_mod( 'entrance_show', false );
 }, 28 );
+
+/**
+ * Round 8 (sign-off):
+ * - Remove the empty robots.txt the host left in the site folder, so WordPress serves its own
+ *   (which tells Google where the sitemap is). Only an empty file is ever removed.
+ * - Give UpdraftPlus a backup schedule: files weekly (keep 4), database daily (keep 14).
+ *   Amy then only needs to connect Google Drive or Dropbox in Settings → UpdraftPlus Backups.
+ */
+add_action( 'init', function () {
+	if ( ! get_option( 'alc_robots_r8' ) ) {
+		update_option( 'alc_robots_r8', 1, false );
+		$file = ABSPATH . 'robots.txt';
+		if ( is_file( $file ) && 0 === (int) filesize( $file ) && is_writable( $file ) ) {
+			@unlink( $file ); // phpcs:ignore
+		}
+	}
+	if ( ! get_option( 'alc_backups_r8' ) && class_exists( 'UpdraftPlus' ) ) {
+		update_option( 'alc_backups_r8', 1, false );
+		if ( in_array( get_option( 'updraft_interval', 'manual' ), array( '', 'manual' ), true ) ) {
+			update_option( 'updraft_interval', 'weekly' );
+			update_option( 'updraft_retain', 4 );
+		}
+		if ( in_array( get_option( 'updraft_interval_database', 'manual' ), array( '', 'manual' ), true ) ) {
+			update_option( 'updraft_interval_database', 'daily' );
+			update_option( 'updraft_retain_db', 14 );
+		}
+		// UpdraftPlus normally schedules these when its settings page is saved; make sure they exist.
+		if ( ! wp_next_scheduled( 'updraft_backup' ) ) {
+			wp_schedule_event( strtotime( 'tomorrow 02:00' ), 'weekly', 'updraft_backup' );
+		}
+		if ( ! wp_next_scheduled( 'updraft_backup_database' ) ) {
+			wp_schedule_event( strtotime( 'tomorrow 03:00' ), 'daily', 'updraft_backup_database' );
+		}
+	}
+}, 29 );
+
+/** Temporary sign-off check (removed in the next version): reports only whether things are in place. */
+add_action( 'rest_api_init', function () {
+	register_rest_route( 'alc/v1', '/signoff-check', array(
+		'methods'             => 'GET',
+		'permission_callback' => '__return_true',
+		'callback'            => function () {
+			return array(
+				'robots_file_present' => is_file( ABSPATH . 'robots.txt' ),
+				'files_schedule'      => get_option( 'updraft_interval' ),
+				'db_schedule'         => get_option( 'updraft_interval_database' ),
+				'files_next'          => (bool) wp_next_scheduled( 'updraft_backup' ),
+				'db_next'             => (bool) wp_next_scheduled( 'updraft_backup_database' ),
+			);
+		},
+	) );
+} );

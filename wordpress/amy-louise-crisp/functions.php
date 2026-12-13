@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ALC_THEME_VERSION', '1.3.14' );
+define( 'ALC_THEME_VERSION', '1.3.15' );
 
 require get_template_directory() . '/inc/customizer.php';
 require get_template_directory() . '/inc/setup.php';
@@ -74,14 +74,8 @@ function alc_social_links() {
 	return $out;
 }
 
-/** Where to centre the theme's own photos when they're cropped (so Amy stays in the picture). */
+/** Photos are always cropped from the centre (Amy's request at sign-off). Kept as a function so a photo can be given its own position later if needed. */
 function alc_img_pos( $url ) {
-	$pos = array( 'amy-mug-smile' => '86% 40%', 'amy-pesto-pan' => '22% 45%', 'amy-kitchen-mug' => '52% 40%', 'amy-cookies' => '52% 40%', 'cheesy-forkful' => '58% 50%', 'pasta' => '35% 50%', 'hero' => '68% 50%' );
-	foreach ( $pos as $name => $p ) {
-		if ( false !== strpos( (string) $url, '/' . $name ) ) {
-			return $p;
-		}
-	}
 	return '50% 50%';
 }
 
