@@ -289,19 +289,3 @@ add_action( 'init', function () {
 	}
 }, 29 );
 
-/** Temporary sign-off check (removed in the next version): reports only whether things are in place. */
-add_action( 'rest_api_init', function () {
-	register_rest_route( 'alc/v1', '/signoff-check', array(
-		'methods'             => 'GET',
-		'permission_callback' => '__return_true',
-		'callback'            => function () {
-			return array(
-				'robots_file_present' => is_file( ABSPATH . 'robots.txt' ),
-				'files_schedule'      => get_option( 'updraft_interval' ),
-				'db_schedule'         => get_option( 'updraft_interval_database' ),
-				'files_next'          => (bool) wp_next_scheduled( 'updraft_backup' ),
-				'db_next'             => (bool) wp_next_scheduled( 'updraft_backup_database' ),
-			);
-		},
-	) );
-} );
